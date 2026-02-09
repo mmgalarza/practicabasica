@@ -1,0 +1,21 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake\13-BTTeclado
+
+04/02/2026  07:03    <DIR>          .
+04/02/2026  07:03    <DIR>          ..
+22/01/2026  12:06             3.824 controller.js
+04/02/2026  07:03                 0 files.txt
+22/01/2026  12:08             6.132 index.html
+04/02/2026  07:03                21 lookme.png
+04/02/2026  07:03                21 readme.html
+04/02/2026  07:03                21 readme.md
+22/01/2026  11:39             2.471 style.css
+22/01/2026  12:10             3.148 teclado.js
+22/01/2026  11:40             2.309 utilidad.js
+               9 archivos         17.947 bytes
+
+     Total de archivos en la lista:
+               9 archivos         17.947 bytes
+               2 dirs  835.006.160.896 bytes libres

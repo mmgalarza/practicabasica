@@ -1,0 +1,21 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake\10-cronometro
+
+04/02/2026  04:49    <DIR>          .
+04/02/2026  04:49    <DIR>          ..
+21/01/2026  04:27               621 c2.css
+21/01/2026  05:07             1.277 c2.html
+04/02/2026  04:48               730 c2.js
+24/01/2026  05:39               730 c2.js.bak
+21/01/2026  05:41               559 correccion.md
+24/01/2026  05:38             1.266 crono.js
+04/02/2026  04:49                 0 files.txt
+04/02/2026  04:48            32.078 lookme.png
+04/02/2026  04:49                 0 readme.md
+               9 archivos         37.261 bytes
+
+     Total de archivos en la lista:
+               9 archivos         37.261 bytes
+               2 dirs  835.007.238.144 bytes libres

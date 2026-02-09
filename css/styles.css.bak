@@ -1,0 +1,87 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Poppins', sans-serif;
+}
+/* Estilo de la foto de perfil */
+.img-profile {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.img-profile:hover {
+    transform: scale(1.05);
+}
+
+/* Personalización de pestañas */
+.nav-tabs .nav-link {
+    color: #495057;
+    font-weight: 500;
+    border: none;
+    border-bottom: 3px solid transparent;
+    margin: 0 5px;
+}
+
+.nav-tabs .nav-link.active {
+    color: #0d6efd;
+    background: transparent;
+    border-bottom: 3px solid #0d6efd;
+}
+
+/* Contenedor del Iframe */
+.ratio-16x9 {
+    --bs-aspect-ratio: 55%; /* Ajuste para que sea más alto */
+    background-color: #fff;
+}
+
+iframe {
+    border: none;
+}
+
+.sidebar-nav {
+	height: 70vh;
+	overflow-y: auto;
+	border-right: 1px solid #dee2e6;
+}
+
+.sidebar-nav .nav-link {
+	padding: 0.5rem 1rem;
+	border-radius: 0.375rem;
+	margin-bottom: 2px;
+	color: #495057;
+	font-size: 0.9rem;
+}
+
+.sidebar-nav .nav-link:hover {
+	background-color: #f8f9fa;
+}
+
+.sidebar-nav .nav-link.active {
+	background-color: #0d6efd;
+	color: white;
+	font-weight: 500;
+}
+
+.sidebar-nav .nav-link i {
+	width: 20px;
+	text-align: center;
+	margin-right: 8px;
+}
+
+.project-viewer {
+	height: 70vh;
+	border-radius: 0.375rem;
+}
+
+
+
+@media (max-width: 768px) {
+	.sidebar-nav {
+		height: auto;
+		max-height: 200px;
+		border-right: none;
+		border-bottom: 1px solid #dee2e6;
+		margin-bottom: 1rem;
+	}
+}

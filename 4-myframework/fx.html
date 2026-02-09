@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo FX</title>
+
+  <!-- Tu CSS de botones -->
+  <link rel="stylesheet" href="css/card.css">
+    <link rel="stylesheet" href="css/button.css">
+    <link rel="stylesheet" href="css/fx.css">
+
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #ffffff;
+      padding: 20px;
+    }
+
+    h1 { margin-bottom: 20px; }
+
+    .section {
+      margin-bottom: 40px;
+    }
+
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    /* Details tweaks */
+    details summary { list-style:none; cursor:pointer; }
+    details[open] .card-body { display:block; }
+  </style>
+</head>
+<body>
+
+<h1>Clase FX - Efectos visuales</h1>
+
+<div class="section">
+  <h2>Botones con FX</h2>
+  <div class="grid">
+    <button class="btn btn-primary fx fx-hover-lift fx-shadow-md">Lift + Shadow</button>
+    <button class="btn btn-info fx fx-hover-scale fx-shadow-sm">Scale + Shadow</button>
+    <button class="btn btn-warning fx fx-hover-rotate fx-glow-md">Rotate + Glow</button>
+    <button class="btn btn-alert fx fx-pulse fx-glow-lg">Pulse + Glow</button>
+    <button class="btn btn-secondary fx fx-bounce fx-shadow-lg">Bounce + Shadow</button>
+    <button class="btn btn-clear fx fx-hover-bright fx-opacity">Bright + Opacity</button>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Cards con FX</h2>
+  <div class="grid">
+    <div class="card card-alert fx fx-hover-lift fx-shadow-md">
+      <div class="card-header">Alerta</div>
+      <div class="card-body">Mensaje urgente con lift y sombra.</div>
+      <div class="card-footer">
+        <button class="btn btn-alert">Cerrar</button>
+        <button class="btn btn-primary">Aceptar</button>
+      </div>
+    </div>
+
+    <div class="card card-info fx fx-hover-scale fx-glow-sm">
+      <div class="card-header">Información</div>
+      <div class="card-body">Card informativa con escala y glow sutil.</div>
+    </div>
+
+    <div class="card card-warning fx fx-bounce fx-glow-md">
+      <div class="card-header">Advertencia</div>
+      <div class="card-body">Card de advertencia con animación bounce y glow.</div>
+      <div class="card-footer">
+        <button class="btn btn-warning">Ok</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Details con FX</h2>
+  <div class="grid">
+    <details class="card card-info fx fx-hover-lift fx-shadow-md">
+      <summary class="card-header">Detalles expandibles</summary>
+      <div class="card-body">Contenido extra visible al abrir el detalle.</div>
+      <div class="card-footer">
+        <button class="btn btn-info">Aceptar</button>
+      </div>
+    </details>
+
+    <details class="card card-alert fx fx-hover-scale fx-glow-md">
+      <summary class="card-header">Alerta Expandible</summary>
+      <div class="card-body">Contenido de alerta expandible con efectos.</div>
+      <div class="card-footer">
+        <button class="btn btn-alert">Cerrar</button>
+      </div>
+    </details>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card-ficha { border: none; border-radius: 15px; overflow: hidden; }
+        .header-ficha { background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%); color: white; }
+        .tech-badge { background-color: #e9ecef; color: #495057; border-radius: 20px; padding: 5px 15px; font-size: 0.85rem; font-weight: 600; display: inline-block; margin: 2px; }
+        .preview-img { transition: transform 0.3s ease; cursor: pointer; border-radius: 8px; }
+        .preview-img:hover { transform: scale(1.02); }
+        
+        /* AÑADIDOS para ajustar el contenido adicional */
+        .section-title { color: #0d6efd; border-bottom: 2px solid #0d6efd; padding-bottom: 8px; margin-top: 30px; margin-bottom: 20px; }
+        .code-block { background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0d6efd; margin: 15px 0; font-family: 'Courier New', monospace; font-size: 0.9em; }
+        .feature-list li { margin-bottom: 8px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table th, table td { padding: 12px; text-align: left; border: 1px solid #dee2e6; }
+        table th { background-color: #f8f9fa; font-weight: 600; }
+        .architecture-box { background: #f8f9fa; border-radius: 10px; padding: 20px; margin: 20px 0; border-left: 4px solid #0d6efd; }
+        .layer-diagram { display: flex; justify-content: space-between; margin: 25px 0; }
+        .layer-step { text-align: center; flex: 1; padding: 15px; }
+        .validation-icon { width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; }
+    </style>
+</head>
+<body class="py-4 bg-white">
+
+<div class="container mw-100">
+    <div class="row">
+        <div class="col">
+
+            <!-- SECCIÓN DESCRIPCIÓN -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-info-circle me-2"></i>Descripción</h5>
+                <p class="text-secondary">
+                    Este proyecto eleva la gestión de formularios integrando <strong>validaciones nativas de HTML5</strong> con un <strong>Servicio de Validación Personalizado</strong>. No solo verifica formatos, sino que aplica reglas de integridad de datos complejas.
+                </p>
+            </section>
+
+            <!-- TABLA DE INFORMACIÓN -->
+            <div class="table-responsive mb-4">
+                <table class="table table-sm table-borderless bg-light rounded p-2">
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold text-primary" style="width: 30%">Tipo:</td>
+                            <td>Sistema de Validación Avanzada</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Enfoque:</td>
+                            <td>Lógica de Negocio Profesional</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Validación:</td>
+                            <td>3 Capas (HTML5 + Servicio + Helper)</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Algoritmos:</td>
+                            <td>DNI y Cálculo de Edad</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- TECNOLOGÍAS APLICADAS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-cpu me-2"></i>Tecnologías Aplicadas</h5>
+                <div class="mt-2">
+                    <span class="tech-badge"><i class="bi bi-bootstrap me-1 text-purple"></i>Bootstrap 5</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-js me-1 text-warning"></i>JavaScript ES6+</span>
+                    <span class="tech-badge"><i class="bi bi-shield-check me-1 text-success"></i>Validación Multi-capa</span>
+                    <span class="tech-badge"><i class="bi bi-calculator me-1 text-primary"></i>Algoritmos DNI</span>
+                    <span class="tech-badge"><i class="bi bi-calendar-check me-1 text-info"></i>Cálculo de Edad</span>
+                    <span class="tech-badge"><i class="bi bi-database me-1 text-danger"></i>Persistencia Asíncrona</span>
+                </div>
+            </section>
+
+            <!-- ARQUITECTURA DE VALIDACIÓN -->
+            <section class="mb-4">
+                <div class="architecture-box">
+                    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-layers me-2"></i>💡 Arquitectura: Validación en Tres Capas</h5>
+                    <p class="text-secondary">
+                        El sistema asegura la calidad de los datos a través de tres niveles de control:
+                    </p>
+                    
+                    <!-- DIAGRAMA DE CAPAS -->
+                    <div class="layer-diagram">
+                        <div class="layer-step">
+                            <div class="validation-icon bg-primary text-white">
+                                <i class="bi bi-input-cursor-text" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">1. Capa de UI (HTML5)</h6>
+                            <p class="small text-muted mb-0">
+                                <code>pattern</code>, <code>required</code>, <code>minlength</code>
+                            </p>
+                        </div>
+                        <div class="layer-step">
+                            <div class="validation-icon bg-info text-white">
+                                <i class="bi bi-gear" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">2. Capa de Lógica</h6>
+                            <p class="small text-muted mb-0">
+                                <code>CandidatoService</code><br>
+                                Algoritmos DNI y Edad
+                            </p>
+                        </div>
+                        <div class="layer-step">
+                            <div class="validation-icon bg-success text-white">
+                                <i class="bi bi-tools" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">3. Capa de Adaptación</h6>
+                            <p class="small text-muted mb-0">
+                                <code>utiles.js</code><br>
+                                Normalización de datos
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-4">
+                            <div class="bg-white p-3 rounded border">
+                                <h6 class="fw-bold"><i class="bi bi-input-cursor-text me-2 text-primary"></i>Capa UI (HTML5)</h6>
+                                <ul class="small text-muted mb-0 ps-3">
+                                    <li>Atributos nativos: <code>pattern</code> (RegEx)</li>
+                                    <li>Validación en cliente: <code>required</code></li>
+                                    <li>Tipos específicos: <code>url</code>, <code>email</code></li>
+                                    <li>Restricciones: <code>minlength</code>, <code>maxlength</code></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="bg-white p-3 rounded border">
+                                <h6 class="fw-bold"><i class="bi bi-gear me-2 text-info"></i>Capa Lógica (Servicio)</h6>
+                                <ul class="small text-muted mb-0 ps-3">
+                                    <li>Cálculo letra DNI (módulo 23)</li>
+                                    <li>Verificación mayoría de edad (+18)</li>
+                                    <li>Métodos privados de validación</li>
+                                    <li>Reglas de integridad complejas</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="bg-white p-3 rounded border">
+                                <h6 class="fw-bold"><i class="bi bi-tools me-2 text-success"></i>Capa Adaptación (Helper)</h6>
+                                <ul class="small text-muted mb-0 ps-3">
+                                    <li>Normalización de datos del DOM</li>
+                                    <li>Conversión fechas <code>yyyy-mm-dd</code></li>
+                                    <li>Formato <code>dd/mm/aaaa</code></li>
+                                    <li>Preparación para servicio</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FUNCIONALIDADES TÉCNICAS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-tools me-2"></i>🚀 Funcionalidades Técnicas</h5>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-id-card me-2"></i>Algoritmo DNI Avanzado</h6>
+                            <p class="small text-muted mb-0">
+                                El servicio limpia guiones y espacios automáticamente y verifica si la letra corresponde matemáticamente al número mediante módulo 23.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-calendar-date me-2"></i>Cálculo de Edad Dinámico</h6>
+                            <p class="small text-muted mb-0">
+                                Compara fecha actual con nacimiento, gestionando años bisiestos y meses pendientes para validar mayoría de edad (+18).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-chat-left-text me-2"></i>Feedback en Tiempo Real</h6>
+                            <p class="small text-muted mb-0">
+                                Uso de <code>setCustomValidity</code> para inyectar mensajes de error personalizados en el flujo de validación de Bootstrap 5.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-hourglass-split me-2"></i>Persistencia Asíncrona</h6>
+                            <p class="small text-muted mb-0">
+                                Simula petición a servidor antes de permitir el disparo del cliente de correo (<code>mailto</code>).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ORGANIZACIÓN DEL CÓDIGO -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-folder me-2"></i>🛠️ Organización del Código</h5>
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Archivo</th>
+                                <th>Función</th>
+                                <th>Responsabilidad</th>
+                                <th>Tecnología</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>index.html</code></td>
+                                <td>Interfaz de Usuario</td>
+                                <td>Formulario con Floating Labels y contenedores <code>invalid-feedback</code></td>
+                                <td><span class="badge bg-success">HTML5/Bootstrap</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>service.js</code></td>
+                                <td>Inteligencia del Sistema</td>
+                                <td>Clase <code>CandidatoService</code> con lógica de validación compleja</td>
+                                <td><span class="badge bg-warning text-dark">JavaScript POO</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>controller.js</code></td>
+                                <td>Orquestador</td>
+                                <td>Captura el <code>submit</code> y coordina mensajes de error</td>
+                                <td><span class="badge bg-info">JavaScript DOM</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>utiles.js</code></td>
+                                <td>Helper de Datos</td>
+                                <td>Contiene <code>formDataByIds</code> para extraer datos limpios y tipados</td>
+                                <td><span class="badge bg-primary">JavaScript Util</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- CÓMO EJECUTAR -->
+            <section class="mb-4">
+                <div class="bg-light p-4 rounded border">
+                    <h6 class="fw-bold text-primary mb-3"><i class="bi bi-play-circle me-2"></i>📂 Cómo ejecutar</h6>
+                    <ol class="feature-list">
+                        <li>Abre el archivo <a href="index.html" class="text-decoration-none">index.html</a> en tu navegador.</li>
+                        <li>Prueba a introducir un <strong>DNI con letra incorrecta</strong> para ver el trigger de error del algoritmo.</li>
+                        <li>Ingresa una <strong>fecha de nacimiento de un menor de edad</strong> para validar el cálculo de edad.</li>
+                        <li>Observa cómo el sistema proporciona <strong>mensajes de error personalizados</strong> para cada validación fallida.</li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- EJEMPLO DE CÓDIGO - ALGORITMO DNI -->
+            <section class="mb-4">
+                <h5 class="section-title">💻 Ejemplo: Algoritmo de Validación DNI</h5>
+                <div class="code-block">
+                    <pre>class CandidatoService {
+    // Tabla de letras DNI españolas (módulo 23)
+    static LETRAS_DNI = "TRWAGMYFPDXBNJZSQVHLCKE";
+
+    validarDNI(dniCompleto) {
+        // Limpiar guiones y espacios
+        const limpio = dniCompleto.replace(/[-\s]/g, '').toUpperCase();
+        
+        // Verificar formato básico: 8 números + 1 letra
+        if (!/^\d{8}[A-Z]$/.test(limpio)) {
+            return { valido: false, error: "Formato DNI incorrecto" };
+        }
+
+        const numero = parseInt(limpio.slice(0, 8), 10);
+        const letraIngresada = limpio.charAt(8);
+        const letraCalculada = this.calcularLetraDNI(numero);
+
+        if (letraIngresada !== letraCalculada) {
+            return { 
+                valido: false, 
+                error: `Letra incorrecta. Debería ser ${letraCalculada}` 
+            };
+        }
+
+        return { valido: true, numero, letra: letraCalculada };
+    }
+
+    calcularLetraDNI(numero) {
+        const indice = numero % 23;
+        return CandidatoService.LETRAS_DNI.charAt(indice);
+    }
+
+    validarMayoriaEdad(fechaNacimiento) {
+        const hoy = new Date();
+        const nacimiento = new Date(fechaNacimiento);
+        
+        let edad = hoy.getFullYear() - nacimiento.getFullYear();
+        const mes = hoy.getMonth() - nacimiento.getMonth();
+        
+        if (mes < 0 || (mes === 0 && hoy.getDate() < nacimiento.getDate())) {
+            edad--;
+        }
+        
+        if (edad < 18) {
+            return { 
+                valido: false, 
+                error: "Debe ser mayor de 18 años" 
+            };
+        }
+        
+        return { valido: true, edad };
+    }
+}</pre>
+                </div>
+            </section>
+
+            <!-- NOTA FINAL -->
+            <section class="mb-4">
+                <div class="bg-light p-4 rounded border">
+                    <h6 class="fw-bold text-primary"><i class="bi bi-info-circle me-2"></i>📝 Nota de Remake</h6>
+                    <p class="mb-0 text-secondary">
+                        Este proyecto demuestra cómo manejar formularios profesionales donde la validación visual de Bootstrap no es suficiente y se requiere lógica de servidor (o servicio) para garantizar la veracidad de la información.
+                    </p>
+                </div>
+            </section>
+
+            <!-- TABLA DE VALIDACIONES -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-shield-check me-2"></i>🛡️ Validaciones Implementadas</h5>
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Campo</th>
+                                <th>Validación HTML5</th>
+                                <th>Validación Servicio</th>
+                                <th>Mensaje de Error</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>DNI</strong></td>
+                                <td><code>pattern="^\d{8}[A-Za-z]$"</code></td>
+                                <td>Algoritmo módulo 23 con tabla letras</td>
+                                <td>"Letra incorrecta. Debería ser X"</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Fecha Nacimiento</strong></td>
+                                <td><code>type="date"</code></td>
+                                <td>Cálculo edad exacta (+18 años)</td>
+                                <td>"Debe ser mayor de 18 años"</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Email</strong></td>
+                                <td><code>type="email"</code></td>
+                                <td>Formato estándar RFC 5322</td>
+                                <td>"Introduzca un email válido"</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Teléfono</strong></td>
+                                <td><code>pattern="^\d{9}$"</code></td>
+                                <td>Longitud exacta 9 dígitos</td>
+                                <td>"Teléfono debe tener 9 dígitos"</td>
+                            </tr>
+                            <tr>
+                                <td><strong>URL Portfolio</strong></td>
+                                <td><code>type="url"</code></td>
+                                <td>Formato URL válido</td>
+                                <td>"Introduzca una URL válida"</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+<div class="bg-white text-center py-3 text-muted mt-4">
+    <small>Sistema de validación avanzada con lógica de negocio - Algoritmos DNI y cálculo de edad profesional</small>
+</div>
+
+</body>
+</html>

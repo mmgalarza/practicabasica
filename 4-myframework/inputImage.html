@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Subida de Varias Imágenes</title>
+<link rel="stylesheet" href="css/inputImage.css">
+<script src="js/inputImage.js" defer></script>
+</head>
+
+<body>
+    <div class="campo">
+        <label for="inputImageFile">Adjunte las imagenes:</label>
+        <div class="input-image">
+
+            <div class="input-image-box" id="upImageBox">
+                <p><strong>Haz clic o arrastra imágenes aquí</strong></p>
+                <input type="file" id="inputImageFile" accept="image/*" multiple />
+                <div id="imagePreviewGrid" class="image-preview-grid"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

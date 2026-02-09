@@ -1,0 +1,20 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake\12-BTForm-contacta
+
+04/02/2026  06:52    <DIR>          .
+04/02/2026  06:52    <DIR>          ..
+21/01/2026  19:34             1.706 controller.js
+04/02/2026  06:52                 0 files.txt
+21/01/2026  19:38             3.032 index.html
+04/02/2026  06:52                21 lookme.png
+04/02/2026  06:52                21 readme.html
+04/02/2026  06:52                21 readme.md
+21/01/2026  19:08             2.023 service.js
+21/01/2026  18:55             1.645 style.css
+               8 archivos          8.469 bytes
+
+     Total de archivos en la lista:
+               8 archivos          8.469 bytes
+               2 dirs  835.006.230.528 bytes libres

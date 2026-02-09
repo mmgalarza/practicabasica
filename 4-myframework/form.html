@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario Moderno</title>
+  <link rel="stylesheet" href="css/form.css">
+</head>
+
+<body>
+<section class="form">
+  <h2>Formulario Estandar</h2>
+  <form method="post" action="#" enctype="application/x-www-form-urlencoded">
+    <!-- NOMBRE Y APELLIDOS -->
+    <div class="fila">
+      <div class="campo">
+        <label>Nombre</label>
+        <input type="text" 
+               placeholder="Ej: Manuel" 
+               required minlength="2" 
+               maxlength="50" 
+               pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,50}" 
+               title="Solo letras y espacios, entre 2 y 50 caracteres"/>
+      </div>
+
+      <div class="campo">
+        <label>Apellidos</label>
+        <input type="text" 
+               placeholder="Ej: García López" 
+               required minlength="2" 
+               maxlength="80" 
+               pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,80}" 
+               title="Solo letras y espacios, entre 2 y 80 caracteres"/>
+      </div>
+    </div>
+
+    <!-- DNI/NIE Y TELÉFONO -->
+    <div class="fila">
+      <div class="campo">
+        <label>DNI / NIE</label>
+        <input type="text" 
+               placeholder="12345678A / X1234567B" 
+               required 
+               pattern="^[XYZ]?\d{7,8}[A-Z]$" 
+               title="Formato DNI/NIE válido: 12345678A o X1234567B"/>
+      </div>
+
+      <div class="campo">
+        <label>Teléfono</label>
+        <input type="tel" 
+               placeholder="612345678" 
+               required 
+               pattern="[6-9][0-9]{8}" 
+               title="Teléfono válido España, 9 dígitos comenzando con 6-9"/>
+      </div>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="campo">
+      <label>Email</label>
+      <input type="email" 
+             placeholder="tuemail@correo.com" 
+             required 
+             pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" 
+             title="Introduce un email válido"/>
+    </div>
+
+    <!-- DIRECCIÓN -->
+    <div class="fila">
+      <div class="campo">
+        <label>Calle y número</label>
+        <input type="text" placeholder="Calle Mayor 123"/>
+      </div>
+
+      <div class="campo">
+        <label>Código Postal</label>
+        <input type="text" 
+               placeholder="28080" 
+               required 
+               pattern="\d{5}" 
+               title="Código Postal válido España, 5 dígitos"/>
+      </div>
+
+      <div class="campo">
+        <label>Provincia</label>
+        <select>
+          <option value="">Seleccionar</option>
+          <option>Madrid</option>
+          <option>Barcelona</option>
+          <option>Valencia</option>
+          <option>Sevilla</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- FECHA Y HORA -->
+    <div class="fila">
+      <div class="campo">
+        <label>Fecha</label>
+        <input type="date"/>
+      </div>
+
+      <div class="campo">
+        <label>Hora</label>
+        <input type="time"/>
+      </div>
+
+      <div class="campo">
+        <label>Cantidad</label>
+        <input type="number" min="1" max="100" value="1"/>
+      </div>
+    </div>
+
+    <!-- CHECKBOX -->
+    <div class="campo">
+      <label>Opciones</label>
+      <div class="opciones">
+        <label><input type="checkbox" required/> Acepto términos</label>
+        <label><input type="checkbox"/> Deseo recibir ofertas</label>
+      </div>
+    </div>
+
+    <!-- RADIO -->
+    <div class="campo">
+      <label>Contacto preferido</label>
+      <div class="opciones">
+        <label><input type="radio" name="contacto" value="email" required/> Email</label>
+        <label><input type="radio" name="contacto" value="telefono"/> Teléfono</label>
+        <label><input type="radio" name="contacto" value="whatsapp"/> WhatsApp</label>
+      </div>
+    </div>
+
+    <!-- TEXTAREA -->
+    <div class="campo">
+      <label>Comentarios</label>
+      <textarea placeholder="Escribe tus observaciones..."></textarea>
+    </div>
+
+    <!-- BOTONES -->
+    <div class="botones">
+      <button type="submit" class="btn btn-primary">Enviar</button>
+      <button type="reset" class="btn btn-secondary">Limpiar</button>
+      <button type="button" class="btn btn-alert">Cancelar</button>
+    </div>
+  </form>
+</section>
+</body>
+</html>

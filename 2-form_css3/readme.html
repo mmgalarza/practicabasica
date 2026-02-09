@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card-ficha { border: none; border-radius: 15px; overflow: hidden; }
+        .header-ficha { background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%); color: white; }
+        .tech-badge { background-color: #e9ecef; color: #495057; border-radius: 20px; padding: 5px 15px; font-size: 0.85rem; font-weight: 600; display: inline-block; margin: 2px; }
+        .preview-img { transition: transform 0.3s ease; cursor: pointer; border-radius: 8px; }
+        .preview-img:hover { transform: scale(1.02); }
+        
+        /* AÑADIDOS para ajustar el contenido adicional */
+        .section-title { color: #0d6efd; border-bottom: 2px solid #0d6efd; padding-bottom: 8px; margin-top: 30px; margin-bottom: 20px; }
+        .code-block { background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0d6efd; margin: 15px 0; }
+        .feature-list li { margin-bottom: 8px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table th, table td { padding: 12px; text-align: left; border: 1px solid #dee2e6; }
+        table th { background-color: #f8f9fa; font-weight: 600; }
+    </style>
+</head>
+<body class="py-4 bg-white">
+
+<div class="container mw-100">
+    <div class="row">
+        <div class="col">
+
+            <!-- SECCIÓN ORIGINAL (sin cambios) -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-info-circle me-2"></i>Descripción</h5>
+                <p class="text-secondary">
+                    Plataforma <strong>One-Page</strong> diseñada para la gestión y solicitud de servicios técnicos. 
+                    Enfocada en semántica, accesibilidad y una estructura organizada de contenidos para una experiencia profesional.
+                </p>
+            </section>
+
+            <div class="table-responsive mb-4">
+                <table class="table table-sm table-borderless bg-light rounded p-2">
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold text-primary" style="width: 30%">Tipo:</td>
+                            <td>Landing Page / SPA Estática</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Sector:</td>
+                            <td>Servicios Técnicos y Mantenimiento</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Finalidad:</td>
+                            <td>Práctica académica de maquetación</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-cpu me-2"></i>Tecnologías Aplicadas</h5>
+                <div class="mt-2">
+                    <span class="tech-badge"><i class="bi bi-filetype-html me-1 text-danger"></i>HTML5 Semántico</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-css me-1 text-primary"></i>CSS3 Layouts</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-js me-1 text-warning"></i>JS Interactivo</span>
+                    <span class="tech-badge"><i class="bi bi-universal-access me-1 text-success"></i>ARIA Access</span>
+                    <span class="tech-badge"><i class="bi bi-image me-1 text-info"></i>WebP / SVG</span>
+                </div>
+            </section>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <h6 class="fw-bold"><i class="bi bi-check2-all me-2"></i>Core Features</h6>
+                    <ul class="small text-muted ps-3">
+                        <li>SEO On-Page (Meta-tags)</li>
+                        <li>UX: Navegación por anclas</li>
+                        <li>Formularios con Fieldset</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h6 class="fw-bold"><i class="bi bi-shield-check me-2"></i>Seguridad/Extras</h6>
+                    <ul class="small text-muted ps-3">
+                        <li>Validación nativa Frontend</li>
+                        <li>Integración de Mapas (iFrame)</li>
+                        <li>Video Hero optimizado</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CONTENIDO ADICIONAL AÑADIDO -->
+            <section class="mt-5">
+                <h2 class="section-title">📐 Arquitectura de Estilos (CSS3 Moderno)</h2>
+                <p>El proyecto utiliza una metodología modular para la gestión de hojas de estilo, facilitando el mantenimiento y la escalabilidad.</p>
+                
+                <h5 class="mt-3">Selectores de Nueva Generación</h5>
+                <ul class="feature-list">
+                    <li><strong>Lógica con <code>:has()</code></strong>: Se ha implementado una arquitectura de "estilo reactivo" donde el contenedor padre reacciona al estado de los hijos. Por ejemplo, los asteriscos de obligatoriedad se generan automáticamente si el input contiene el atributo <code>required</code>.</li>
+                    <li><strong>Validación Nativa</strong>: El feedback visual (colores de error/éxito) no depende de clases manuales de JS, sino de las pseudoclases nativas <code>:valid</code> e <code>:invalid</code> del navegador.</li>
+                    <li><strong>Modularidad con <code>@import</code></strong>: El archivo <code>formreg.css</code> actúa como un orquestador, importando archivos específicos para efectos (<code>fx.css</code>), visualización (<code>display.css</code>) y componentes (<code>panel.css</code>).</li>
+                </ul>
+
+                <h2 class="section-title mt-5">🧠 Lógica de Programación (ES6+)</h2>
+                <p>La interactividad se basa en JavaScript moderno, priorizando la experiencia de usuario (UX) y la integridad de los datos.</p>
+                
+                <h5 class="mt-3">Gestión de Diálogos y Promesas</h5>
+                <ul class="feature-list">
+                    <li><strong>Confirmación Asíncrona</strong>: La función <code>confirma(msg)</code> encapsula un elemento <code>&lt;dialog&gt;</code> dentro de una <strong>Promise</strong>, permitiendo detener el flujo del programa hasta que el usuario tome una decisión.</li>
+                    <li><strong>Generación Dinámica</strong>: Los modales de alerta y confirmación se inyectan en el DOM solo cuando son necesarios, optimizando el rendimiento inicial de la página.</li>
+                </ul>
+
+                <h5 class="mt-3">Procesamiento de Datos</h5>
+                <ul class="feature-list">
+                    <li><strong>API Fetch</strong>: El envío de datos se realiza de forma asíncrona mediante peticiones <code>POST</code> con encabezados <code>application/json</code>.</li>
+                    <li><strong>FileReader</strong>: Integración con la API de archivos para la previsualización de imágenes (<code>Base64</code>) en tiempo real antes del envío al servidor.</li>
+                </ul>
+
+                <h2 class="section-title mt-5">♿ Accesibilidad y Semántica (WCAG 2.1)</h2>
+                <p>El formulario ha sido auditado para cumplir con estándares de accesibilidad:</p>
+                
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th align="left">Elemento</th>
+                            <th align="left">Técnica Aplicada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Agrupación</strong></td>
+                            <td>Uso de <code>fieldset</code> para separar Datos Personales de Clases Académicas.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Lectores de pantalla</strong></td>
+                            <td>Implementación de <code>aria-labelledby</code> para dar contexto a grupos de Radio y Checkbox.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Navegación</strong></td>
+                            <td>Control de foco y uso de la etiqueta <code>sr-only</code> para descripciones no visuales.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Validación</strong></td>
+                            <td>Uso de <code>setCustomValidity</code> y <code>reportValidity</code> para mensajes de error accesibles.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2 class="section-title mt-5">📁 Estructura de Archivos</h2>
+                <ul class="feature-list">
+                    <li><code>/css</code>: Hojas de estilo modulares (Variables, efectos, componentes).</li>
+                    <li><code>/js</code>: Scripts especializados (Lógica principal, previsualización de imagen).</li>
+                    <li><code>/images</code>: Recursos vectoriales (SVG) para iconos e interfaz.</li>
+                </ul>
+            </section>
+        </div>
+    </div>
+</div>
+
+<div class="bg-white text-center py-3 text-muted mt-4">
+    <small>Proyecto perteneciente al Certificado de Profesionalidad IFCD0110</small>
+</div>
+
+</body>
+</html>

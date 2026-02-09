@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario Moderno</title>
+  <link rel="stylesheet" href="css/formreg.css">
+  <script src="js/formreg.js" defer></script>
+   <script src="js/inputfotoperfil.js" defer></script>
+</head>
+
+<body>
+<section class="form">
+  <h2>Registro de usuario</h2>
+  <form id="frmReg" method="post" action="#" enctype="application/x-www-form-urlencoded">
+    <!--- FOTO PERFIL --->
+    <div class="campo foto-perfil fx-hover-bright">
+      <label class="foto-perfil-btn fx fx-hover-rotate" for="inputFotoPerfil">
+        <img src="images/vectores/camara.svg" width="24" height="24" alt="camara de fotos" />
+      </label>
+      <input type="file" id="inputFotoPerfil" accept="image/*" required/>
+      <div class="foto-perfil-preview" id="fotoPerfilPreview">
+        <svg srcxmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path
+            d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.7-9.8 5v2.7h19.6v-2.7c0-3.3-6.5-5-9.8-5z" />
+        </svg>
+      </div>
+    </div>
+    
+    <!-- NOMBRE Y APELLIDOS -->
+    <div class="d-flex flex-justify-between gap-4">
+      <div class="campo flex-1">
+        <label>Nombre</label>
+        <input type="text"
+               name="nombreReg"
+               placeholder="Ej: Manuel" 
+               required minlength="2" 
+               maxlength="50" 
+               pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,50}" 
+               title="Solo letras y espacios, entre 2 y 50 caracteres"/>
+      </div>
+
+      <div class="campo flex-1">
+        <label>Apellidos</label>
+        <input type="text" 
+               name="apellidoReg"
+               placeholder="Ej: García López" 
+               required minlength="2" 
+               maxlength="80" 
+               pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,80}" 
+               title="Solo letras y espacios, entre 2 y 80 caracteres"/>
+      </div>
+    </div>
+
+    <div class="d-flex flex-justify-between gap-4">
+      <!-- RADIO -->
+      <div class="campo flex-1">
+        <label>Género</label>
+        <div class="opciones d-flex gap-4">
+          <label><input type="radio" name="generoReg" class="fx fx-hover-scale" value="email" required /> ♂ Hombre</label>
+          <label><input type="radio" name="generoReg" class="fx fx-hover-scale" value="telefono" /> ♀ Mujer</label>
+        </div>
+      </div>
+
+      <!-- EMAIL -->
+      <div class="campo flex-1">
+        <label>Email</label>
+        <input
+          type="email"
+          name="emailReg"
+          placeholder="tuemail@correo.com"
+          required
+          pattern="[a-z0-9.%+\-_]+@[a-z0-9.\-]+\.[a-z]{2,}$"
+          title="Introduce un email válido" />
+      </div>
+    </div>
+    <!--- PASSWORDs -->  
+    <div class="d-flex flex-justify-between gap-4">
+        <!--- PASSWORD ORIGINAL -->
+        <div class="campo flex-1">
+            <label for="pass">Contraseña</label>
+            <input
+                id="pass"
+                type="password"
+                name="passReg"
+                placeholder="Mínimo 8 digitos, 1 simbolo, 1 mayus. y minusculas."
+                required
+                pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\W).{8,}$"
+                title="introduce una contraseña válida" />
+            
+        </div>
+        <!--- PASSWORD CONFIRMADA -->
+        <div class="campo flex-1">
+            <label>Contraseña (Confirmada)</label>
+            <input
+                id="pass2"
+                type="password"
+                name="passConfirm"
+                placeholder="Repite aqui la contraseña por seguridad."
+                required
+                pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\W).{8,}$"
+                title="Repite la contraseña por seguridad" />
+        </div>
+    </div>
+      
+    <!-- CHECKBOXs -->
+    <div class="campo">
+      <label>Opciones</label>
+      <div class="opciones d-flex flex-col">
+        <label><input name="boletin" type="checkbox" required/> Deseo recibir información sobre novedades y ofertas</label>
+        <label><input name="condiciones" type="checkbox" required/> Declaro haber leido y acepto las condiciones generales y la normativa sobre la protección de datos.</label>
+      </div>
+    </div>      
+      
+    <!-- BOTONES -->
+    <div class="botones">
+      <button id="btnOk" type="submit" class="btn btn-primary">Enviar</button>
+      <button id="btnReset" type="reset" class="btn btn-secondary">Limpiar</button>
+      <button id="btnCancel" type="button" class="btn btn-alert">Cancelar</button>
+    </div>
+  </form>
+</section>
+</body>
+</html>

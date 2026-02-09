@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Title</title>
+        <link rel="stylesheet" href="css/dialog.css">
+    </head>
+    <body>
+    <button class="dlg-open">Abrir diálogo</button>
+
+    <dialog class="dlg dlg-info">
+        <h2 class="dlg-title">Alerta</h2>
+        <p class="dlg-body">Esto es un mensaje muy importante.</p>
+
+        <div class="dlg-actions">
+            <button class="dlg-close btn btn-secondary">Cerrar</button>
+        </div>
+    </dialog>
+
+<script>
+    const dlg = document.querySelector(".dlg");
+    const btnClose = document.querySelector(".dlg-close");
+    const btnOpen = document.querySelector(".dlg-open");
+
+    btnOpen.onclick = () => dlg.showModal();
+    btnClose.onclick = () => dlg.close();
+
+    // Cerrar al hacer click en el "backdrop"
+    dlg.addEventListener("click", (e) => {
+      if (e.target === dlg) dlg.close(); // clic fuera del contenido
+    });
+</script>
+
+</body>
+</html>

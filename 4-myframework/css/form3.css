@@ -1,0 +1,8 @@
+@import url("form.css");
+
+
+.input-image {
+    background: #e6fff8;
+    border: 1px solid var(--form-color-valid-border);
+    border-radius: 8px;
+}

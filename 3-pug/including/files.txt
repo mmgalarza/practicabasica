@@ -1,0 +1,118 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake\5-pugpower
+
+04/02/2026  03:47    <DIR>          .
+04/02/2026  03:47    <DIR>          ..
+04/02/2026  03:43    <DIR>          css
+04/02/2026  03:47                 0 files.txt
+04/02/2026  03:43    <DIR>          images
+12/12/2025  07:19            27.143 layoutGrid2.html
+12/12/2025  07:19             2.989 layoutGrid2.pug
+10/12/2025  09:38             4.378 navbar.pug
+               4 archivos         34.510 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\5-pugpower\css
+
+04/02/2026  03:43    <DIR>          .
+04/02/2026  03:43    <DIR>          ..
+30/11/2025  07:47             1.520 button.css
+09/12/2025  11:53             1.590 buttons.css
+30/11/2025  08:52             1.349 card.css
+30/11/2025  07:48             1.523 dialog.css
+04/12/2025  06:18             3.047 display.css
+03/12/2025  22:03             3.673 form.css
+03/12/2025  19:57               826 formreg.css
+07/12/2025  11:42               756 formu1.css
+01/12/2025  14:23             1.797 fx.css
+29/11/2025  09:35               947 inputfotoperfil.css
+09/12/2025  11:51             2.860 layoutGrid.css
+12/12/2025  07:19             4.214 layoutGrid2.css
+27/11/2025  09:13               494 menu.css
+07/12/2025  09:44             2.390 misitioweb.css
+10/12/2025  09:46             5.991 navbar.css
+30/11/2025  09:39             2.062 panel.css
+09/12/2025  07:08             2.193 sliders.css
+              17 archivos         37.232 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\5-pugpower\images
+
+04/02/2026  03:43    <DIR>          .
+04/02/2026  03:43    <DIR>          ..
+25/11/2025  06:53           118.040 foto_perfil.webp
+04/02/2026  03:43    <DIR>          icon
+04/02/2026  03:43    <DIR>          vectores
+               1 archivos        118.040 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\5-pugpower\images\icon
+
+04/02/2026  03:43    <DIR>          .
+04/02/2026  03:43    <DIR>          ..
+20/01/2016  19:28             4.381 airplane.svg
+20/01/2016  19:28             2.188 bank.svg
+20/01/2016  19:28             2.390 beacon.svg
+20/01/2016  19:28            18.232 beats.svg
+20/01/2016  19:28             1.070 bell.svg
+20/01/2016  19:28             3.448 bicycle.svg
+20/01/2016  19:28             1.410 book.svg
+20/01/2016  19:28             1.119 box.svg
+20/01/2016  19:28             2.002 browser.svg
+20/01/2016  19:28             3.124 bulb.svg
+20/01/2016  19:28             4.353 calendar.svg
+20/01/2016  19:28             5.449 casino.svg
+20/01/2016  19:28             2.266 chair.svg
+20/01/2016  19:28             1.252 chat.svg
+20/01/2016  19:28            52.637 circle.png
+09/12/2025  11:31               617 circledown.svg
+09/12/2025  11:30               617 circledown.svg.bak
+20/01/2016  19:28             1.899 clipboard.svg
+20/01/2016  19:28             1.155 clocks.svg
+20/01/2016  19:28             2.968 compas.svg
+20/01/2016  19:28             3.688 config.svg
+20/01/2016  19:28             2.389 cup.svg
+12/12/2025  07:09               298 facebook.svg
+20/01/2016  19:28             1.136 folder.svg
+20/01/2016  19:28             3.692 football.svg
+20/01/2016  19:28             4.449 gift-box.svg
+20/01/2016  19:28             4.253 headphones.svg
+20/01/2016  19:28             1.758 heart.svg
+20/01/2016  19:28             9.398 laptop.svg
+20/01/2016  19:28             1.613 letter.svg
+20/01/2016  19:28             3.908 like.svg
+12/12/2025  07:06             5.631 logo.svg
+20/01/2016  19:28               657 loop.svg
+20/01/2016  19:28             1.223 mail.svg
+20/01/2016  19:28             1.399 map.svg
+20/01/2016  19:28             1.775 medal.svg
+20/01/2016  19:28             2.079 mic.svg
+20/01/2016  19:28             1.764 milk.svg
+20/01/2016  19:28               682 paper-bag.svg
+20/01/2016  19:28             1.484 pencil.svg
+20/01/2016  19:28             2.194 pencils.svg
+20/01/2016  19:28             2.048 picture.svg
+20/01/2016  19:28             1.806 polaroid.svg
+20/01/2016  19:28             1.752 printer.svg
+20/01/2016  19:28             1.745 retina.svg
+20/01/2016  19:28             1.882 search.svg
+20/01/2016  19:28             1.621 shopping bag.svg
+20/01/2016  19:28             1.476 speed.svg
+20/01/2016  19:28             2.014 stopwatch.svg
+20/01/2016  19:28             3.840 tactics.svg
+20/01/2016  19:28             1.279 toilet-paper.svg
+20/01/2016  19:28             2.516 tweet.svg
+12/12/2025  07:07               676 twitter.svg
+20/01/2016  19:28             2.550 watch.svg
+12/12/2025  07:09               411 youtube.svg
+              55 archivos        193.663 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\5-pugpower\images\vectores
+
+04/02/2026  03:43    <DIR>          .
+04/02/2026  03:43    <DIR>          ..
+29/11/2025  09:22             1.827 camara.svg
+               1 archivos          1.827 bytes
+
+     Total de archivos en la lista:
+              78 archivos        385.272 bytes
+              14 dirs  835.007.475.712 bytes libres

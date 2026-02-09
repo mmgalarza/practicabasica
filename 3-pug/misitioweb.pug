@@ -1,0 +1,98 @@
+html(lang="es")
+    head 
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title Mi sitio web
+        link(rel="stylesheet", href="css/misitioweb.css")
+        script(src="js/misitioweb.js", defer)
+    body
+        .contenedor
+            header 
+                .cabecera 
+                    .cabecera-izq 
+                        h1 Mi sitio web
+                    .cabecera-der
+                        input#buscar(type="text", placeholder="Buscar...")
+                        button#btnBuscar Buscar
+                nav.minav
+                    - 
+                        const items = [ 
+                                { opcion: 'Inicio', enlace: '#inicio' }, 
+                                { opcion: 'Blog', enlace: '#blog' }, 
+                                { opcion: 'Sobre mi', enlace: '#sobre-mi' }, 
+                                { opcion: 'Fotos', enlace: '#fotos' }, 
+                                { opcion: 'Porfolio', enlace: '#porfolio' }, 
+                                { opcion: 'Contacto', enlace: '#contacto' }, 
+                                { opcion: 'Enlaces', enlace: '#enlaces' } 
+                                ];
+                    ul
+                        each item in items
+                            li
+                                a(href=item.enlace) #{item.opcion}
+            .cuerpo
+                sidebar.barra-izq 
+                    .panel#resSobremi 
+                        .panel-header Sobre mí 
+                        .panel-body 
+                            p Hola, soy un apasionado del desarrollo web y me encanta compartir mis conocimientos a través de este sitio.  
+                    .panel#categorias 
+                        -
+                            const categorias = ['Tecnología', 'Programación', 'Diseño Web', 'Tutoriales', 'Noticias'];
+                        .panel-header Categorías 
+                        .panel-body 
+                            ul 
+                                each categoria in categorias
+                                    li 
+                                        a.itm(href="#") #{categoria}
+                    .panel#archivos 
+                        -
+                            const fechas = ['Enero 2024', 'Febrero 2024', 'Marzo 2024', 'Abril 2024', 'Mayo 2024'];
+                        .panel-header Archivos 
+                        .panel-body 
+                            ul 
+                                each fecha in fechas
+                                    li
+                                        a.itm(href="#") #{fecha}
+                    .panel#enlaces 
+                        .panel-header Enlaces 
+                        .panel-body 
+                            -
+                                const enlaces = [
+                                    { url: 'https://www.example.com', texto: 'Ejemplo 1' },
+                                    { url: 'https://www.example2.com', texto: 'Ejemplo 2' },
+                                    { url: 'https://www.example3.com', texto: 'Ejemplo 3' }
+                                ];
+                            ul 
+                                each enlace in enlaces
+                                    li 
+                                        a.itm(href=enlace.url, target="_blank") #{enlace.texto}
+                main.contenido 
+                    section#blog 
+                        - 
+                            const articulos = [
+                                { titulo: 'Mi trayectoria', contenido: 'He trabajado en diversos proyectos de desarrollo web durante los últimos 5 años, especializándome en front-end y diseño responsivo.', fecha: '01-01-2025' },
+                                { titulo: 'Habilidades', contenido: 'Mis habilidades incluyen HTML, CSS, JavaScript, React, y más. Siempre estoy aprendiendo nuevas tecnologías para mejorar mis proyectos.', fecha: '15-01-2025' },
+                                { titulo: 'Pasatiempos', contenido: 'Cuando no estoy codificando, me gusta leer sobre nuevas tendencias tecnológicas, viajar y tomar fotografías.', fecha: '01-02-2025' }
+                            ];
+                        each articulo in articulos
+                            article 
+                                h3 #{articulo.titulo}
+                                .editbar 
+                                    .editbar-header 
+                                        p Publicado el #{articulo.fecha}
+                                    .editbar-body
+                                        -
+                                            const itemsEBar = [
+                                                { texto: 'Editar', enlace: '#' },
+                                                { texto: 'Eliminar', enlace: '#' },
+                                                { texto: 'Compartir', enlace: '#' }
+                                            ];
+                                        ul
+                                            each item in itemsEBar
+                                                li 
+                                                    a(href=item.enlace) #{item.texto}                            
+                                .article-body
+                                    p #{articulo.contenido}
+                                    a(href="#") Seguir leyendo...
+            footer 
+                p &copy; 2025 Mi sitio web. Todos los derechos reservados.

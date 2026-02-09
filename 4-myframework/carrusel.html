@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carrusel Simple</title>
+<link rel="stylesheet" href="css/carrusel.css">
+</head>
+<body>
+
+<section class="carrusel">
+  <h2>Nuestros Productos Destacados</h2>
+  <div class="carousel-container">
+    <div class="carousel-slides" style="transform: translateX(0%);">
+      <div class="carousel-slide">
+        <img src="images/blog1.jpg" alt="Producto 1">
+        <div class="slide-content">
+          <h3>Producto 1</h3>
+          <p>Descripción breve del producto 1, resaltando sus ventajas y características principales.</p>
+        </div>
+      </div>
+      <div class="carousel-slide">
+        <img src="images/blog2.jpg" alt="Producto 2">
+        <div class="slide-content">
+          <h3>Producto 2</h3>
+          <p>Descripción breve del producto 2, enfocándose en los beneficios para el usuario.</p>
+        </div>
+      </div>
+      <div class="carousel-slide">
+        <img src="images/blog3.jpg" alt="Producto 3">
+        <div class="slide-content">
+          <h3>Producto 3</h3>
+          <p>Descripción breve del producto 3, destacando su innovación y diseño moderno.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-buttons">
+      <button id="prev">❮</button>
+      <button id="next">❯</button>
+    </div>
+  </div>
+</section>
+
+<script>
+  const slides = document.querySelector('.carousel-slides');
+  const totalSlides = document.querySelectorAll('.carousel-slide').length;
+  let index = 0;
+
+  document.getElementById('next').addEventListener('click', () => {
+    index = (index + 1) % totalSlides;
+    slides.style.transform = `translateX(-${index * 100}%)`;
+  });
+
+  document.getElementById('prev').addEventListener('click', () => {
+    index = (index - 1 + totalSlides) % totalSlides;
+    slides.style.transform = `translateX(-${index * 100}%)`;
+  });
+</script>
+
+
+
+</body></html>

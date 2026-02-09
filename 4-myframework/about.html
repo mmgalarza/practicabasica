@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sección Sobre Mí</title>
+    <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+
+  <!-- SECCIÓN SOBRE MÍ -->
+  <section id="sobre-mi">
+    <div class="container">
+
+      <!-- Foto con SVG -->
+      <div class="avatar">
+        <svg viewBox="0 0 220 220">
+          <defs>
+            <clipPath id="avatarClip">
+              <circle cx="110" cy="110" r="100"/>
+            </clipPath>
+          </defs>
+          <circle cx="110" cy="110" r="108" fill="none"/>
+          <image 
+            href="images/foto_perfil.webp" 
+            width="220" 
+            height="220" 
+            clip-path="url(#avatarClip)"
+            preserveAspectRatio="xMidYMid slice"
+          />
+        </svg>
+      </div>
+
+      <!-- Contenido -->
+      <div class="sobre-contenido">
+        <h2>Sobre mí</h2>
+        <p>
+          Soy un desarrollador apasionado por crear soluciones claras, eficientes y elegantes.
+          Me gusta convertir ideas complejas en productos simples y bien construidos.
+        </p>
+
+        <ul class="sobre-lista">
+          <li>
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2L2 7l10 5 10-5-10-5zm0 13l-9-4.5v6L12 21l9-4.5v-6L12 15z"/>
+            </svg>
+            +10 años de experiencia creando soluciones
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+            </svg>
+            Enfoque en código limpio y arquitectura sólida
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24">
+              <path d="M3 13h2v-2H3v2zm4 0h14v-2H7v2z"/>
+            </svg>
+            Especializado en front-end, APIs y optimización
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visor y Teclado Alfanumérico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="teclado.js"></script>
+    <script src="utilidad.js"></script>
+    <script src="controller.js" defer></script>
+</head>
+<body class="bg-light">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-xl-9 col-lg-10">
+                <div class="card shadow-sm mb-4 border-0">
+                    <div id="contenedor-visor" class="theme-white">
+                        <div id="texto-visor">Practico 6</div>
+                        <div class="position-absolute top-0 end-0 p-3 d-flex gap-2">                        
+                            <div class="btn-tema" data-tema="purple" style="background-color: #6f42c1;"></div>
+                            <div class="btn-tema" data-tema="green"  style="background-color: #198754;"></div>
+                            <div class="btn-tema" data-tema="black"  style="background-color: #121212;"></div>
+                            <div class="btn-tema" data-tema="white"  style="background-color: #ffffff; border: 1px solid #ddd;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="keyboard-container shadow border">
+                    <div class="key-row">
+                        <button class="btn btn-white btn-key border shadow-sm">1</button>
+                        <button class="btn btn-white btn-key border shadow-sm">2</button>
+                        <button class="btn btn-white btn-key border shadow-sm">3</button>
+                        <button class="btn btn-white btn-key border shadow-sm">4</button>
+                        <button class="btn btn-white btn-key border shadow-sm">5</button>
+                        <button class="btn btn-white btn-key border shadow-sm">6</button>
+                        <button class="btn btn-white btn-key border shadow-sm">7</button>
+                        <button class="btn btn-white btn-key border shadow-sm">8</button>
+                        <button class="btn btn-white btn-key border shadow-sm">9</button>
+                        <button class="btn btn-white btn-key border shadow-sm">0</button>
+                    </div>
+
+                    <div class="key-row">
+                        <button class="btn btn-white btn-key border shadow-sm">Q</button>
+                        <button class="btn btn-white btn-key border shadow-sm">W</button>
+                        <button class="btn btn-white btn-key border shadow-sm">E</button>
+                        <button class="btn btn-white btn-key border shadow-sm">R</button>
+                        <button class="btn btn-white btn-key border shadow-sm">T</button>
+                        <button class="btn btn-white btn-key border shadow-sm">Y</button>
+                        <button class="btn btn-white btn-key border shadow-sm">U</button>
+                        <button class="btn btn-white btn-key border shadow-sm">I</button>
+                        <button class="btn btn-white btn-key border shadow-sm">O</button>
+                        <button class="btn btn-white btn-key border shadow-sm">P</button>
+                    </div>
+
+                    <div class="key-row">
+                        <button class="btn btn-white btn-key border shadow-sm">A</button>
+                        <button class="btn btn-white btn-key border shadow-sm">S</button>
+                        <button class="btn btn-white btn-key border shadow-sm">D</button>
+                        <button class="btn btn-white btn-key border shadow-sm">F</button>
+                        <button class="btn btn-white btn-key border shadow-sm">G</button>
+                        <button class="btn btn-white btn-key border shadow-sm">H</button>
+                        <button class="btn btn-white btn-key border shadow-sm">J</button>
+                        <button class="btn btn-white btn-key border shadow-sm">K</button>
+                        <button class="btn btn-white btn-key border shadow-sm">L</button>
+                        <button class="btn btn-white btn-key border shadow-sm">Ñ</button>
+                    </div>
+
+                    <div class="key-row">
+                        <button class="btn btn-warning btn-key wide shadow-sm"><i class="bi bi-shift-fill"></i></button>
+                        <button class="btn btn-white btn-key border shadow-sm">Z</button>
+                        <button class="btn btn-white btn-key border shadow-sm">X</button>
+                        <button class="btn btn-white btn-key border shadow-sm">C</button>
+                        <button class="btn btn-white btn-key border shadow-sm">V</button>
+                        <button class="btn btn-white btn-key border shadow-sm">B</button>
+                        <button class="btn btn-white btn-key border shadow-sm">N</button>
+                        <button class="btn btn-white btn-key border shadow-sm">M</button>
+                        <button class="btn btn-danger btn-key wide shadow-sm"><i class="bi bi-backspace"></i></button>
+                    </div>
+                    <div class="key-row">
+                        <button class="btn btn-secondary btn-key wide shadow-sm">CTRL</button>
+                        <button class="btn btn-secondary btn-key wide shadow-sm">ALT</button>
+                        <button class="btn btn-white btn-key space border shadow-sm">ESPACIO</button>
+                        <button class="btn btn-primary btn-key wide shadow-sm">ENTER</button>
+                    </div>
+                </div> 
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

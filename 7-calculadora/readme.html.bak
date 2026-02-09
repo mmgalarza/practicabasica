@@ -1,0 +1,41 @@
+<h1>🧮 Smart Calculator Engine (Logic &amp; History)</h1>
+<p><img src="lookme.png" alt="Vista previa de la Calculadora"></p>
+<p>Este proyecto implementa el núcleo lógico de una calculadora avanzada utilizando <strong>JavaScript Vanilla (ES6+)</strong> con un enfoque orientado a objetos y gestión de estado mediante callbacks.</p>
+<h2>💡 Arquitectura del Modelo</h2>
+<p>La clase <code>Calculadora</code> está diseñada para ser totalmente independiente de la interfaz de usuario. Su arquitectura se basa en un flujo de datos unidireccional:</p>
+<ol>
+<li><strong>Input:</strong> Recibe valores y operaciones.</li>
+<li><strong>Procesamiento:</strong> Gestiona acumuladores, buffers y errores (división por cero, formatos inválidos).</li>
+<li><strong>Notificación:</strong> Emite un objeto de estado completo a la Vista cada vez que ocurre un cambio.</li>
+</ol>
+<h2>🚀 Características Destacadas</h2>
+<ul>
+<li><strong>Gestión de Historial:</strong> A diferencia de calculadoras simples, esta mantiene un <code>historyList</code> que registra cada paso de la operación, permitiendo reconstruir la traza de cálculos.</li>
+<li><strong>Reactividad por Callback:</strong> Al instanciar la clase, se pasa una función que recibe automáticamente el <code>valor</code>, si hay <code>isError</code> y el <code>history</code>.</li>
+<li><strong>Tratamiento de Errores Robusto:</strong> Implementa excepciones personalizadas (<code>E_DIV_ZERO</code>, <code>E_FORMATO</code>) que bloquean el estado de la máquina hasta que se realice un <code>clear()</code>.</li>
+<li><strong>Protección de Datos:</strong> El historial se envía a la interfaz como una copia (<code>[...this.historyList]</code>), evitando que la vista pueda corromper el estado interno del modelo.</li>
+</ul>
+<h2>📁 Estructura del Módulo</h2>
+<ul>
+<li><code>calcu.js</code>: Contiene la clase <code>Calculadora</code> (El Modelo).</li>
+<li><code>controller.js</code>: Gestiona la interacción entre el DOM y la lógica de la clase.</li>
+<li><code>calculator.html</code>: Estructura semántica de la calculadora.</li>
+<li><code>calculator.css</code>: Diseño visual (probablemente siguiendo la estética limpia de tus otros proyectos).</li>
+<li><code>lookme.png</code>: Captura de pantalla del resultado visual.</li>
+</ul>
+<h2>🛠️ Ejemplo de Implementación</h2>
+<p>El desacoplamiento es tal, que puedes usar la lógica sin siquiera tener un archivo HTML:</p>
+<pre><code class="language-javascript">const motor = new Calculadora((estado) =&gt; {
+    if (estado.isError) {
+        console.log(&quot;⚠️ Error:&quot;, estado.error);
+    } else {
+        console.log(&quot;📟 Display:&quot;, estado.valor);
+        console.log(&quot;📜 Historial:&quot;, estado.history);
+    }
+});
+
+motor.input(10);
+motor.setOperation(&#39;+&#39;);
+motor.input(5);
+motor.execute(); // Salida: 15
+</code></pre>

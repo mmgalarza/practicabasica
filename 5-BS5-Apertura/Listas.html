@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head>
+		<title>Ejercio 1305.(6.6.2)</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+		<script src="662.js" defer></script>
+	</head>
+<body>
+    <div id="app" class="container-fluid text-bg-light vh-100 d-flex flex-column">
+        <div class="row">
+            <div class="col-12">
+                <h1>Ejercicio 1305.(6.6.2) - Lista</h1>        
+            </div>
+            <div class="col-12">
+                <button id="btnOpen" class="btn btn-primary">Ejecutar</button>        
+            </div>            
+        </div>
+        <hr>
+        <div class="d-flex flex-grow-1">
+            <div id="dialog" class="col-12 oculto bg-warning p-2 d-flex flex-column">
+                <form id="formu">
+                    <div class="row">
+                        <div class="col-12">
+                            <label class="form-label" for="nombre">Elemento:</label>
+                            <input class="form-control"
+                                  id="elemento"
+                                  type="text"
+                                  required
+                                  placeholder="ej. pan"
+                                  pattern="[A-Za-zÁÉÍÓÚÜáéíóúüÑñ\s]{5,50}"
+                                  title="Mínimo 5 letras, solo letras y espacios">                    
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12 mt-2 d-flex justify-content-center gap-2">
+                            <button id="btnOk" type="submit" class="btn btn-primary">añadir</button>
+                            <button id="btnReset" type="reset" class="btn btn-secondary">resetear</button>
+                        </div>
+                    </div>
+                </form>
+                <hr>
+                <div class="row p-2">
+                    <div class="col-11">
+                        <span id="total">(0) Elementos totales</span>
+                    </div>
+                </div>
+                <div class="row flex-grow-1 d-flex justify-content-center">
+                    <div id="resultado" class="col-11 bg-black text-light rounded-2 p-2">
+                        Lista esta vacía.
+                    </div>                                            
+                </div>
+            </div>
+        </div>
+    </div>
+</body>	
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo de Cards</title>
+  <link rel="stylesheet" href="css/card.css"> 
+    <link rel="stylesheet" href="css/button.css"> 
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      padding: 20px;
+      background: #ffffff;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Cards: las cards estan pensadas para adoranar un div o un details.</h1>
+
+<div class="cards-grid">
+
+  <!-- CARD como DIV -->
+  <div class="card card-alert">
+    <div class="card-header">Alerta (DIV)</div>
+    <div class="card-body">Este es un mensaje urgente dentro de un div.</div>
+    <div class="card-footer">
+      <button class="btn btn-alert">Cerrar</button>
+      <button class="btn btn-primary">Aceptar</button>
+    </div>
+  </div>
+
+  <div class="card card-info">
+    <div class="card-header">Info (DIV)</div>
+    <div class="card-body">Este es un mensaje informativo dentro de un div.</div>
+  </div>
+
+  <div class="card card-warning">
+    <div class="card-header">Advertencia (DIV)</div>
+    <div class="card-body">Este es un aviso importante dentro de un div.</div>
+    <div class="card-footer">
+      <button class="btn btn-warning">Entendido</button>
+    </div>
+  </div>
+
+  <div class="card card-config">
+    <div class="card-header">Configuración (DIV)</div>
+    <div class="card-body">
+      Ajustes de ejemplo dentro de un div.
+    </div>
+  </div>
+
+  <!-- CARD como FORM -->
+  <form class="card card-info">
+    <div class="card-header">Formulario de Información (FORM)</div>
+    <div class="card-body">
+      <label>
+        Nombre: <input type="text" name="nombre">
+      </label>
+      <br><br>
+      <label>
+        Email: <input type="email" name="email">
+      </label>
+    </div>
+    <div class="card-footer">
+      <button type="submit" class="btn btn-primary">Enviar</button>
+      <button type="reset" class="btn btn-secondary">Limpiar</button>
+    </div>
+  </form>
+
+  <!-- CARD como DETAILS -->
+  <details class="card card-warning">
+    <summary class="card-header">Detalles Expansibles (DETAILS)</summary>
+    <div class="card-body">
+      Contenido adicional que se muestra al abrir el detalle.
+    </div>
+    <div class="card-footer">
+      <button class="btn btn-warning">Ok</button>
+    </div>
+  </details>
+
+  <details class="card card-alert">
+    <summary class="card-header">Alerta Expandible (DETAILS)</summary>
+    <div class="card-body">
+      Contenido de alerta expandible.
+    </div>
+    <div class="card-footer">
+      <button class="btn btn-alert">Cerrar</button>
+    </div>
+  </details>
+
+</div>
+
+</body>
+</html>

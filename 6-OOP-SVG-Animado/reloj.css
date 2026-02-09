@@ -1,0 +1,18 @@
+body {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#contenedor-reloj {
+    transition: transform 0.3s ease;
+}
+#contenedor-reloj:hover {
+    transform: scale(1.02);
+}
+.reloj-card {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: none;
+    border-radius: 20px;
+}

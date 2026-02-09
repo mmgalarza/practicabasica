@@ -1,0 +1,31 @@
+/* BARRA */
+.barra {
+    list-style: none;
+    margin: 0;
+    width: 100%;
+    padding: 2px 2px;
+    display: flex;
+}
+
+.barra a {
+    display: block;
+    padding: 4px;
+    text-decoration: none;
+    font-family: system-ui, sans-serif;
+    font-size: 15px;
+    color: #333;
+    transition: 0.25s;
+}
+
+.barra a:hover {
+    background: #0000007d;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.barra .activo,
+.barra .activo:hover {
+    background: #1a4ed8;
+    color: #fff;
+    transform: none;
+}  

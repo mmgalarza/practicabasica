@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>
+            ServiHogar - Servicio Técnico para el Hogar
+        </title>
+        <meta charset="UTF-8">
+        <meta author="Martin M Galarza">
+        <meta name="description"    
+              content="Este sitio web es un ejercicio practico de maquetación HTML">
+        <meta name="keywords" content="one page, ejemplo, pagina, web">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <section class="hero"
+                 roles="portada"
+                 aria-label="Pagina principal">
+            <video  id="backvideo" 
+                   autoplay
+                   playsinline
+                   loop
+                   muted
+                   aria-hidden="true"
+                   >
+                <source src="images/repair.mp4">
+            </video>
+            <div    id="logo">
+                <img    id="figLogo"
+                        src="images/vectores/logo.svg"
+                        alt="logotipo de ServiHogar"
+                        width="100"
+                        height="100">
+                <span   id="logoNombre">
+                    SERVIHOGAR
+                </span>
+                <span   id="logoSlogan">
+                    Reparaciones del hogar
+                </span>                
+            </div>
+            <nav    id="navHero"
+                    role="navigation"
+                    aria-label="Navegación principal">
+                <ul>
+                    <li>
+                        <a  id="ctaBoton"
+                            href="#sat"
+                            class="boton"
+                            title="Solicitar un técnico a domicilio."
+                            >
+                            🧰 Solicitar técnico
+                        </a>
+                    </li>
+                    <li>
+                        <a  id="quienesBoton"
+                            href="#qSomos"
+                            class="boton">
+                            👥 ¿Quienes somos?
+                        </a>
+                    </li>
+                    <li>
+                        <a  id="zonaPrivadaBoton"
+                            href="#zonaPrivada"
+                            class="boton">
+                            🔒 Zona Privada
+                        </a>
+                    </li>
+                    <li>
+                        <a  id="contactaBoton"
+                            href="#contacta"
+                            class="boton">
+                            📞 Contacta
+                        </a>
+                    </li>                    
+                </ul>
+            </nav>
+            <div    id="socialtest">
+                <strong>
+                    Más de 500 hogares ya confían en nosotros.
+                </strong>
+            </div>
+        </section>
+        <!--- Encabezado --->
+        <header id="encabezado">
+            <nav    class="menu"
+                    aria-label="menu principal">
+                <ul>
+                    <li>
+                        <a id="logoMini"
+                           title="Menu de acceso"
+                           >
+                            <div id="logo2" style="display:flex;justify-content:center">
+                                <img    id="figLogoMini"
+                                        src="images/vectores/logo.svg"
+                                        alt="logotipo de ServiHogar"
+                                        width="32"
+                                        height="32">                                
+                            </div>                
+                        </a>                        
+                    </li>
+                    <li class="subMenuHeader">
+                        <nav    role="navigation"
+                                aria-label="Mapa del sitio web">
+                            <ul>
+                                <li>
+                                    <a  id="linkHome"
+                                       title="Ir a pagina de Inicio">
+                                        🏠 Inicio
+                                    </a>
+                                </li>
+                                <li>
+                                    <a>
+                                        📝 Blog
+                                    </a>
+                                </li>
+                                <li>
+                                    <a>
+                                        👤 Sobre mi
+                                    </a>
+                                </li>
+                                <li>
+                                    <a>
+                                        📷 Fotos
+                                    </a>
+                                </li>
+                                <li>
+                                    <a>
+                                        💼 Portfolio
+                                    </a>
+                                </li>
+                                <li>
+                                    <a>
+                                        ✉️ Contacto
+                                    </a>
+                                </li>
+                                <li>
+                                    <a>
+                                        🔗Enlaces
+                                    </a>
+                                </li>
+                            </ul>                            
+                        </nav>
+                    </li>
+                    <li class="finderItem">
+                        <fieldset>
+                            <label>
+                                Buscar:
+                                <input  type="text">
+                            </label>
+                            <a  href="#">
+                                🔍
+                            </a>
+                        </fieldset>
+                    </li>
+                    <li class="socialItems">
+                        <a href="#">
+                            <img    src="iconos/facebook.png"
+                                    alt="Ir a facebook"
+                                    width="32"
+                                    height="32">
+                        </a>                        
+                        <a href="#">
+                            <img    src="iconos/instagram.png"
+                                    alt="Ir a instagram"
+                                    width="32"
+                                    height="32">
+                        </a>                        
+                        <a href="#">
+                            <img    src="iconos/whatsapp.png"
+                                    alt="Ir a whatsapp"
+                                    width="32"
+                                    height="32">
+                        </a>
+                    </li>                    
+                </ul>
+            </nav>
+        </header>
+        <!--- Contenido --->
+        <main>            
+            <section id="sat">               
+                <div>
+                    <aside>
+                        <h2>
+                            Solicitud  Técnica
+                        </h2>                         
+                    </aside>
+                    <div    class="contenido">
+                        <form   name="formSol"
+                                accion="api/registerSol.php"
+                                method="post"
+                                enctype="multipart/form-data"
+                                >
+                            <details open>
+                                <summary>
+                                    1. Tipo de servicio: Indica el tipo de servicio técnico que demandas.
+                                </summary>
+                                <fieldset>
+                                    <label>
+                                        ¿Especialidad técnica?
+                                        <select name="tipoSat">
+                                            <option value="">
+                                                Seleccionar
+                                            </option>                                            
+                                            <option value="1">
+                                                Fontanería
+                                            </option>
+                                            <option value="2">
+                                                Electricidad
+                                            </option>
+                                            <option value="3">
+                                                Informática
+                                            </option>
+                                            <option value="4">
+                                                Otras...
+                                            </option>
+                                        </select>                                        
+                                    </label>
+                                </fieldset>                                
+                            </details>
+                            <details open>
+                                <summary>
+                                    2. Detalle de averia: ¿Cuál es tu averia?
+                                </summary>
+                                <fieldset>
+                                    <label  style="width: 100%;">
+                                        ¿Que falla o está dañado?<br>
+                                        <textarea   name="averiaSol"
+                                                   rows="4"
+                                                   cols="50"></textarea>
+                                    </label>
+                                </fieldset>
+                            </details>
+                            <details open>
+                                <summary>
+                                    3. Disponibilidad: ¿Cuando podrás recibir nuestro servicio técnico?
+                                </summary>
+                                <fieldset>
+                                    <label>
+                                        Inicio:
+                                        <input  name="horaInicioSol"
+                                               type="time"
+                                               title="disponibilidad horaria del cliente."/>
+                                    </label>
+                                    <label>
+                                        Finalización:
+                                        <input  name="horaFinSol"
+                                               type="time"
+                                               title="fin de la disponibilidad horaria del cliente."/>
+                                    </label>
+                                </fieldset>                        
+                            </details>
+                            <details open>
+                                <summary>
+                                    4. Ubicación geográfica: ¿Dónde vives?
+                                </summary>
+                                <fieldset>
+                                    <label>
+                                        Calle:
+                                        <input  name="calleDomicilio" 
+                                               type="text"
+                                               maxlength="20"
+                                               size="25"
+                                               required
+                                               title="Calle donde vive el cliente."
+                                               />
+                                    </label>
+                                    <label>
+                                        Altura:
+                                        <input  name="alturaDomicilio"
+                                                type="text"
+                                                size="1"
+                                               required
+                                                title="Altura de la calle"
+                                               />
+                                    </label>
+                                    <label>
+                                        Piso:
+                                        <input  name="pisoDom"
+                                               type="text"
+                                                maxlength="2"
+                                               size="1"
+                                               title=""
+                                               />
+                                    </label>
+                                    <label>
+                                        Esc.:
+                                        <input  name="escaleraDom"
+                                               type="text"
+                                                maxlength="2"
+                                               size="1"
+                                               title="Escalera"
+                                               />
+                                    </label>
+                                    <label>
+                                        Dpto.:
+                                        <input  name="DptoDom"
+                                               type="text"
+                                                maxlength="1"
+                                               size="1"
+                                               title="Departamento."
+                                               />                                                                    
+                                    </label>
+                                    <label>
+                                        C.P.:
+                                        <input  type="text"
+                                               maxlength="6"
+                                               size="3"
+                                               title="Código postal"
+                                               />
+                                    </label>
+                                    <label>
+                                        Provincia:
+                                        <select name="provinciaDom"
+                                                required>
+                                            <option value="">
+                                                Seleccionar
+                                            </option>                                            
+                                            <option value="1">
+                                                Galicia
+                                            </option>
+                                        </select>
+                                    </label><br>
+                                    <label>
+                                        Localidad:
+                                        <select name="localDom"
+                                                required>
+                                            <option value="">
+                                                Seleccionar
+                                            </option>                                            
+                                            <option value="1">
+                                                Coruña, A
+                                            </option>
+                                            <option value="2">
+                                                Oleiros
+                                            </option>                                    
+                                        </select>
+                                    </label>
+                                </fieldset>                       
+                            </details>
+                            <details open>
+                                <summary>
+                                    5. Información de contácto: ¿Que persona debemos contactar?
+                                </summary>
+                                <fieldset>
+                                    <label>
+                                        Nombre/s:
+                                        <input name="nombreCli" 
+                                               type="text"
+                                               max-length="25"
+                                               size="25"
+                                               required
+                                               title=""
+                                               />
+                                    </label>
+                                    <label>
+                                        Apellido/s:
+                                        <input name="apellidoCli"
+                                               type="text"
+                                               maxlength="50"
+                                               size="30"
+                                               required
+                                               title=""
+                                               />
+                                    </label>
+                                    <label>
+                                        E. Correo:
+                                        <input name="correoCli" 
+                                               type="email"
+                                               length="50"
+                                               size="25"
+                                               required
+                                               title=""
+                                               />
+                                    </label>
+                                    <label>
+                                        Teléfono:
+                                        <input  name="telCli"
+                                               type="text"
+                                               max-length="15"
+                                               size="12"
+                                               required
+                                               title=""
+                                               />
+                                    </label>
+                                </fieldset>
+                            </details>
+                            <details open>
+                                <summary>
+                                    6. Privacidad y Servicio: ¿Estás de acuerdo?
+                                </summary>
+                                <fieldset>
+                                    <p>
+                                        Antes de continuar, te informamos que tus datos personales serán tratados por SERVIHOGAR para gestionar tu solicitud de reparación a domicilio, contactar contigo, ofrecer presupuesto y coordinar visita, así como para enviarte información comercial sobre nuestros propios servicios. Puedes ejercer tus derechos de acceso, rectificación y supresión escribiendo a <a href="mailto: info@servihogar.es">info@servihogar.es</a>.
+                                    </p>                        
+                                    <label>
+                                        <input  name="privacidadCli"
+                                               type="checkbox"
+                                               required
+                                               title=""
+                                               />
+                                        Declaro que he leído la Política de Privacidad y autorizo el tratamiento de mis datos personales para gestionar mi solicitud y para recibir información comercial de SERVIHOGAR<br>
+                                    </label><br>
+                                    <label>
+                                        <input  name="condiServCli"
+                                               type="checkbox"
+                                               required
+                                               />
+                                        Acepto las Condiciones de <a href="contrato.txt">Servicio</a> / Contrato de SERVIHOGAR
+                                    </label><br>                   
+                                </fieldset>
+                                <div    class="botonera">
+                                    <button name="enviarSol"
+                                            type="submit"
+                                            title="">
+                                        Enviar solicitud
+                                    </button>
+                                </div>                                
+                            </details>
+                        </form>                        
+                    </div>
+                </div>
+            </section>
+            <section id="qSomos">
+                <div>
+                    <aside>
+                        <h2>
+                            Nuestra Historia
+                        </h2>
+                    </aside>
+                    <div    class="contenido">
+                        <p>
+                            Nacida a finales de los 90 como una pequeña de empresa dedicada al servicios. 
+                            Trás 25 años de crecimiento nuestro exito ha sido permenente.
+                            <br>
+                            Hoy día podemos abarcar una amplia gama de servicios que te presentamos a continuación.                                
+                        </p>
+                        <hr>
+                        <div    id="qsServicios">
+                            <ul>
+                                <li class="qsItem toLeft">
+                                    <div>
+                                        <img    src="images/limpiezapro.webp"
+                                                width="170"
+                                                height="170"
+                                                alt="mujer limpiadora"
+                                                >
+                                    </div>
+                                    <div>
+                                        <h4>
+                                            Servicio de Limpieza Profesional
+                                        </h4>
+                                        <p>
+                                            Verdaderos profesionales de la limpieza, acuden diariamente a las oficinas, locales y hogares de nuestros clientes.
+                                        </p>
+                                        <hr>
+                                    </div>
+                                </li>
+                                <li class="qsItem rc toRight">
+                                    <div>
+                                        <img    src="images/decoracion.webp"
+                                                width="170"
+                                                height="170"
+                                                alt="salon decorado"
+                                                >
+                                    </div>
+                                    <div>
+                                        <h4>
+                                            Decoración e interiorismo
+                                        </h4>
+                                        <p>
+                                            Es un trabajo muy meticuloso que solo expertos con un finisimo gusto, pueden lograr transformar espacios en la excelencia de los salones, dormitorios, espacios comerciales, etc.
+                                        </p>
+                                        <hr>
+                                    </div>
+                                </li>
+                                <li class="qsItem toLeft">
+                                    <div>
+                                        <img    src="images/pintura.webp"
+                                                width="170"
+                                                height="170"
+                                                alt="pintor coloreando pared"                                             
+                                             >
+                                    </div>
+                                    <div>
+                                        <h4>
+                                            Pintura exterior e interior
+                                        </h4>                                            
+                                        <p>
+                                            Tratamientos anti-humedad y acabados profesionales, salones, dormitorios, oficinas y mucho más.
+                                        </p>
+                                        <hr>
+                                    </div>
+                                </li>                                    
+                                <li class="qsItem rc sepia toRight">
+                                    <div>
+                                        <img    src="images/electricidad.webp"
+                                                width="170"
+                                                height="170"
+                                                alt="electricista instalado toma de corriente"
+                                                >
+                                    </div>
+                                    <div>
+                                        <h4>
+                                            Instalaciones y reparaciones eléctricas
+                                        </h4>                                            
+                                        <p>
+                                            Contamos con los mejor electricistas, profesionales muy serios que podrán rapidamente resolver cualquier problema de eléctricidad que tengas en tu casa, oficina, local.
+                                        </p>
+                                        <hr>
+                                    </div>
+                                </li>
+                                <li class="qsItem">
+                                    <div>
+                                        <img    src="images/baños.webp"
+                                                width="170"
+                                                height="170"
+                                                alt="baño reformado como nuevo."
+                                             >
+                                    </div>
+                                    <div>
+                                        <h4>
+                                            Reformas en baños
+                                        </h4>                                            
+                                        <p>
+                                            Reformas integrales o parciales, grifería, lavabos, bañeras, platos de duchas y mucho más.
+                                        </p>
+                                        <hr>
+                                    </div>
+                                </li>
+                                <li class="qsItem rc">
+                                    <div>
+                                        <img    src="images/cocina.webp"
+                                                width="170"
+                                                height="170"
+                                                alt="técnico instalando un horno nuevo."
+                                                >
+                                    </div>
+                                    <div>
+                                        <h4>
+                                            Reformas de cocinas
+                                        </h4>                                            
+                                        <p>
+                                            Reformas integrales o parciales, grifería, cocinas, instalación muebles bajo y alto cocina, hornos, neveras, encimeras y mucho mas.
+                                        </p>
+                                        <hr>
+                                    </div>
+                                </li>
+                                <li class="qsItem">
+                                    <div>
+                                        <img    src="images/fontanero.webp"
+                                                width="170"
+                                                height="170"
+                                                alt="técnico instalando termotanque"                                             
+                                             >
+                                    </div>
+                                    <div>
+                                        <h4>
+                                            Instalación y montaje
+                                        </h4>                                            
+                                        <p>
+                                            Instalación y montaje de termotanques, calefactores, etc.
+                                        </p>
+                                        <hr>
+                                    </div>
+                                </li>
+                                <li class="qsItem rc">
+                                    <div>
+                                        <img    src="images/software.webp"
+                                                width="170"
+                                                height="170"
+                                                alt="técnico informático reparando ordenador."
+                                             >
+                                    </div>
+                                    <div>
+                                        <h4>
+                                            Reparaciones Informáticas 
+                                        </h4>                                            
+                                        <p>
+                                            Reparación de ordenadores, hardware y software, configuración e instalación de portátiles y mucho más.
+                                        </p>
+                                        <hr>
+                                    </div>
+                                </li>       
+                                <li class="qsItem">
+                                    <div>
+                                        <img    src="images/fachadas.webp"
+                                                width="170"
+                                                height="170"
+                                                alt="Fachada reformada como nueva."                                             
+                                             >
+                                    </div>
+                                    <div>
+                                        <h4>
+                                            Refaccionamiento de fachadas
+                                        </h4>                                            
+                                        <p>
+                                            Tenemos amplia experiencia en refaccionamiento de fachadas casa, edificios, locales y más.
+                                        </p>
+                                        <hr>
+                                    </div>
+                                </li>                                    
+                            </ul>                    
+                        </div>
+                    </div>
+                </div>
+            </section>     
+            <section id="contacta">
+                <div>
+                    <aside>
+                        <h2>
+                            Contacta
+                        </h2>
+                    </aside>
+                    <div    class="contenido">  
+                        <form   name="frmContacta"
+                                action="api/contactar.php"
+                                method="post"
+                                enctype="multipart/form-data"
+                                >
+                            <details open>
+                                <summary>
+                                    1. Información de contácto: ¿A dondé debemos responder tu mensaje?
+                                </summary>
+                                <fieldset>
+                                    <label>
+                                        Nombre/s:
+                                        <input name="nombreCon"
+                                               type="text"
+                                               max-length="25"
+                                               size="25"
+                                               required
+                                               title=""
+                                               />
+                                    </label>
+                                    <label>
+                                        Apellido/s:
+                                        <input  name="apellidoCon"
+                                               type="text"
+                                               maxlength="50"
+                                               size="30"
+                                               required
+                                               title=""
+                                               />
+                                    </label>
+                                    <label>
+                                        E. Correo:
+                                        <input  name="correoCon"
+                                               type="email"
+                                               length="50"
+                                               size="25"
+                                               required
+                                               title=""
+                                               />
+                                    </label>
+                                    <label>
+                                        Teléfono:
+                                        <input  name="telCon"
+                                               type="text"
+                                               max-length="15"
+                                               size="12"
+                                               required
+                                               title=""
+                                               />
+                                    </label>
+                                </fieldset>
+                            </details>
+                            <details open>
+                                <summary>
+                                    2. Detalle de motivo: ¿Cuál es tu mensaje?
+                                </summary>
+                                <fieldset>
+                                    <label  style="width: 100%;">
+                                        ¿En que podemos ayudarte?<br>
+                                        <textarea  name="motivoCon"
+                                                  rows="4"
+                                                  cols="50"
+                                                  required
+                                                  title=""
+                                                  ></textarea>
+                                    </label>                                   
+                                </fieldset>
+                                <div    class="botonera">
+                                    <button name="enviarCon"
+                                            type="submit"
+                                            title="Enviar el mensaje a la empresa."
+                                            >
+                                        Enviar mensaje
+                                    </button>
+                                </div>                                 
+                            </details>                            
+                        </form>
+                    </div>
+                </div>
+            </section>
+            <section id="zonaPrivada">
+                <div>
+                    <aside>
+                        <h2>
+                            Zona Privada
+                        </h2>
+                    </aside>
+                    <div    class="contenido">  
+                        <form   name="frmLogin"
+                                action="api/login.php"
+                                method="post"
+                                enctype="multipart/form-data"
+                                >
+                            <details open>
+                                <summary>
+                                    Identificate
+                                </summary>
+                                <fieldset>
+                                    <label>
+                                        👤 Usuario:
+                                        <input  name="username"
+                                               type="text"
+                                               placeholder="usuario/correo"
+                                               required
+                                               >
+                                    </label>
+                                    <label>
+                                        🔒 Contraseña:
+                                        <input  name="pass"
+                                               type="password"
+                                               placeholder="6-12 digitos"
+                                               required>
+                                    </label>
+                                    <div    class="botonera">
+                                        <button  name="btEntrar"
+                                                type="submit"
+                                                title="Validar credenciales y entrar en la zona privada"
+                                                >
+                                                Entrar
+                                        </button>
+                                    </div>
+                                </fieldset>
+                            </details>
+                        </form>
+                        <!---
+                            Formulario para la recuperación de la clave
+                        --->
+                        <form   name="frmRecovery"
+                                action="api/recoveryPass.php"
+                                method="post"
+                                enctype="multipart/form-data"
+                                >
+                            <details open>
+                                <summary>
+                                    Olvide mi contraseña
+                                </summary>
+                                <fieldset>
+                                    <label>
+                                        📧 E. Correo:
+                                        <input  name="correoCli"
+                                               type="text"
+                                               placeholder="mi@correo.es"
+                                               required
+                                               title="correo electrónico del cliente">
+                                    </label>
+                                    <div    class="botonera">
+                                        <button name="btRecuperar"
+                                                type="submit"
+                                                title="Confirma la recuperación"
+                                                >
+                                            Recuperar contraseña
+                                        </button>
+                                    </div>
+                                </fieldset>
+                            </details>                                                
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!--- Pie --->
+        <footer>
+            <div    class="politicas">
+                <p>
+                    &copy; 2025 ServiHogar
+                </p>
+                <ul>
+                    <li>
+                        <a  href="#">
+                            Política de Cookies
+                        </a>
+                    </li>
+                    <li>
+                        <a  href="#">
+                            Política de Privacidad
+                        </a>
+                    </li>
+                    <li>
+                        <a  href="#">
+                            Términos de Uso
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <p>
+                    Siguenos en:
+                </p>
+                <div    class="socialIcons">
+                    <a href="#">
+                        <img    src="iconos/facebook.png"
+                                width="32"
+                                height="32"
+                                alt="Ir a facebook"
+                                >
+                    </a>                        
+                    <a href="#">
+                        <img    src="iconos/instagram.png"
+                                width="32"
+                                height="32"
+                                alt="Ir a instagram"                             
+                                >
+                    </a>                        
+                    <a href="#">
+                        <img    src="iconos/whatsapp.png"
+                                width="32"
+                                height="32"
+                                alt="Ir a whatsapp"                                
+                                >
+                    </a> 
+                </div>
+            </div>
+            <div     class="ubicacion">
+                <iframe title="Ubicación de nuestra empresa"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086738478856!2d-122.41941568468182!3d37.77492977975908!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085814c2c0c9bdf%3A0xa5f0c1c0d0e1e0e2!2sSan+Francisco!5e0!3m2!1ses!2sus!4v1596123456789!5m2!1ses!2sus">
+                </iframe>
+            </div>
+        </footer>
+    </body>
+</html>

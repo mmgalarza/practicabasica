@@ -1,0 +1,25 @@
+body { background-color: #121212; color: #e0e0e0; line-height: 1.6; }
+.card { background-color: #1e1e1e; border: 1px solid #333; color: #e0e0e0; margin-bottom: 2rem; }
+.feature-icon { font-size: 2rem; color: #0d6efd; }
+.img-doc { border-radius: 12px; border: 1px solid #444; transition: transform 0.3s; background: #000; }
+.img-doc:hover { transform: scale(1.02); }
+pre { border-radius: 8px !important; }
+.sticky-top { top: 2rem; }
+.list-group-item.active { background-color: #0d6efd !important; border-color: #0d6efd !important; }
+.mermaid { background: #1e1e1e; padding: 20px; border-radius: 12px; border: 1px solid #333; margin-bottom: 2rem; }
+.code-header { font-size: 0.8rem; color: #888; margin-bottom: 5px; display: block; font-family: monospace; }
+
+/* Contenedor del Iframe para limpieza total */
+.iframe-wrapper {
+    background: #000;
+    border: 2px solid #333;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+iframe {
+    width: 100%;
+    height: 600px; /* Ajusta según el tamaño de tu vista.html */
+    border: none;
+    display: block;
+}

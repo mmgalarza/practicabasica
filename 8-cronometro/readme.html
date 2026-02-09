@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card-ficha { border: none; border-radius: 15px; overflow: hidden; }
+        .header-ficha { background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%); color: white; }
+        .tech-badge { background-color: #e9ecef; color: #495057; border-radius: 20px; padding: 5px 15px; font-size: 0.85rem; font-weight: 600; display: inline-block; margin: 2px; }
+        .preview-img { transition: transform 0.3s ease; cursor: pointer; border-radius: 8px; }
+        .preview-img:hover { transform: scale(1.02); }
+        
+        /* AÑADIDOS para ajustar el contenido adicional */
+        .section-title { color: #0d6efd; border-bottom: 2px solid #0d6efd; padding-bottom: 8px; margin-top: 30px; margin-bottom: 20px; }
+        .code-block { background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0d6efd; margin: 15px 0; font-family: 'Courier New', monospace; font-size: 0.9em; }
+        .feature-list li { margin-bottom: 8px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table th, table td { padding: 12px; text-align: left; border: 1px solid #dee2e6; }
+        table th { background-color: #f8f9fa; font-weight: 600; }
+        .concept-box { background: #f8f9fa; border-radius: 10px; padding: 20px; margin: 20px 0; border-left: 4px solid #0d6efd; }
+        .component-card { background: white; border-radius: 8px; padding: 20px; border: 1px solid #dee2e6; transition: all 0.3s ease; margin-bottom: 20px; }
+        .component-card:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .event-flow { display: flex; align-items: center; justify-content: center; margin: 25px 0; }
+        .event-step { text-align: center; padding: 15px; }
+        .event-arrow { font-size: 1.5rem; color: #0d6efd; margin: 0 20px; }
+    </style>
+</head>
+<body class="py-4 bg-white">
+
+<div class="container mw-100">
+    <div class="row">
+        <div class="col">
+
+            <!-- SECCIÓN DESCRIPCIÓN -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-info-circle me-2"></i>Descripción</h5>
+                <p class="text-secondary">
+                    Este proyecto implementa un cronómetro de alta precisión utilizando <strong>JavaScript Vanilla</strong>, destacando por su arquitectura desacoplada basada en el uso de <strong>Eventos Personalizados (Custom Events)</strong>.
+                </p>
+            </section>
+
+            <!-- TABLA DE INFORMACIÓN -->
+            <div class="table-responsive mb-4">
+                <table class="table table-sm table-borderless bg-light rounded p-2">
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold text-primary" style="width: 30%">Tipo:</td>
+                            <td>Cronómetro de Alta Precisión</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Paradigma:</td>
+                            <td>Programación Orientada a Eventos</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Base:</td>
+                            <td>EventTarget (API Nativa)</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Característica:</td>
+                            <td>Desacoplamiento total de la UI</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- TECNOLOGÍAS APLICADAS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-cpu me-2"></i>Tecnologías Aplicadas</h5>
+                <div class="mt-2">
+                    <span class="tech-badge"><i class="bi bi-filetype-js me-1 text-warning"></i>JavaScript Vanilla</span>
+                    <span class="tech-badge"><i class="bi bi-megaphone me-1 text-success"></i>EventTarget API</span>
+                    <span class="tech-badge"><i class="bi bi-broadcast me-1 text-primary"></i>Eventos Personalizados</span>
+                    <span class="tech-badge"><i class="bi bi-clock-history me-1 text-info"></i>Alta Precisión</span>
+                    <span class="tech-badge"><i class="bi bi-puzzle me-1 text-danger"></i>Arquitectura Desacoplada</span>
+                    <span class="tech-badge"><i class="bi bi-code-slash me-1 text-dark"></i>Sin Dependencias</span>
+                </div>
+            </section>
+
+            <!-- CONCEPTO TÉCNICO: EVENTTARGET -->
+            <section class="mb-4">
+                <div class="concept-box">
+                    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-lightbulb me-2"></i>💡 Concepto Técnico: EventTarget</h5>
+                    <p class="text-secondary">
+                        A diferencia de los enfoques tradicionales donde el objeto manipula la interfaz directamente, esta clase hereda de <code>EventTarget</code>. Esto convierte al cronómetro en un "emisor de noticias" independiente de la interfaz visual.
+                    </p>
+                    
+                    <h6 class="fw-bold mt-4 mb-3">Ventajas de este enfoque:</h6>
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            <div class="bg-white p-3 rounded border">
+                                <h6 class="fw-bold text-primary"><i class="bi bi-arrows-angle-expand me-2"></i>Desacoplamiento Total</h6>
+                                <p class="small text-muted mb-0">
+                                    El cronómetro emite eventos (<code>tick</code>, <code>stop</code>, <code>reset</code>) y no necesita saber quién los está escuchando.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="bg-white p-3 rounded border">
+                                <h6 class="fw-bold text-primary"><i class="bi bi-people me-2"></i>Multisuscripción</h6>
+                                <p class="small text-muted mb-0">
+                                    Puedes tener varios oyentes al mismo tiempo (ej: pantalla + registro en BD).
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="bg-white p-3 rounded border">
+                                <h6 class="fw-bold text-primary"><i class="bi bi-shield-check me-2"></i>Estándar Nativo</h6>
+                                <p class="small text-muted mb-0">
+                                    Utiliza el sistema de despacho de eventos oficial del navegador, compatible y robusto.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FLUJO DE EVENTOS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-arrow-right-circle me-2"></i>🔄 Flujo de Comunicación por Eventos</h5>
+                
+                <div class="event-flow">
+                    <div class="event-step">
+                        <div class="bg-primary text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                            <i class="bi bi-play-circle" style="font-size: 1.5rem;"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">1. Usuario Activa</h6>
+                        <p class="small text-muted mb-0"><code>miCrono.iniciar()</code></p>
+                    </div>
+                    <div class="event-arrow">
+                        <i class="bi bi-arrow-right"></i>
+                    </div>
+                    <div class="event-step">
+                        <div class="bg-info text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                            <i class="bi bi-broadcast" style="font-size: 1.5rem;"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">2. Cronómetro Emite</h6>
+                        <p class="small text-muted mb-0"><code>dispatchEvent('tick')</code></p>
+                    </div>
+                    <div class="event-arrow">
+                        <i class="bi bi-arrow-right"></i>
+                    </div>
+                    <div class="event-step">
+                        <div class="bg-success text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                            <i class="bi bi-ear" style="font-size: 1.5rem;"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">3. UI Escucha</h6>
+                        <p class="small text-muted mb-0"><code>addEventListener('tick')</code></p>
+                    </div>
+                    <div class="event-arrow">
+                        <i class="bi bi-arrow-right"></i>
+                    </div>
+                    <div class="event-step">
+                        <div class="bg-warning text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                            <i class="bi bi-display" style="font-size: 1.5rem;"></i>
+                        </div>
+                        <h6 class="fw-bold mb-1">4. Pantalla Actualiza</h6>
+                        <p class="small text-muted mb-0"><code>e.detail.formato</code></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CARACTERÍSTICAS DE LA CLASE -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-star me-2"></i>🚀 Características de la Clase</h5>
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-diagram-3 me-2"></i>Herencia de EventTarget</h6>
+                            <p class="small text-muted mb-0">
+                                Permite utilizar el método estándar <code>.addEventListener()</code> nativo del navegador.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-text-center me-2"></i>Formateo Inteligente</h6>
+                            <p class="small text-muted mb-0">
+                                Incluye un <code>get</code> que devuelve tiempo en formato <code>HH:MM:SS</code> mediante <code>padStart</code>.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-calculator me-2"></i>Cómputo Preciso</h6>
+                            <p class="small text-muted mb-0">
+                                Gestiona el tiempo basándose en segundos totales para evitar errores acumulativos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-arrow-clockwise me-2"></i>Eventos Personalizados</h6>
+                            <p class="small text-muted mb-0">
+                                Emite eventos <code>tick</code>, <code>stop</code>, <code>reset</code> con datos en <code>e.detail</code>.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-infinity me-2"></i>Operadores Matemáticos</h6>
+                            <p class="small text-muted mb-0">
+                                Deriva horas y minutos mediante operadores <code>%</code> y <code>Math.floor</code>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VISTA PREVIA DE COMPONENTES -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-eye me-2"></i>🚀 Vista Previa de Componentes</h5>
+                <p class="text-secondary mb-3">Haz clic en los enlaces a continuación para abrir los archivos principales:</p>
+                
+                <div class="component-card">
+                    <a href="index.html" class="text-decoration-none text-dark">
+                        <div class="d-flex align-items-center">
+                            <div class="me-3">
+                                <i class="bi bi-stopwatch text-primary" style="font-size: 2rem;"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1"><i class="bi bi-window me-2"></i>Abrir Cronómetro</h6>
+                                <p class="small text-muted mb-1"><code>index.html</code></p>
+                                <p class="small mb-0">Implementación completa con interfaz gráfica y eventos personalizados.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <!-- EJEMPLO DE IMPLEMENTACIÓN -->
+            <section class="mb-4">
+                <h5 class="section-title">🛠️ Ejemplo de Implementación (Controller)</h5>
+                <p class="text-secondary">Gracias a este diseño, el código en tu controlador (<code>c2.js</code>) queda extremadamente limpio y profesional:</p>
+                
+                <div class="code-block">
+                    <pre>const miCrono = new Cronometro();
+
+// Nos suscribimos al evento 'tick' que ocurre cada segundo
+miCrono.addEventListener('tick', (e) => {
+    // Los datos viajan dentro de e.detail
+    document.getElementById('display').innerText = e.detail.formato;
+    console.log(`Segundos totales: ${e.detail.segundos}`);
+});
+
+// Vinculación directa con los controles de la UI
+btnStart.onclick = () => miCrono.iniciar();
+btnStop.onclick = () => miCrono.detener();
+btnReset.onclick = () => miCrono.reiniciar();</pre>
+                </div>
+
+                <div class="row mt-4">
+                    <div class="col-md-6">
+                        <div class="bg-light p-3 rounded">
+                            <h6 class="fw-bold"><i class="bi bi-check-circle me-2 text-success"></i>Ventajas del Patrón Eventos</h6>
+                            <ul class="small text-muted mb-0 ps-3">
+                                <li>Código más limpio y mantenible</li>
+                                <li>Fácil depuración de flujos de datos</li>
+                                <li>Escalabilidad para múltiples listeners</li>
+                                <li>Compatibilidad con otras APIs nativas</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bg-light p-3 rounded">
+                            <h6 class="fw-bold"><i class="bi bi-lightning-charge me-2 text-warning"></i>Casos de Uso Avanzados</h6>
+                            <ul class="small text-muted mb-0 ps-3">
+                                <li>Múltiples displays sincronizados</li>
+                                <li>Registro de tiempos en base de datos</li>
+                                <li>Notificaciones visuales/sonoras</li>
+                                <li>Integración con sistemas externos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TABLA DE EVENTOS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-megaphone me-2"></i>📢 Catálogo de Eventos Disponibles</h5>
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Evento</th>
+                                <th>Cuando se Dispara</th>
+                                <th>Datos en <code>e.detail</code></th>
+                                <th>Ejemplo de Uso</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>tick</code></td>
+                                <td>Cada segundo cuando el cronómetro está activo</td>
+                                <td><code>{segundos, formato}</code></td>
+                                <td>Actualizar display principal</td>
+                            </tr>
+                            <tr>
+                                <td><code>start</code></td>
+                                <td>Al iniciar el cronómetro</td>
+                                <td><code>{timestamp}</code></td>
+                                <td>Registrar hora de inicio</td>
+                            </tr>
+                            <tr>
+                                <td><code>stop</code></td>
+                                <td>Al detener el cronómetro</td>
+                                <td><code>{timestamp, segundosTotales}</code></td>
+                                <td>Guardar tiempo final</td>
+                            </tr>
+                            <tr>
+                                <td><code>reset</code></td>
+                                <td>Al reiniciar a cero</td>
+                                <td>Sin datos adicionales</td>
+                                <td>Limpiar display secundario</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- ARQUITECTURA DEL SISTEMA -->
+            <section class="mb-4">
+                <div class="concept-box">
+                    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-layers me-2"></i>🏗️ Arquitectura del Sistema</h5>
+                    <p class="text-secondary mb-3">El cronómetro sigue un patrón Publisher-Subscriber (Publicador-Suscriptor) nativo:</p>
+                    
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            <div class="bg-white p-3 rounded border text-center">
+                                <i class="bi bi-stopwatch-fill text-primary" style="font-size: 2rem;"></i>
+                                <h6 class="fw-bold mt-2 mb-2">Publisher</h6>
+                                <p class="small text-muted mb-0">
+                                    <strong>Cronometro Class</strong><br>
+                                    Hereda de EventTarget<br>
+                                    Emite eventos
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="bg-white p-3 rounded border text-center">
+                                <i class="bi bi-arrow-left-right text-info" style="font-size: 2rem;"></i>
+                                <h6 class="fw-bold mt-2 mb-2">Event Bus</h6>
+                                <p class="small text-muted mb-0">
+                                    <strong>Sistema de Eventos</strong><br>
+                                    Comunicación asíncrona<br>
+                                    Desacoplamiento total
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="bg-white p-3 rounded border text-center">
+                                <i class="bi bi-display text-success" style="font-size: 2rem;"></i>
+                                <h6 class="fw-bold mt-2 mb-2">Subscribers</h6>
+                                <p class="small text-muted mb-0">
+                                    <strong>Interfaces UI</strong><br>
+                                    Suscritas a eventos<br>
+                                    Actualizan visualización
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+<div class="bg-white text-center py-3 text-muted mt-4">
+    <small>Cronómetro de alta precisión con arquitectura basada en EventTarget - Patrón Publisher-Subscriber nativo</small>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+document.addEventListener('DOMContentLoaded', function() {
+    const tabs = document.querySelectorAll('#portfolioTabs .nav-link');
+    const iframe = document.getElementById('viewer-iframe');
+
+    tabs.forEach(tab => {
+        tab.addEventListener('click', function() {
+            // 1. Obtener la URL del atributo data-url
+            const url = this.getAttribute('data-url');
+            
+            // 2. Cambiar el src del iframe
+            if (url) {
+                iframe.src = url;
+            }
+
+            // 3. Gestionar la clase activa visualmente
+            tabs.forEach(t => t.classList.remove('active'));
+            this.classList.add('active');
+        });
+    });
+});

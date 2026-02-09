@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario Moderno</title>
+  <link rel="stylesheet" href="css/form3.css">
+  <script src="js/form3.js" defer></script>
+  <script src="js/inputImage.js" defer></script>
+</head>
+
+<body>
+<section class="form">
+  <h2>Información de siniestro</h2>
+  <form method="post" action="#" enctype="application/x-www-form-urlencoded">
+    <!-- NOMBRE Y APELLIDOS -->
+    <div class="fila">
+      <div class="campo">
+        <label>Nombre</label>
+        <input type="text" 
+               placeholder="Ej: Manuel" 
+               required minlength="2" 
+               maxlength="50" 
+               pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,50}" 
+               title="Solo letras y espacios, entre 2 y 50 caracteres"/>
+      </div>
+
+      <div class="campo">
+        <label>Apellidos</label>
+        <input type="text" 
+               placeholder="Ej: García López" 
+               required minlength="2" 
+               maxlength="80" 
+               pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,80}" 
+               title="Solo letras y espacios, entre 2 y 80 caracteres"/>
+      </div>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="campo">
+      <label>Email</label>
+      <input type="email" 
+             placeholder="tuemail@correo.com" 
+             required 
+             pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" 
+             title="Introduce un email válido"/>
+    </div>
+
+    <!-- TEXTAREA -->
+    <div class="campo">
+      <label>Comentarios</label>
+      <textarea placeholder="Escribe tus observaciones..."></textarea>
+    </div>
+    
+    <!--- ADJUNTAR IMAGENES -->
+    <div class="campo">
+        <label for="inputImageFile">Adjunte las imagenes:</label>
+        <div class="input-image">
+
+            <div class="input-image-box" id="upImageBox">
+                <p><strong>Haz clic o arrastra imágenes aquí</strong></p>
+                <input type="file" id="inputImageFile" accept="image/*" multiple required />
+                <div id="imagePreviewGrid" class="image-preview-grid"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- BOTONES -->
+    <div class="botones">
+      <button type="submit" class="primario">Enviar</button>
+      <button type="reset" class="secundario">Limpiar</button>
+      <button type="button" class="alerta">Cancelar</button>
+    </div>
+  </form>
+</section>
+</body>
+</html>

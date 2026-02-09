@@ -1,0 +1,98 @@
+/* --- Variables y Configuración --- */
+:root {
+    --transition-speed: 0.5s;
+}
+
+body {
+    background-color: #f4f7f6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    transition: background-color var(--transition-speed);
+}
+
+.contact-card {
+    border: none;
+    border-radius: 25px;
+    transition: all var(--transition-speed) ease;
+    background-color: white; /* Fondo por defecto */
+    color: #212529; /* Texto oscuro por defecto */
+}
+
+/* --- EL TRUCO PARA EL LABEL DINÁMICO --- */
+
+/* 1. Eliminamos el fondo del pseudo-elemento siempre */
+.form-floating > label::after {
+    background-color: transparent !important;
+}
+
+/* 2. El label hereda el color del texto actual del tema */
+.contact-card .form-floating label {
+    color: inherit !important; 
+    opacity: 0.6; /* Un poco más tenue cuando está en reposo */
+    transition: all var(--transition-speed);
+}
+
+/* 3. Cuando flota o tiene foco, sube la opacidad */
+.contact-card .form-floating > .form-control:focus ~ label,
+.contact-card .form-floating > .form-control:not(:placeholder-shown) ~ label {
+    opacity: 1;
+}
+
+/* --- Temas Dinámicos --- */
+
+/* Tema Púrpura */
+.theme-purple { background-color: #6f42c1 !important; color: white !important; }
+.theme-purple .form-control { 
+    background-color: rgba(255, 255, 255, 0.2); 
+    border: 1px solid rgba(255, 255, 255, 0.4); 
+    color: white !important;
+}
+
+/* Tema Verde */
+.theme-green { background-color: #198754 !important; color: white !important; }
+.theme-green .form-control { 
+    background-color: rgba(255, 255, 255, 0.2); 
+    border: 1px solid rgba(255, 255, 255, 0.4); 
+    color: white !important;
+}
+
+/* Tema Negro */
+.theme-black { background-color: #121212 !important; color: #e0e0e0 !important; }
+.theme-black .form-control {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+    color: white !important;
+}
+
+/* --- Manejo de Inputs de Sistema --- */
+
+/* El icono del calendario solo se invierte si estamos en un tema oscuro */
+.theme-purple input[type="date"]::-webkit-calendar-picker-indicator,
+.theme-green input[type="date"]::-webkit-calendar-picker-indicator,
+.theme-black input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+}
+
+/* Estilo de los inputs cuando NO hay tema (fondo blanco) */
+.contact-card:not([class*="theme-"]) .form-control {
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    color: #212529 !important;
+}
+
+.contact-card:not([class*="theme-"]) .form-floating label {
+    color: #6c757d !important; /* Gris estándar de Bootstrap */
+}
+
+/* --- Selectores de Color (Dots) --- */
+.color-dot {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+.color-dot:hover { transform: scale(1.2); }

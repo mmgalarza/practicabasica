@@ -1,0 +1,99 @@
+// ======================================================
+// NAVBAR COMPONENTE NATIVO
+// ======================================================
+-
+    const menu = {
+    items: [
+        { text: "Inicio", href: "#inicio" },
+        { text: "Perfil", href: "#perfil" },
+        { text: "Ajustes", href: "#ajustes" },
+        { text: "Blog", href: "#blog" },
+        {
+        text: "Más",
+        submenu: [
+            { text: "Equipo", href: "#equipo" },
+            { text: "Contacto", href: "#contacto" },
+            { text: "Ayuda", href: "#ayuda" }
+        ]
+        }
+    ]
+    };
+// ======================================================
+// MIXIN MENU VERTICAL
+// ======================================================
+mixin menuVertical(items)
+  ul.vertical-menu(role="menu" aria-label="Menú inicio")
+    each item in items
+      li
+        if !item.submenu
+          a(role="menuitem", href=item.href)= item.text
+        else
+          details.nav-more-vertical(aria-haspopup="true")
+            summary(aria-expanded="false")
+              | #{item.text}
+              svg(width="18" height="18" viewBox="0 0 24 24" aria-hidden="true")
+                path(d="M7 10l5 5 5-5H7z" fill="currentColor")
+            .submenu-wrapper-vertical
+              ul.submenu-vertical(role="menu" aria-label=`Submenú ${item.text}`)
+                each sub in item.submenu
+                  li
+                    a(role="menuitem", href=sub.href)= sub.text
+
+
+// ======================================================
+// MIXIN MENU HORIZONTAL
+// ======================================================
+mixin menuHorizontal(items)
+  ul.menu-horizontal(role="menubar" aria-label="Menú principal")
+    each item in items
+      li
+        if !item.submenu
+          a(role="menuitem", href=item.href)= item.text
+        else
+          details.nav-more(role="menuitem" aria-haspopup="true")
+            summary(aria-expanded="false")
+              | #{item.text}
+              svg(width="18" height="18" viewBox="0 0 24 24")
+                path(d="M7 10l5 5 5-5H7z" fill="currentColor")
+            .submenu-wrapper
+              .submenu(role="menu" aria-label=`Submenú ${item.text}`)
+                each sub in item.submenu
+                  a(role="menuitem", href=sub.href)= sub.text    
+doctype html
+html(lang="es")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport", content="width=device-width,initial-scale=1")
+    title Componente: navbar Nativo
+    link(rel="stylesheet", href="css/navbar.css")
+  body
+    nav.navbar(role="navigation" aria-label="Barra de navegación")
+      // PANEL INICIO
+      .navbar-panel.start(role="group" aria-label="Panel inicio")
+        // boton Menu (abre versión vertical)
+        details.nav-btn-start.navbar-item-boton-start(role="list")
+          summary.btn-summary(aria-haspopup="true" aria-expanded="false")
+            svg(width="18" height="18" fill="currentColor" viewBox="0 0 24 24" stroke="currentColor")
+              path(stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16")
+            span.sr-only(style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;") Menú inicio
+
+          // --- generar vertical a partir del mismo menu.items ---
+          +menuVertical(menu.items)
+
+        // logo
+        .navbar-item.navbar-item-logo(role="img" aria-label="Logotipo de la empresa")
+          svg(viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false")
+            circle(cx="50" cy="50" r="40" fill="#60a5fa")
+            text(x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-size="36" font-family="Arial" fill="#07102a") M
+
+      // PANEL CENTER
+      .navbar-panel.center(role="group" aria-label="Panel central")
+        .navbar-item.navbar-item-menu-horizontal(role="list")
+          // --- generar horizontal a partir del mismo menu.items ---
+          +menuHorizontal(menu.items)
+
+      // PANEL END
+      .navbar-panel.end(role="group" aria-label="Panel final")
+        .navbar-item.navbar-item-buscador(role="search")
+          label.sr-only(for="nav-search" style="position:absolute;left:-9999px") Buscar
+          input#nav-search(type="search" placeholder="Buscar" aria-label="Buscar")

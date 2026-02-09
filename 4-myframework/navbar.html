@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Componente: navbar Nativo</title>
+<link rel="stylesheet" href="css/navbar.css">
+</head>
+<body>
+<!--- Barra de Navegación ---->
+<nav class="navbar" role="navigation" aria-label="Barra de navegación">
+  <!-- PANEL INICIO -->
+  <div class="navbar-panel start" role="group" aria-label="Panel inicio">
+    <!-- boton Menu -->
+    <details class="nav-btn-start navbar-item-boton-start" role="list">
+      <summary class="btn-summary" aria-haspopup="true" aria-expanded="false">
+        <svg 
+            width="18"
+            height="18"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+        </svg>
+        <span class="sr-only" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Menú inicio</span>
+      </summary>
+
+      <!-- menú versión vertical -->
+      <div class="vertical-menu" role="menu" aria-label="Menú inicio">
+        <a href="#inicio" role="menuitem">Inicio</a>
+        <a href="#perfil" role="menuitem">Perfil</a>
+        <a href="#ajustes" role="menuitem">Ajustes</a>
+      </div>
+    </details>
+
+    <!-- logo  -->
+    <div class="navbar-item navbar-item-logo" role="img" aria-label="Logotipo de la empresa">
+      <!-- SVG logo simple (placeholder) -->
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <circle cx="50" cy="50" r="40" fill="#60a5fa"/>
+        <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-size="36" font-family="Arial" fill="#07102a">M</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- PANEL CENTER -->
+  <div class="navbar-panel center" role="group" aria-label="Panel central">
+	<!-- menú versión horizontal -->
+    <div class="navbar-item navbar-item-menu-horizontal" role="list">
+      <ul class="menu-horizontal" role="menubar" aria-label="Menú principal">
+        <li>
+            <a href="#inicio" role="menuitem">
+                Inicio
+            </a>
+        </li>
+        <li>
+            <a href="#blog" role="menuitem">
+                Blog
+            </a>
+        </li>
+        <li>
+          <details class="nav-more" role="menuitem" aria-haspopup="true">
+            <summary aria-expanded="false">Más
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M7 10l5 5 5-5H7z" fill="currentColor"></path>
+              </svg>
+            </summary>
+
+            <div class="submenu-wrapper">
+              <div class="submenu" role="menu" aria-label="Submenú más">
+                <a href="#equipo" role="menuitem">Equipo</a>
+                <a href="#contacto" role="menuitem">Contacto</a>
+                <a href="#ayuda" role="menuitem">Ayuda</a>
+              </div>
+            </div>
+          </details>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="navbar-panel end" role="group" aria-label="Panel final">
+    <div class="navbar-item navbar-item-buscador" role="search">
+      <label for="nav-search" class="sr-only" style="position:absolute;left:-9999px">Buscar</label>
+      <input id="nav-search" type="search" placeholder="Buscar" aria-label="Buscar" />
+    </div>
+  </div>
+</nav>
+
+</body>
+</html>

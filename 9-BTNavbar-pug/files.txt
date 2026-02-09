@@ -1,0 +1,23 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake\11-BTNavbar-pug
+
+04/02/2026  06:45    <DIR>          .
+04/02/2026  06:45    <DIR>          ..
+21/01/2026  18:08             2.314 BTNavbar.pug
+04/02/2026  06:11             3.357 BTNavbarAuto.pug
+04/02/2026  06:01             3.803 BTNavbarAuto.pug.bak
+04/02/2026  06:48                 0 files.txt
+04/02/2026  06:48                21 lookme.png
+04/02/2026  06:38             4.378 NavBarBT.html
+04/02/2026  06:37             2.703 NavBarBT.html.bak
+04/02/2026  06:48                21 readme.html
+04/02/2026  06:42             2.623 readme.html.bak
+04/02/2026  06:48                21 readme.md
+04/02/2026  06:37             2.356 readme.md.bak
+              11 archivos         21.597 bytes
+
+     Total de archivos en la lista:
+              11 archivos         21.597 bytes
+               2 dirs  835.006.246.912 bytes libres

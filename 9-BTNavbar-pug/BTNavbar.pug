@@ -1,0 +1,50 @@
+doctype html
+head
+  meta(charset='utf-8')
+  meta(name='viewport' content='width=device-width, initial-scale=1')
+  link(href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css' rel='stylesheet')
+  link(href='https://getbootstrap.com/docs/5.3/assets/css/docs.css' rel='stylesheet')
+  title Bootstrap Example
+  script(defer='' src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js')
+// Example Code Start
+nav.navbar.navbar-expand-lg.bg-none
+  .container-fluid
+    a.navbar-brand(href='#') Home
+    button.navbar-toggler(type='button' data-bs-toggle='collapse' data-bs-target='#navbarScroll' aria-controls='navbarScroll' aria-expanded='false' aria-label='Toggle navigation')
+      span.navbar-toggler-icon
+    #navbarScroll.collapse.navbar-collapse
+      ul.navbar-nav.me-auto.my-2.my-lg-0.navbar-nav-scroll(style='--bs-scroll-height: 100px;')
+        li.nav-item.dropdown
+          a.nav-link.dropdown-toggle(href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false')
+            | Parte de arriba
+          ul.dropdown-menu
+            li
+              a.dropdown-item(href='#') Camisetas
+            li
+              a.dropdown-item(href='#') Camisas
+            li
+              a.dropdown-item(href='#') Jerséis
+        li.nav-item.dropdown
+          a.nav-link.dropdown-toggle(href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false')
+            | Pantalones
+          ul.dropdown-menu
+            li
+              a.dropdown-item(href='#') Botas
+            li
+              a.dropdown-item(href='#') Mocasines
+            li
+              a.dropdown-item(href='#') Zapatillas                        
+        li.nav-item.dropdown
+          a.nav-link.dropdown-toggle(href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false')
+            | Zapatos
+          ul.dropdown-menu
+            li 
+              a.dropdown-item(href='#') Jean
+            li
+              a.dropdown-item(href='#') Shorts
+            li
+              a.dropdown-item(href='#') Chinos
+      form.d-flex(role='search')
+        input.form-control.me-2(type='search' placeholder='¿Qué deseas buscar?' aria-label='Buscar')
+        button.btn.btn-success(type='submit') Buscar
+// Example Code End

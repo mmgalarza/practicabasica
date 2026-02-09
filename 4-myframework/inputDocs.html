@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Subida de Varias Imágenes</title>
+<link rel="stylesheet" href="css/inputDocs.css">
+<script src="js/inputDocs.js" defer></script>
+</head>
+
+<body>
+    <label for="inputImageFile">Adjunte los documentos:</label>
+    <div class="input-docs">
+        <div class="input-docs-box" id="upDocsBox">
+            <p><strong>Haz clic o arrastra documentos aquí</strong></p>
+
+            <input type="file" id="inputDocsFile"
+                   accept=".pdf,.doc,.docx,.xls,.xlsx,.zip,.rar,.txt"
+                   multiple />
+
+            <div id="docsPreviewGrid" class="docs-preview-grid"></div>
+        </div>
+    </div>
+
+</body>
+</html>

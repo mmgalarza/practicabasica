@@ -1,0 +1,7 @@
+@import url("form.css");
+
+.input-docs {
+    background: #e6fff8;
+    border: solid 1px var(--form-color-valid-border);
+    border-radius: 8px;
+}

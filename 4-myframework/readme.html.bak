@@ -1,0 +1,48 @@
+<h1>🛠️ MyFramework - Sistema de Diseño Modular</h1>
+<p><img src="lookme.png" alt="Vista previa"></p>
+<h2>📝 Descripción</h2>
+<p>Este proyecto representa la evolución de un desarrollo estático a un <strong>Framework UI personalizado</strong>. Utilizando <strong>Pug</strong> como motor de plantillas y <strong>CSS3</strong> modular, se ha construido una biblioteca de componentes reutilizables que permiten ensamblar interfaces complejas de forma rápida, coherente y escalable.</p>
+<p>El framework está diseñado bajo la filosofía de <strong>componentización</strong>, donde cada elemento (botones, formularios, navbars, sidebars) tiene su propia lógica y estilos independientes.</p>
+<hr>
+<h2>🏗️ Arquitectura del Proyecto</h2>
+<h3>⚙️ Core Tecnológico</h3>
+<ul>
+<li><strong>Pug (Jade):</strong> Utilizado para la generación de HTML dinámico mediante <code>includes</code> y <code>extends</code>, permitiendo una estructura DRY (Don&#39;t Repeat Yourself).</li>
+<li><strong>CSS3 Modular:</strong> Una robusta librería de hojas de estilo organizada por componentes (más de 30 archivos CSS específicos).</li>
+<li><strong>JavaScript Vanilla:</strong> Scripts ligeros para control de componentes interactivos como carruseles, modales y validación de formularios.</li>
+</ul>
+<h3>🧩 Biblioteca de Componentes</h3>
+<p>El framework incluye una amplia gama de elementos listos para usar:</p>
+<ul>
+<li><strong>Navegación:</strong> <code>navbar.html</code>, <code>menu.html</code>, <code>sidebar.pug</code>.</li>
+<li><strong>Formularios Avanzados:</strong> Módulos especializados para inputs de avatar, carga de documentos e imágenes con validación (<code>formreg.js</code>).</li>
+<li><strong>Layouts de Contenido:</strong> <code>card.css</code>, <code>hero.css</code>, <code>beneficios.css</code>, <code>carrusel.js</code>.</li>
+<li><strong>Elementos UI:</strong> <code>botones.css</code>, <code>dialog.css</code>, <code>panel.css</code>, <code>fx.css</code> (efectos visuales).</li>
+</ul>
+<hr>
+<h2>🚀 Características Principales</h2>
+<h3>1. Sistema de Layout Adaptable</h3>
+<p>El archivo <code>layout.pug</code> actúa como el esqueleto maestro. Gracias al uso de bloques y herencia, se pueden crear nuevas secciones o páginas manteniendo la integridad de la cabecera, el sidebar plegable y el pie de página.</p>
+<h3>2. Gestión de Formularios y Media</h3>
+<p>Se ha puesto especial énfasis en la experiencia de usuario (UX) en formularios:</p>
+<ul>
+<li>Componentes específicos para <strong>Foto de Perfil</strong> y <strong>Avatares SVG</strong>.</li>
+<li>Scripts de previsualización de imágenes y gestión de documentos.</li>
+</ul>
+<h3>3. Sidebar Inteligente</h3>
+<p>Implementación de un sidebar colapsable mediante el &quot;checkbox hack&quot; en CSS y estados de paneles (<code>panel-info</code>, <code>panel-warning</code>) controlados por etiquetas <code>&lt;details&gt;</code> y <code>&lt;summary&gt;</code> para un marcado semántico y accesible.</p>
+<p><img src="lookme_1.png" alt="Vista previa 2">
+<img src="lookme_2.png" alt="Vista previa 3">
+![Vista previa 4(lookme_3.png)
+<img src="lookme_4.png" alt="Vista previa 5"></p>
+<hr>
+<h2>📂 Estructura de Directorios</h2>
+<ul>
+<li><code>/css</code>: Librería completa de estilos atómicos y de componentes.</li>
+<li><code>/js</code>: Lógica específica para interactividad de componentes.</li>
+<li><code>/images</code>: Recursos visuales, incluyendo una colección de avatares en formato vectorial (SVG).</li>
+<li><code>mi-diseno.pug</code>: Archivo principal donde se ensambla el framework para demostrar su potencial.</li>
+</ul>
+<hr>
+<h2>👨‍💻 Autor</h2>
+<p><strong>Martin M Galarza</strong> <em>Enfoque: Arquitectura Frontend y Reutilización de Código.</em></p>

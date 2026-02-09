@@ -1,0 +1,286 @@
+/* --- ESCENARIO --- */
+#escenario {
+    height: 400px;
+    border-radius: 24px;
+    position: relative;
+    background: linear-gradient(180deg, #4facfe 0%, #00f2fe 100%);
+    transition: all 1.5s ease-in-out;
+}
+
+/* --- ESTADOS DE FONDO --- */
+.bg-despejado { background: linear-gradient(180deg, #4facfe 0%, #00f2fe 100%) !important; }
+.bg-nublado   { background: linear-gradient(180deg, #bdc3c7 0%, #2c3e50 100%) !important; }
+.bg-lluvioso  { background: linear-gradient(180deg, #616161 0%, #333333 100%) !important; }
+.bg-tormenta  { background: linear-gradient(180deg, #1a1a1a 0%, #4b0082 100%) !important; }
+.bg-nevado    { background: linear-gradient(180deg, #e6e9f0 0%, #eef1f5 100%) !important; }
+.bg-neblina   { background: linear-gradient(180deg, #757f9a 0%, #d7dde8 100%) !important; }
+
+/* --- ELEMENTOS ATMOSFÉRICOS --- */
+#visual-sol {
+    position: absolute;
+    top: 40px;
+    right: 60px;
+    font-size: 5rem;
+    color: #ffcc00;
+    filter: drop-shadow(0 0 20px rgba(255,204,0,0.6));
+    transition: transform 2s ease, opacity 1s;
+}
+
+#visual-nube {
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 8rem;
+    color: white;
+    z-index: 10;
+    transition: all 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* --- BARRA DE FACTORES (GLASSMORPHISM) --- */
+.barra-factores {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    z-index: 20;
+}
+
+.factor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.8rem;
+    color: white;
+}
+
+.factor i { font-size: 1.2rem; margin-bottom: -2px; }
+
+/* --- TERMÓMETRO --- */
+#termometro-container {
+    position: absolute;
+    left: 30px;
+    top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+.termometro-mercurio {
+    width: 12px;
+    height: 100px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+#mercurio-nivel {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(to top, #ff416c, #ff4b2b);
+    transition: height 1s ease-out;
+}
+
+/* --- BOTONES DE CONTROL --- */
+.btn-clima {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background: #333;
+    color: white;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.btn-clima:hover {
+    background: #444;
+    transform: translateY(-5px);
+}
+
+.btn-clima.active {
+    background: #0d6efd;
+    box-shadow: 0 0 15px rgba(13, 110, 253, 0.5);
+}
+
+/* --- EFECTOS DE PARTÍCULAS --- */
+.gota, .copo {
+    position: absolute;
+    background: white;
+    pointer-events: none;
+}
+
+#log-visor {
+    background: #111;
+    height: 100px;
+    overflow-y: auto;
+    border: 1px solid #222;
+    color: #0f0;
+}
+#capa-efectos {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%; /* Esto soluciona el 516x0 */
+    pointer-events: none; /* Para que no bloquee los clics en otros elementos */
+    z-index: 15; /* Por encima del fondo, pero debajo de la nube si quieres */
+    overflow: hidden;
+}
+
+/* --- ANIMACIÓN BASE DE CAÍDA --- */
+@keyframes caer-lluvia {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(420px); /* Un poco más que el alto del escenario */
+        opacity: 0;
+    }
+}
+
+/* --- ESTILO PARA LAS GOTAS --- */
+.gota {
+    width: 2px;
+    height: 20px;
+    background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0.8));
+    border-radius: 0 0 2px 2px;
+}
+
+/* --- ESTILO PARA LOS COPOS --- */
+.copo {
+    background: white;
+    border-radius: 50%;
+    filter: blur(1px);
+    /* Añadimos un leve bamboleo horizontal para la nieve */
+    animation: caer-lluvia linear infinite, bamboleo-nieve ease-in-out infinite alternate;
+}
+
+/* Animación extra solo para la nieve (efecto zig-zag) */
+@keyframes bamboleo-nieve {
+    from { margin-left: -10px; }
+    to { margin-left: 10px; }
+}
+
+/* --- ESTADOS ESPECIALES --- */
+
+/* Tormenta: Gotas más rápidas e inclinadas */
+.bg-tormenta .gota {
+    transform: rotate(15deg);
+    background: linear-gradient(to bottom, rgba(255,255,255,0), #00f2fe);
+}
+
+/* Viento: Movimiento lateral de las partículas */
+.bg-ventoso .gota, .bg-ventoso .copo {
+    animation: caer-lluvia linear infinite, deriva-viento linear infinite;
+}
+
+@keyframes deriva-viento {
+    from { transform: translateX(0); }
+    to { transform: translateX(100px); }
+}
+
+/* --- CLASES DE PARTICULAS --- */
+.gota, .copo, .linea-viento {
+    position: absolute;
+    top: -20px;
+    pointer-events: none;
+}
+
+.gota {
+    width: 2px;
+    height: 15px;
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.copo {
+    background: white;
+    border-radius: 50%;
+    opacity: 0.8;
+}
+
+
+/* --- ANIMACIONES PURAS --- */
+
+/* Caída estándar (Lluvia) */
+.anim-caer {
+    animation-name: caída-vertical;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+/* Tormenta (Caída rápida + Inclinación) */
+.anim-tormenta {
+    animation-name: caída-vertical;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    transform: rotate(20deg); /* Lluvia de lado por viento fuerte */
+}
+
+/* Nieve (Caída lenta + Zigzag) */
+.anim-nevar {
+    animation-name: caída-vertical, zigzag;
+    animation-timing-function: linear, ease-in-out;
+    animation-iteration-count: infinite;
+}
+
+/* Viento (Barrido horizontal) */
+.anim-viento {
+    animation-name: barrido-viento;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+/* --- KEYFRAMES --- */
+@keyframes caída-vertical {
+    0% { transform: translateY(0); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(420px); opacity: 0; }
+}
+
+@keyframes zigzag {
+    0%, 100% { margin-left: 0; }
+    50% { margin-left: 15px; }
+}
+
+@keyframes barrido-viento {
+    0% { 
+        transform: translateX(0); 
+        opacity: 0; 
+    }
+    10% { opacity: 0.4; }
+    90% { opacity: 0.4; }
+    100% { 
+        transform: translateX(600px); /* Recorre el ancho del escenario */
+        opacity: 0; 
+    }
+}
+
+.linea-viento {
+    width: 100px;
+    border-radius: 50%;
+    height: 195px;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0), rgb(255 255 255 / 27%));
+}

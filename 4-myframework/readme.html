@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card-ficha { border: none; border-radius: 15px; overflow: hidden; }
+        .header-ficha { background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%); color: white; }
+        .tech-badge { background-color: #e9ecef; color: #495057; border-radius: 20px; padding: 5px 15px; font-size: 0.85rem; font-weight: 600; display: inline-block; margin: 2px; }
+        .preview-img { transition: transform 0.3s ease; cursor: pointer; border-radius: 8px; }
+        .preview-img:hover { transform: scale(1.02); }
+        
+        /* AÑADIDOS para ajustar el contenido adicional */
+        .section-title { color: #0d6efd; border-bottom: 2px solid #0d6efd; padding-bottom: 8px; margin-top: 30px; margin-bottom: 20px; }
+        .code-block { background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0d6efd; margin: 15px 0; }
+        .feature-list li { margin-bottom: 8px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table th, table td { padding: 12px; text-align: left; border: 1px solid #dee2e6; }
+        table th { background-color: #f8f9fa; font-weight: 600; }
+        .image-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+        .image-grid img { width: 100%; height: auto; border-radius: 8px; }
+        
+        /* NUEVOS ESTILOS PARA COMPONENTES */
+        .component-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; margin: 20px 0; }
+        .component-item { background: #f8f9fa; border-radius: 10px; padding: 15px; border-left: 4px solid #0d6efd; transition: all 0.3s ease; }
+        .component-item:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .component-item a { text-decoration: none; color: inherit; display: block; }
+        .component-item .icon { font-size: 1.5rem; margin-right: 10px; vertical-align: middle; }
+        .component-category { background: linear-gradient(135deg, #f1f5fd 0%, #e9ecef 100%); padding: 10px 15px; border-radius: 8px; margin: 25px 0 15px 0; font-weight: 600; color: #0d6efd; }
+    </style>
+</head>
+<body class="py-4 bg-white">
+
+<div class="container mw-100">
+    <div class="row">
+        <div class="col">
+
+            <!-- SECCIÓN DESCRIPCIÓN -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-info-circle me-2"></i>Descripción</h5>
+                <p class="text-secondary">
+                    Este proyecto representa la evolución de un desarrollo estático a un <strong>Framework UI personalizado</strong>. Utilizando <strong>Pug</strong> como motor de plantillas y <strong>CSS3</strong> modular, se ha construido una biblioteca de componentes reutilizables que permiten ensamblar interfaces complejas de forma rápida, coherente y escalable.
+                </p>
+                <p class="text-secondary">
+                    El framework está diseñado bajo la filosofía de <strong>componentización</strong>, donde cada elemento (botones, formularios, navbars, sidebars) tiene su propia lógica y estilos independientes.
+                </p>
+            </section>
+
+            <!-- TABLA DE INFORMACIÓN -->
+            <div class="table-responsive mb-4">
+                <table class="table table-sm table-borderless bg-light rounded p-2">
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold text-primary" style="width: 30%">Tipo:</td>
+                            <td>Framework UI Personalizado</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Motor:</td>
+                            <td>Pug (Jade Template Engine)</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Estilos:</td>
+                            <td>CSS3 Modular (30+ archivos)</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Lógica:</td>
+                            <td>JavaScript Vanilla ES6+</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- TECNOLOGÍAS APLICADAS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-cpu me-2"></i>Tecnologías Aplicadas</h5>
+                <div class="mt-2">
+                    <span class="tech-badge"><i class="bi bi-filetype-pug me-1 text-warning"></i>Pug Template Engine</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-css me-1 text-primary"></i>CSS3 Modular</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-js me-1 text-warning"></i>JavaScript Vanilla</span>
+                    <span class="tech-badge"><i class="bi bi-puzzle me-1 text-success"></i>Componentización</span>
+                    <span class="tech-badge"><i class="bi bi-layout-wtf me-1 text-info"></i>Layout Adaptable</span>
+                    <span class="tech-badge"><i class="bi bi-card-checklist me-1 text-danger"></i>Formularios Avanzados</span>
+                </div>
+            </section>
+
+            <!-- CARACTERÍSTICAS PRINCIPALES -->
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <h6 class="fw-bold"><i class="bi bi-gear me-2"></i>Core Tecnológico</h6>
+                    <ul class="small text-muted ps-3">
+                        <li><strong>Pug (Jade):</strong> Generación de HTML dinámico con <code>includes</code> y <code>extends</code></li>
+                        <li><strong>CSS3 Modular:</strong> Librería organizada por componentes (30+ archivos)</li>
+                        <li><strong>JavaScript Vanilla:</strong> Scripts ligeros para interactividad</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h6 class="fw-bold"><i class="bi bi-collection me-2"></i>Biblioteca de Componentes</h6>
+                    <ul class="small text-muted ps-3">
+                        <li><strong>Navegación:</strong> Navbars, menús y sidebars</li>
+                        <li><strong>Formularios:</strong> Inputs especializados con validación</li>
+                        <li><strong>Layouts:</strong> Cards, heros, carruseles y paneles</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- NUEVA SECCIÓN: COMPONENTES DESACOPLADOS -->
+            <section class="mt-5">
+                <h2 class="section-title"><i class="bi bi-puzzle me-2"></i>📚 Componentes Desacoplados del Framework</h2>
+                <p class="text-secondary mb-4">Cada componente puede ser utilizado de forma independiente o combinado para crear interfaces complejas. Haz clic en cualquier componente para verlo en acción.</p>
+                
+                <div class="component-category">
+                    <i class="bi bi-layout-split"></i> Componentes Base
+                </div>
+                <div class="component-grid">
+                    <div class="component-item">
+                        <a target="_blank" href="index.html">
+                            <i class="bi bi-window icon text-primary"></i>
+                            <strong>Layout (index.html)</strong>
+                            <div class="small text-muted mt-1">Estructura maestra del framework</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="sidebar.html">
+                            <i class="bi bi-layout-sidebar-inset-reverse icon text-primary"></i>
+                            <strong>Sidebar (sidebar.html)</strong>
+                            <div class="small text-muted mt-1">Barra lateral colapsable inteligente</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="panel.html">
+                            <i class="bi bi-window-dock icon text-primary"></i>
+                            <strong>Panel (panel.html)</strong>
+                            <div class="small text-muted mt-1">Contenedor de información flexible</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="panel-fx.html">
+                            <i class="bi bi-magic icon text-primary"></i>
+                            <strong>Panel FX (panel-fx.html)</strong>
+                            <div class="small text-muted mt-1">Paneles con efectos visuales avanzados</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="navbar.html">
+                            <i class="bi bi-menu-up icon text-primary"></i>
+                            <strong>Navbar (navbar.html)</strong>
+                            <div class="small text-muted mt-1">Barra de navegación principal</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="botones.html">
+                            <i class="bi bi-toggle-on icon text-primary"></i>
+                            <strong>Botones (botones.html)</strong>
+                            <div class="small text-muted mt-1">Colección de botones y controles</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="menu.html">
+                            <i class="bi bi-list icon text-primary"></i>
+                            <strong>Menu (menu.html)</strong>
+                            <div class="small text-muted mt-1">Sistemas de menú desplegables</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="fx.html">
+                            <i class="bi bi-stars icon text-primary"></i>
+                            <strong>FX (fx.html)</strong>
+                            <div class="small text-muted mt-1">Efectos visuales y animaciones</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="dialog.html">
+                            <i class="bi bi-chat-square-text icon text-primary"></i>
+                            <strong>Dialog (dialog.html)</strong>
+                            <div class="small text-muted mt-1">Modales y diálogos interactivos</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="card.html">
+                            <i class="bi bi-card-text icon text-primary"></i>
+                            <strong>Card (card.html)</strong>
+                            <div class="small text-muted mt-1">Tarjetas de contenido versátiles</div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="component-category mt-4">
+                    <i class="bi bi-input-cursor-text"></i> Componentes de Formularios
+                </div>
+                <div class="component-grid">
+                    <div class="component-item">
+                        <a target="_blank" href="form.html">
+                            <i class="bi bi-card-checklist icon text-success"></i>
+                            <strong>Form con Validación Nativa (form.html)</strong>
+                            <div class="small text-muted mt-1">Formulario con validación HTML5</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="form2.html">
+                            <i class="bi bi-person-circle icon text-success"></i>
+                            <strong>Form con Input Avatar (form2.html)</strong>
+                            <div class="small text-muted mt-1">Gestión de avatares y perfiles</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="form3.html">
+                            <i class="bi bi-images icon text-success"></i>
+                            <strong>Form con Input Imágenes (form3.html)</strong>
+                            <div class="small text-muted mt-1">Carga y previsualización de imágenes</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="form4.html">
+                            <i class="bi bi-camera icon text-success"></i>
+                            <strong>Form con Input Foto perfil (form4.html)</strong>
+                            <div class="small text-muted mt-1">Sistema específico para fotos de perfil</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="form5.html">
+                            <i class="bi bi-file-earmark-arrow-up icon text-success"></i>
+                            <strong>Form con Input Docs (form5.html)</strong>
+                            <div class="small text-muted mt-1">Gestión de documentos y archivos</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="formreg.html">
+                            <i class="bi bi-shield-check icon text-success"></i>
+                            <strong>Form con Submit estricto (formreg.html)</strong>
+                            <div class="small text-muted mt-1">Validación avanzada y confirmaciones</div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="component-category mt-4">
+                    <i class="bi bi-layers"></i> Secciones Prediseñadas
+                </div>
+                <div class="component-grid">
+                    <div class="component-item">
+                        <a target="_blank" href="carrusel.html">
+                            <i class="bi bi-images icon text-info"></i>
+                            <strong>Carrusel (carrusel.html)</strong>
+                            <div class="small text-muted mt-1">Slider de imágenes interactivo</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="catalogo.html">
+                            <i class="bi bi-grid-3x3-gap icon text-info"></i>
+                            <strong>Catalogo (catalogo.html)</strong>
+                            <div class="small text-muted mt-1">Vista de catálogo de productos</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="contacta.html">
+                            <i class="bi bi-envelope icon text-info"></i>
+                            <strong>Contacta (contacta.html)</strong>
+                            <div class="small text-muted mt-1">Página de contacto completa</div>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="about.html">
+                            <i class="bi bi-info-circle icon text-info"></i>
+                            <strong>About (about.html)</strong>
+                            <div class="small text-muted mt-1">Página de información "Acerca de"</div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTENIDO ADICIONAL - ARQUITECTURA -->
+            <section class="mt-5">
+                <h2 class="section-title">🏗️ Arquitectura del Proyecto</h2>
+
+                <h5 class="mt-3">⚙️ Core Tecnológico</h5>
+                <ul class="feature-list">
+                    <li><strong>Pug (Jade):</strong> Utilizado para la generación de HTML dinámico mediante <code>includes</code> y <code>extends</code>, permitiendo una estructura DRY (Don't Repeat Yourself).</li>
+                    <li><strong>CSS3 Modular:</strong> Una robusta librería de hojas de estilo organizada por componentes (más de 30 archivos CSS específicos).</li>
+                    <li><strong>JavaScript Vanilla:</strong> Scripts ligeros para control de componentes interactivos como carruseles, modales y validación de formularios.</li>
+                </ul>
+
+                <h5 class="mt-3">🧩 Biblioteca de Componentes</h5>
+                <p>El framework incluye una amplia gama de elementos listos para usar:</p>
+                <ul class="feature-list">
+                    <li><strong>Navegación:</strong> <code>navbar.html</code>, <code>menu.html</code>, <code>sidebar.pug</code>.</li>
+                    <li><strong>Formularios Avanzados:</strong> Módulos especializados para inputs de avatar, carga de documentos e imágenes con validación (<code>formreg.js</code>).</li>
+                    <li><strong>Layouts de Contenido:</strong> <code>card.css</code>, <code>hero.css</code>, <code>beneficios.css</code>, <code>carrusel.js</code>.</li>
+                    <li><strong>Elementos UI:</strong> <code>botones.css</code>, <code>dialog.css</code>, <code>panel.css</code>, <code>fx.css</code> (efectos visuales).</li>
+                </ul>
+
+                <h2 class="section-title mt-5">🚀 Características Principales</h2>
+
+                <h5 class="mt-3">1. Sistema de Layout Adaptable</h5>
+                <p>El archivo <code>layout.pug</code> actúa como el esqueleto maestro. Gracias al uso de bloques y herencia, se pueden crear nuevas secciones o páginas manteniendo la integridad de la cabecera, el sidebar plegable y el pie de página.</p>
+
+                <h5 class="mt-3">2. Gestión de Formularios y Media</h5>
+                <p>Se ha puesto especial énfasis en la experiencia de usuario (UX) en formularios:</p>
+                <ul class="feature-list">
+                    <li>Componentes específicos para <strong>Foto de Perfil</strong> y <strong>Avatares SVG</strong>.</li>
+                    <li>Scripts de previsualización de imágenes y gestión de documentos.</li>
+                </ul>
+
+                <h5 class="mt-3">3. Sidebar Inteligente</h5>
+                <p>Implementación de un sidebar colapsable mediante el "checkbox hack" en CSS y estados de paneles (<code>panel-info</code>, <code>panel-warning</code>) controlados por etiquetas <code>&lt;details&gt;</code> y <code>&lt;summary&gt;</code> para un marcado semántico y accesible.</p>
+
+                <!-- GRID DE IMÁGENES ADICIONALES -->
+                <div class="image-grid mt-4">
+                    <img src="lookme_1.png" alt="Vista previa 2" class="preview-img">
+                    <img src="lookme_2.png" alt="Vista previa 3" class="preview-img">
+                    <img src="lookme_3.png" alt="Vista previa 4" class="preview-img">
+                    <img src="lookme_4.png" alt="Vista previa 5" class="preview-img">
+                </div>
+
+                <h2 class="section-title mt-5">📂 Estructura de Directorios</h2>
+                <ul class="feature-list">
+                    <li><code>/css</code>: Librería completa de estilos atómicos y de componentes.</li>
+                    <li><code>/js</code>: Lógica específica para interactividad de componentes.</li>
+                    <li><code>/images</code>: Recursos visuales, incluyendo una colección de avatares en formato vectorial (SVG).</li>
+                    <li><code>mi-diseno.pug</code>: Archivo principal donde se ensambla el framework para demostrar su potencial.</li>
+                </ul>
+            </section>
+
+            <!-- AUTOR -->
+            <section class="mt-5 pt-3 border-top">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-person-badge me-2"></i>Autor</h5>
+                <div class="row align-items-center mt-3">
+                    <div class="col-md-9">
+                        <p class="mb-1"><strong>Desarrollador:</strong> Martin M Galarza</p>
+                        <p class="mb-0"><strong>Enfoque:</strong> Arquitectura Frontend y Reutilización de Código</p>
+                    </div>
+                    <div class="col-md-3 text-md-end">
+                        <span class="tech-badge bg-primary text-white"><i class="bi bi-puzzle me-1"></i>Framework Architect</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+<div class="bg-white text-center py-3 text-muted mt-4">
+    <small>Proyecto de framework UI modular con enfoque en componentización</small>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Title</title>
+        <link rel="stylesheet" href="css/contacta.css">
+    </head>
+    <body>
+    <section class="form contacta">
+        <h2>Contacta</h2>
+        <form>
+            <!-- NOMBRE Y APELLIDOS -->
+            <div class="fila">
+                <div class="campo">
+                    <label>Nombre</label>
+                    <input
+                        type="text"
+                        placeholder="Ej: Manuel"
+                        required
+                        pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,50}"
+                        title="Solo letras y espacios, entre 2 y 50 caracteres" />
+                </div>
+
+                <div class="campo">
+                    <label>Apellidos</label>
+                    <input
+                        type="text"
+                        placeholder="Ej: García López"
+                        required
+                        pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,80}"
+                        title="Solo letras y espacios, entre 2 y 80 caracteres" />
+                </div>
+            </div>
+
+            <!-- EMAIL -->
+            <div class="campo">
+                <label>Email</label>
+                <input
+                    type="email"
+                    placeholder="tuemail@correo.com"
+                    required
+                    pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                    title="Introduce un email válido" />
+            </div>
+
+            <!-- TELÉFONO -->
+            <div class="campo">
+                <label>Teléfono</label>
+                <input
+                    type="tel"
+                    placeholder="612345678"
+                    required
+                    pattern="[6-9][0-9]{8}"
+                    title="Teléfono válido España, 9 dígitos" />
+            </div>
+
+            <!-- MENSAJE -->
+            <div class="campo">
+                <label>Mensaje</label>
+                <textarea
+                    placeholder="Escribe tu mensaje..."
+                    required
+                    pattern=".{10,500}"
+                    title="Tu mensaje debe tener entre 10 y 500 caracteres"></textarea>
+            </div>
+
+            <!-- BOTONES -->
+            <div class="botones">
+                <button type="submit" class="primario">Enviar</button>
+                <button type="reset" class="secundario">Limpiar</button>
+            </div>
+        </form>
+    </section>
+
+    </body>
+</html>

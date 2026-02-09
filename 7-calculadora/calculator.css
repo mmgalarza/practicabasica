@@ -1,0 +1,144 @@
+/* Configuración Global */
+body { 
+    background: #2c3e50; 
+    height: 100vh; 
+    margin: 0;
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenedor que agrupa Papel + Calculadora */
+.calculator-wrapper {
+    display: flex;
+    align-items: stretch; /* Hace que el papel y la calc tengan la misma altura */
+    gap: 0; /* Unidos sin espacio */
+}
+
+/* El Rollo de Papel (Estilo cinta térmica) */
+.paper-roll-container {
+    width: 140px;
+    background: #fdfdfd;
+    border-radius: 10px 0 0 10px; /* Redondeado solo a la izquierda */
+    display: flex;
+    flex-direction: column;
+    box-shadow: inset -5px 0 10px rgba(0,0,0,0.1);
+    position: relative;
+    border-right: 1px dashed #ccc;
+}
+
+.paper-header {
+    font-size: 0.7rem;
+    text-align: center;
+    padding: 10px 5px;
+    color: #999;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#history-log {
+    flex-grow: 1;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9rem;
+    overflow-y: auto;
+    color: #333;
+    max-height: 400px; /* Ajustar según altura de calculadora */
+}
+
+/* Estilo para cada línea del papel */
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.history-item .op {
+    color: #e74c3c;
+    font-weight: bold;
+}
+/* Si el operador es '=', resaltamos la línea como un total */
+.history-item:has(.op:contains('=')) {
+    border-top: 2px solid #333;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Como :contains no es estándar en CSS puro, 
+   mejor lo manejamos con una clase desde el Controlador */
+.history-total {
+    border-top: 1px solid #333;
+    font-weight: bold;
+    color: #27ae60; /* Verde para el éxito */
+    padding-top: 5px;
+}
+/* Borde inferior dentado del papel */
+.paper-footer {
+    height: 15px;
+    background: white;
+    /* Efecto de corte de papel (zig-zag) */
+    background-image: linear-gradient(135deg, #2c3e50 25%, transparent 25%), 
+                      linear-gradient(225deg, #2c3e50 25%, transparent 25%);
+    background-position: bottom;
+    background-size: 10px 10px;
+    background-repeat: repeat-x;
+}
+
+/* --- Tu Calculadora Corregida --- */
+.calculator-card { 
+    width: 350px; 
+    border-radius: 0 20px 20px 0; /* Redondeado solo a la derecha */
+    background: #1a252f; 
+    padding: 20px; 
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.3);
+}
+
+#display { 
+    background: #34495e; 
+    color: #fff; 
+    padding: 20px; 
+    font-size: 2.5rem; 
+    text-align: right; 
+    border-radius: 10px; 
+    margin-bottom: 20px; 
+    min-height: 90px; 
+    overflow: hidden; 
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    border: 2px solid #2c3e50;
+}
+
+.btn-calc { 
+    height: 60px; 
+    border-radius: 12px; 
+    font-size: 1.2rem; 
+    border: none; 
+    color: white; 
+    transition: all 0.2s ease; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-calc:hover {
+    background-color: lightgray;
+    transform: translateY(-2px);
+}
+
+.btn-calc:active { 
+    transform: translateY(1px);
+    opacity: 0.8; 
+}
+
+/* Colores de botones */
+.btn-number { background: #4e5d6c; }
+.btn-operator { background: #f39c12; }
+.btn-action { background: #e74c3c; }
+.btn-equal { background: #27ae60; }
+
+/* Scrollbar personalizada para el papel */
+#history-log::-webkit-scrollbar { width: 4px; }
+#history-log::-webkit-scrollbar-thumb { background: #ccc; border-radius: 10px; }

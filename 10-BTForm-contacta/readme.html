@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card-ficha { border: none; border-radius: 15px; overflow: hidden; }
+        .header-ficha { background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%); color: white; }
+        .tech-badge { background-color: #e9ecef; color: #495057; border-radius: 20px; padding: 5px 15px; font-size: 0.85rem; font-weight: 600; display: inline-block; margin: 2px; }
+        .preview-img { transition: transform 0.3s ease; cursor: pointer; border-radius: 8px; }
+        .preview-img:hover { transform: scale(1.02); }
+        
+        /* AÑADIDOS para ajustar el contenido adicional */
+        .section-title { color: #0d6efd; border-bottom: 2px solid #0d6efd; padding-bottom: 8px; margin-top: 30px; margin-bottom: 20px; }
+        .code-block { background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0d6efd; margin: 15px 0; font-family: 'Courier New', monospace; font-size: 0.9em; }
+        .feature-list li { margin-bottom: 8px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table th, table td { padding: 12px; text-align: left; border: 1px solid #dee2e6; }
+        table th { background-color: #f8f9fa; font-weight: 600; }
+        .architecture-box { background: #f8f9fa; border-radius: 10px; padding: 20px; margin: 20px 0; border-left: 4px solid #0d6efd; }
+        .theme-dot { width: 25px; height: 25px; border-radius: 50%; display: inline-block; margin: 0 5px; border: 2px solid #dee2e6; cursor: pointer; transition: transform 0.2s; }
+        .theme-dot:hover { transform: scale(1.2); }
+        .component-card { background: white; border-radius: 8px; padding: 20px; border: 1px solid #dee2e6; transition: all 0.3s ease; margin-bottom: 20px; }
+        .component-card:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .layer-diagram { display: flex; justify-content: space-between; margin: 25px 0; }
+        .layer-step { text-align: center; flex: 1; padding: 15px; }
+    </style>
+</head>
+<body class="py-4 bg-white">
+
+<div class="container mw-100">
+    <div class="row">
+        <div class="col">
+
+            <!-- SECCIÓN DESCRIPCIÓN -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-info-circle me-2"></i>Descripción</h5>
+                <p class="text-secondary">
+                    Este proyecto implementa un sistema de contacto robusto utilizando <strong>Bootstrap 5</strong>, destacando por su capacidad de personalización visual dinámica y una arquitectura de servicios para la gestión de datos.
+                </p>
+            </section>
+
+            <!-- TABLA DE INFORMACIÓN -->
+            <div class="table-responsive mb-4">
+                <table class="table table-sm table-borderless bg-light rounded p-2">
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold text-primary" style="width: 30%">Tipo:</td>
+                            <td>Sistema de Contacto Profesional</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Framework:</td>
+                            <td>Bootstrap 5 (Floating Labels)</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Arquitectura:</td>
+                            <td>Patrón Servicio-Controlador-Vista</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Característica:</td>
+                            <td>Tematización Dinámica</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- TECNOLOGÍAS APLICADAS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-cpu me-2"></i>Tecnologías Aplicadas</h5>
+                <div class="mt-2">
+                    <span class="tech-badge"><i class="bi bi-bootstrap me-1 text-purple"></i>Bootstrap 5</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-js me-1 text-warning"></i>JavaScript ES6+</span>
+                    <span class="tech-badge"><i class="bi bi-palette me-1 text-success"></i>Theming Dinámico</span>
+                    <span class="tech-badge"><i class="bi bi-shield-check me-1 text-danger"></i>Validación Avanzada</span>
+                    <span class="tech-badge"><i class="bi bi-clock-history me-1 text-primary"></i>Async/Await</span>
+                    <span class="tech-badge"><i class="bi bi-database me-1 text-info"></i>LocalStorage</span>
+                </div>
+            </section>
+
+            <!-- ARQUITECTURA DEL PROYECTO -->
+            <section class="mb-4">
+                <div class="architecture-box">
+                    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-diagram-3 me-2"></i>💡 Arquitectura del Proyecto</h5>
+                    <p class="text-secondary">
+                        El desarrollo sigue un patrón de separación de responsabilidades para asegurar que el código sea testeable y mantenible:
+                    </p>
+                    
+                    <!-- DIAGRAMA DE CAPAS -->
+                    <div class="layer-diagram">
+                        <div class="layer-step">
+                            <div class="bg-primary text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                                <i class="bi bi-gear" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">1. Capa de Servicio</h6>
+                            <p class="small text-muted mb-0"><code>ContactService</code></p>
+                            <p class="small text-muted">Lógica de datos y validaciones</p>
+                        </div>
+                        <div class="layer-step">
+                            <div class="bg-info text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                                <i class="bi bi-controller" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">2. Capa de Controlador</h6>
+                            <p class="small text-muted mb-0"><code>controller.js</code></p>
+                            <p class="small text-muted">Puente entre DOM y servicio</p>
+                        </div>
+                        <div class="layer-step">
+                            <div class="bg-success text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                                <i class="bi bi-palette" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">3. Capa de Estilos</h6>
+                            <p class="small text-muted mb-0"><code>style.css</code></p>
+                            <p class="small text-muted">Identidad visual y temas</p>
+                        </div>
+                    </div>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-4">
+                            <div class="bg-white p-3 rounded border">
+                                <h6 class="fw-bold"><i class="bi bi-gear me-2 text-primary"></i>Servicio</h6>
+                                <ul class="small text-muted mb-0 ps-3">
+                                    <li>Gestiona lógica de datos</li>
+                                    <li>Validaciones internas</li>
+                                    <li>Integración con correo</li>
+                                    <li>Persistencia LocalStorage</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="bg-white p-3 rounded border">
+                                <h6 class="fw-bold"><i class="bi bi-controller me-2 text-info"></i>Controlador</h6>
+                                <ul class="small text-muted mb-0 ps-3">
+                                    <li>Maneja eventos DOM</li>
+                                    <li>Cambio de temas</li>
+                                    <li>Validación Bootstrap</li>
+                                    <li>Orquestra servicios</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="bg-white p-3 rounded border">
+                                <h6 class="fw-bold"><i class="bi bi-palette me-2 text-success"></i>Estilos</h6>
+                                <ul class="small text-muted mb-0 ps-3">
+                                    <li>Definición de temas</li>
+                                    <li>Variantes de color</li>
+                                    <li>Clases "Theme"</li>
+                                    <li>Transiciones CSS</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PERSONALIZACIÓN DINÁMICA -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-palette me-2"></i>🎨 Personalización Dinámica (Theming)</h5>
+                <p class="text-secondary">
+                    El formulario incluye un selector de temas basado en "Color Dots". Al hacer clic, el controlador detecta el <code>dataset</code> del elemento y actualiza la clase principal de la tarjeta, permitiendo cambios de branding instantáneos.
+                </p>
+                
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-circle-fill me-2 text-primary"></i>Temas Incluidos</h6>
+                            <div class="d-flex justify-content-around my-3">
+                                <span class="theme-dot" style="background-color: #6f42c1;" title="Tema Purple"></span>
+                                <span class="theme-dot" style="background-color: #198754;" title="Tema Green"></span>
+                                <span class="theme-dot" style="background-color: #212529;" title="Tema Black"></span>
+                                <span class="theme-dot" style="background-color: #0d6efd;" title="Tema Default"></span>
+                            </div>
+                            <ul class="small text-muted mb-0 ps-3">
+                                <li><strong>Purple:</strong> <code>theme-purple</code></li>
+                                <li><strong>Green:</strong> <code>theme-green</code></li>
+                                <li><strong>Black:</strong> <code>theme-black</code></li>
+                                <li><strong>Default:</strong> <code>theme-default</code></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-save me-2 text-success"></i>Persistencia de Metadatos</h6>
+                            <p class="small text-muted mb-0">
+                                El tema seleccionado se guarda junto con el mensaje en el <code>payload</code> del servicio. Esto permite:
+                            </p>
+                            <ul class="small text-muted mb-0 ps-3 mt-2">
+                                <li>Registrar preferencias de usuario</li>
+                                <li>Consistencia en sesiones futuras</li>
+                                <li>Análisis de métricas de diseño</li>
+                                <li>Personalización por usuario</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FUNCIONALIDADES TÉCNICAS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-tools me-2"></i>🚀 Funcionalidades Técnicas</h5>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-shield-check me-2"></i>Validación Avanzada</h6>
+                            <p class="small text-muted mb-0">
+                                Utiliza el sistema <code>needs-validation</code> de Bootstrap 5 combinado con expresiones regulares para el correo electrónico.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-hourglass-split me-2"></i>Asincronía (Async/Await)</h6>
+                            <p class="small text-muted mb-0">
+                                El servicio simula una latencia de red de 1 segundo mediante una <code>Promise</code>, permitiendo gestionar estados de carga (<code>loading</code>).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-database me-2"></i>Persistencia Local</h6>
+                            <p class="small text-muted mb-0">
+                                Antes de enviar el correo, los datos se respaldan en <code>LocalStorage</code> para evitar pérdida de información.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-envelope me-2"></i>Integración Mailto</h6>
+                            <p class="small text-muted mb-0">
+                                Genera automáticamente el asunto y cuerpo del mensaje codificado para disparar el cliente de correo local.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ESTRUCTURA DE ARCHIVOS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-folder me-2"></i>📂 Estructura de Archivos</h5>
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Archivo</th>
+                                <th>Función</th>
+                                <th>Tecnología</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>index.html</code></td>
+                                <td>Estructura semántica con Floating Labels de Bootstrap</td>
+                                <td><span class="badge bg-success">HTML5</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>style.css</code></td>
+                                <td>Definición de temas y efectos de transición para los <code>.color-dot</code></td>
+                                <td><span class="badge bg-primary">CSS3</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>service.js</code></td>
+                                <td>Clase <code>ContactService</code> que encapsula la lógica de negocio</td>
+                                <td><span class="badge bg-warning text-dark">JavaScript</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>controller.js</code></td>
+                                <td>Orquestador de la interactividad y gestión de eventos</td>
+                                <td><span class="badge bg-info">JavaScript</span></td>
+                            </tr>
+                            <tr>
+                                <td><code>lookme.png</code></td>
+                                <td>Captura de la interfaz en funcionamiento</td>
+                                <td><span class="badge bg-secondary">Imagen</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- ACCESO DIRECTO -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-box-arrow-up-right me-2"></i>🛠️ Acceso Directo</h5>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="component-card">
+                            <a href="index.html" class="text-decoration-none text-dark">
+                                <div class="d-flex align-items-center">
+                                    <div class="me-3">
+                                        <i class="bi bi-window text-primary" style="font-size: 2rem;"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="fw-bold mb-1"><i class="bi bi-window me-2"></i>Abrir Formulario Local</h6>
+                                        <p class="small text-muted mb-1"><code>index.html</code></p>
+                                        <p class="small mb-0">Interfaz completa con selector de temas y validación.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="component-card">
+                            <a href="style.css" class="text-decoration-none text-dark">
+                                <div class="d-flex align-items-center">
+                                    <div class="me-3">
+                                        <i class="bi bi-filetype-css text-primary" style="font-size: 2rem;"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="fw-bold mb-1"><i class="bi bi-palette me-2"></i>Manual de Estilos</h6>
+                                        <p class="small text-muted mb-1"><code>style.css</code></p>
+                                        <p class="small mb-0">Definición completa de temas y personalización visual.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- NOTA FINAL -->
+            <section class="mb-4">
+                <div class="bg-light p-4 rounded border">
+                    <h6 class="fw-bold text-primary"><i class="bi bi-info-circle me-2"></i>📝 Nota de Remake</h6>
+                    <p class="mb-0 text-secondary">
+                        Este ejercicio demuestra cómo transformar un simple formulario en una aplicación profesional mediante el uso de clases, servicios asíncronos y una gestión de temas limpia.
+                    </p>
+                </div>
+            </section>
+
+            <!-- EJEMPLO DE CÓDIGO -->
+            <section class="mb-4">
+                <h5 class="section-title">💻 Ejemplo de Implementación del Servicio</h5>
+                <div class="code-block">
+                    <pre>// Instanciamos el servicio
+const contactService = new ContactService();
+
+// 1. Recolectamos datos
+const formData = new FormData(f);
+const theme = document.getElementById('mainCard').dataset.theme;
+
+// 2. Usamos el servicio
+contactService.fillPayload(formData, theme);
+
+// 3. Ejecutamos persistencia
+const isSaved = await contactService.save();
+
+if (isSaved) {
+	console.log("¡Datos guardados con éxito! Procediendo a enviar correo...");
+	contactService.send(); // Dispara el cliente de correo
+} else {
+	console.error(contactService.data.error);
+}</pre>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+<div class="bg-white text-center py-3 text-muted mt-4">
+    <small>Formulario de contacto profesional con tematización dinámica - Arquitectura Servicio-Controlador-Vista</small>
+</div>
+
+</body>
+</html>

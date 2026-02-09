@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto Premium - Mockup</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="utiles.js"></script>
+    <script src="service.js"></script>
+    <script src="controller.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-5">
+            
+            <div id="themeSelectors" class="d-flex justify-content-center gap-3 mb-4">
+                <div class="color-dot" data-theme="purple" data-color="#6f42c1" style="background-color: #6f42c1;"></div>
+                <div class="color-dot" data-theme="green" data-color="#198754" style="background-color: #198754;"></div>
+                <div class="color-dot" data-theme="black" data-color="#121212" style="background-color: #121212;"></div>
+                <div class="color-dot" data-theme="" data-color="#ffffff" style="background-color: #ffffff; border-color: #ddd;"></div>
+            </div>
+
+            <div class="card contact-card shadow-lg p-4" id="mainCard">
+                <div class="card-body">
+                    <h2 class="text-center fw-bold mb-4">Datos del candidato</h2>
+                    
+                    <form id="formu" class="needs-validation" novalidate>
+
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control rounded-4" id="dni" placeholder="00000000-Z" 
+                                   required pattern="^[0-9]{8}\s?-\s?[a-zA-Z]$">
+                            <label for="dni">DNI (00000000 - Z)</label>
+                            <div class="invalid-feedback">Formato requerido: 00000000 - Z</div>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control rounded-4" id="name" placeholder="Tu nombre" 
+                                   required pattern="^([a-zA-ZÁ-úñÑ]+\s){1,3}[a-zA-ZÁ-úñÑ]+$">
+                            <label for="name">Nombre y Apellidos (Mín 2, Máx 4 palabras)</label>
+                            <div class="invalid-feedback">Debe tener entre 1 y 2 nombres, y 1 y 2 apellidos.</div>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input type="date" class="form-control rounded-4" id="birthdate" required>
+                            <label for="birthdate">Fecha de nacimiento</label>
+                            <div class="invalid-feedback">Por favor, selecciona una fecha válida.</div>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input type="email" class="form-control rounded-4" id="email" placeholder="aaaa@xxxx.zzz" 
+                                   required pattern="^[a-zA-Z0-9._%\+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$">
+                            <label for="email">Correo electrónico</label>
+                            <div class="invalid-feedback">Formato requerido: aaaa@xxxx.zzz</div>
+                        </div>
+
+                        <div class="form-floating mb-3">
+                            <input type="url" class="form-control rounded-4" id="web" placeholder="http://www.xxxx.yyy" 
+                                   required pattern="^https?://www\.[a-zA-Z0-9\-]+\.[a-zA-Z]{2,}.*$">
+                            <label for="web">Web (http://www.xxxx.yyy)</label>
+                            <div class="invalid-feedback">Formato requerido: http://www.xxxx.yyy</div>
+                        </div>
+
+                        <div class="form-floating mb-4">
+                            <input type="password" class="form-control rounded-4" id="password" placeholder="Contraseña" 
+                                   required minlength="6" maxlength="20">
+                            <label for="password">Contraseña (6-20 caracteres)</label>
+                            <div class="invalid-feedback">Debe tener entre 6 y 20 caracteres.</div>
+                        </div>
+
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5 shadow">
+                                Registrar Candidato
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+
+</script>
+
+</body>
+</html>

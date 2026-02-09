@@ -1,0 +1,28 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake\14-Tonto
+
+04/02/2026  07:15    <DIR>          .
+04/02/2026  07:15    <DIR>          ..
+22/01/2026  13:24               283 controller.js
+04/02/2026  07:15                 0 files.txt
+04/02/2026  07:13    <DIR>          images
+22/01/2026  13:23               934 index.html
+04/02/2026  07:15                21 lookme.png
+04/02/2026  07:15                21 readme.html
+04/02/2026  07:15                21 readme.md
+22/01/2026  13:22             1.034 style.css
+               7 archivos          2.314 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\14-Tonto\images
+
+04/02/2026  07:13    <DIR>          .
+04/02/2026  07:13    <DIR>          ..
+22/01/2026  13:26            14.320 coche.png
+22/01/2026  13:10           122.658 fondo.png
+               2 archivos        136.978 bytes
+
+     Total de archivos en la lista:
+               9 archivos        139.292 bytes
+               5 dirs  835.005.968.384 bytes libres

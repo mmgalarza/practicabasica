@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card-ficha { border: none; border-radius: 15px; overflow: hidden; }
+        .header-ficha { background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%); color: white; }
+        .tech-badge { background-color: #e9ecef; color: #495057; border-radius: 20px; padding: 5px 15px; font-size: 0.85rem; font-weight: 600; display: inline-block; margin: 2px; }
+        .preview-img { transition: transform 0.3s ease; cursor: pointer; border-radius: 8px; }
+        .preview-img:hover { transform: scale(1.02); }
+        
+        /* AÑADIDOS para ajustar el contenido adicional */
+        .section-title { color: #0d6efd; border-bottom: 2px solid #0d6efd; padding-bottom: 8px; margin-top: 30px; margin-bottom: 20px; }
+        .code-block { background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0d6efd; margin: 15px 0; }
+        .feature-list li { margin-bottom: 8px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table th, table td { padding: 12px; text-align: left; border: 1px solid #dee2e6; }
+        table th { background-color: #f8f9fa; font-weight: 600; }
+        .concept-box { background: #f8f9fa; border-radius: 10px; padding: 20px; margin: 20px 0; border-left: 4px solid #0d6efd; }
+        .component-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 15px; margin: 20px 0; }
+        .component-item { background: white; border-radius: 8px; padding: 15px; border: 1px solid #dee2e6; transition: all 0.3s ease; }
+        .component-item:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="py-4 bg-white">
+
+<div class="container mw-100">
+    <div class="row">
+        <div class="col">
+
+            <!-- SECCIÓN DESCRIPCIÓN -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-info-circle me-2"></i>Descripción</h5>
+                <p class="text-secondary">
+                    Este repositorio es una sandbox técnica centrada en un patrón de diseño clave: la <strong>Apertura e Integración de Formularios</strong>. Aquí se demuestra cómo un mismo módulo funcional puede comportarse de dos formas distintas según el contexto de usuario.
+                </p>
+            </section>
+
+            <!-- TABLA DE INFORMACIÓN -->
+            <div class="table-responsive mb-4">
+                <table class="table table-sm table-borderless bg-light rounded p-2">
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold text-primary" style="width: 30%">Tipo:</td>
+                            <td>Sandbox de Patrones de Diseño</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Enfoque:</td>
+                            <td>Apertura Contextual vs Independiente</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Framework:</td>
+                            <td>Bootstrap 5 (jQuery-free)</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Curso:</td>
+                            <td>IFCD0110 - Componentes Avanzados</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- TECNOLOGÍAS APLICADAS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-cpu me-2"></i>Tecnologías Aplicadas</h5>
+                <div class="mt-2">
+                    <span class="tech-badge"><i class="bi bi-bootstrap me-1 text-purple"></i>Bootstrap 5</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-html me-1 text-danger"></i>HTML5 Dialog</span>
+                    <span class="tech-badge"><i class="bi bi-window me-1 text-info"></i>Iframes</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-js me-1 text-warning"></i>Vanilla JS</span>
+                    <span class="tech-badge"><i class="bi bi-puzzle me-1 text-success"></i>Componentes Atómicos</span>
+                    <span class="tech-badge"><i class="bi bi-shield-check me-1 text-danger"></i>Validación Nativa</span>
+                </div>
+            </section>
+
+            <!-- CONCEPTO TÉCNICO -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-lightbulb me-2"></i>💡 Concepto Técnico: Apertura Contextual vs. Independiente</h5>
+                <p class="text-secondary mb-3">La arquitectura de este ejercicio se basa en la flexibilidad de los componentes. Un módulo (como un formulario de registro o contacto) puede ser invocado de dos maneras:</p>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="concept-box">
+                            <h6 class="fw-bold text-primary">1. Apertura Contextual (Componente Emergente)</h6>
+                            <ul class="small text-muted ps-3 mb-2">
+                                <li><strong>Mecanismo:</strong> Se utiliza la etiqueta <code>&lt;dialog&gt;</code> de HTML5 o Modales de Bootstrap 5.</li>
+                                <li><strong>Uso:</strong> Cuando el usuario necesita completar una tarea rápida sin abandonar la página actual.</li>
+                                <li><strong>Ventaja:</strong> No interrumpe el flujo principal de navegación.</li>
+                                <li><strong>Archivo de ejemplo:</strong> <code>Modal_bs5_Iframe.html</code></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="concept-box">
+                            <h6 class="fw-bold text-primary">2. Apertura Independiente (Página Completa)</h6>
+                            <ul class="small text-muted ps-3 mb-2">
+                                <li><strong>Mecanismo:</strong> Carga directa en el navegador o mediante navegación estándar.</li>
+                                <li><strong>Uso:</strong> Cuando el módulo requiere toda la atención del usuario.</li>
+                                <li><strong>Ventaja:</strong> Experiencia inmersiva sin distracciones.</li>
+                                <li><strong>Archivo de ejemplo:</strong> <code>DialogHTML5.html</code></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VISTA PREVIA DE COMPONENTES -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-eye me-2"></i>🚀 Vista Previa de Componentes</h5>
+                <div class="component-grid">
+                    <div class="component-item">
+                        <a target="_blank"  href="DialogHTML5.html" class="text-decoration-none text-dark">
+                            <h6 class="fw-bold"><i class="bi bi-window-fullscreen me-2 text-primary"></i>Ver como Página</h6>
+                            <p class="small text-muted mb-2"><code>DialogHTML5.html</code></p>
+                            <p class="small mb-0">El módulo toma el control total de la ventana como página independiente.</p>
+                        </a>
+                    </div>
+                    <div class="component-item">
+                        <a target="_blank" href="Modal_bs5_Iframe.html" class="text-decoration-none text-dark">
+                            <h6 class="fw-bold"><i class="bi bi-window-stack me-2 text-info"></i>Ver como Modal</h6>
+                            <p class="small text-muted mb-2"><code>Modal_bs5_Iframe.html</code></p>
+                            <p class="small mb-0">El módulo se integra dentro de un contenedor <code>iframe</code> dinámico.</p>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ESTRUCTURA DE COMPONENTES ATÓMICOS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-folder me-2"></i>📁 Estructura de Componentes Atómicos</h5>
+                <p class="text-secondary">El proyecto se organiza en archivos independientes para facilitar el testeo de funcionalidades específicas:</p>
+                
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-3 rounded">
+                            <h6 class="fw-bold"><i class="bi bi-window me-2 text-info"></i>Integración de Iframes</h6>
+                            <p class="small text-muted mb-0">
+                                <code>Modal_bs5_Iframe.html</code> demuestra cómo encapsular contextos de ejecución externos dentro de Bootstrap.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-3 rounded">
+                            <h6 class="fw-bold"><i class="bi bi-input-cursor-text me-2 text-success"></i>Formularios Dinámicos</h6>
+                            <p class="small text-muted mb-0">
+                                <code>Form_BS5.html</code> utiliza las clases de validación nativas para asegurar la integridad de los datos.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-3 rounded">
+                            <h6 class="fw-bold"><i class="bi bi-filetype-js me-2 text-warning"></i>JavaScript de Apoyo</h6>
+                            <p class="small text-muted mb-0">
+                                Archivos como <code>c1.js</code>, <code>752.js</code> contienen lógica específica y aislada.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TECNOLOGÍAS Y TÉCNICAS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-tools me-2"></i>🛠️ Tecnologías y Técnicas</h5>
+                <ol class="feature-list">
+                    <li><strong>Bootstrap 5 (jQuery-free):</strong> Interacciones basadas al 100% en el sistema de datos nativo (<code>data-bs-*</code>) y Vanilla JS.</li>
+                    <li><strong>Arquitectura de Sandboxing:</strong> Uso de <code>iframes</code> en modales para permitir que los formularios funcionen con sus propios estilos y scripts sin interferir con la página maestra.</li>
+                    <li><strong>CSS Modular:</strong> Archivos como <code>c1.css</code> o <code>752.css</code> extienden la base de Bootstrap solo donde es estrictamente necesario.</li>
+                </ol>
+            </section>
+
+            <!-- NOTA FINAL -->
+            <div class="bg-light p-4 rounded border">
+                <h6 class="fw-bold text-primary"><i class="bi bi-info-circle me-2"></i>Nota</h6>
+                <p class="mb-0 text-secondary">
+                    Este directorio es una "sandbox" de componentes para el curso <strong>IFCD0110</strong>, orientada a dominar la interactividad y la arquitectura de modales avanzados.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="bg-white text-center py-3 text-muted mt-4">
+    <small>Sandbox técnica de patrones Bootstrap 5 - Aperturas contextuales vs independientes</small>
+</div>
+
+</body>
+</html>

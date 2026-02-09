@@ -1,0 +1,52 @@
+:root { --transition-speed: 0.5s; }
+
+body {
+    background-color: #f4f7f6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    transition: background-color var(--transition-speed);
+}
+
+/* Estilos de la Tarjeta */
+.contact-card {
+    border: none;
+    border-radius: 25px;
+    transition: all var(--transition-speed) ease;
+}
+
+/* Temas Dinámicos */
+.theme-purple { background-color: #6f42c1 !important; color: white !important; }
+.theme-purple .form-control { 
+            background-color: rgba(255, 255, 255, 0.2); 
+            border: 1px solid rgba(255, 255, 255, 0.4); 
+            color: #ffffff; 
+        }
+.theme-green { background-color: #198754 !important; color: white !important; }
+.theme-green .form-control { 
+            background-color: rgba(255, 255, 255, 0.2); 
+            border: 1px solid rgba(255, 255, 255, 0.4); 
+            color: #ffffff; 
+        }
+.theme-black { background-color: #121212 !important; color: #e0e0e0 !important; }
+
+/* Ajuste de inputs para modo oscuro */
+.theme-black .form-control {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+.theme-black .form-control:focus { background-color: rgba(255, 255, 255, 0.15); color: white; }
+.theme-black .form-floating label { color: rgba(255, 255, 255, 0.7); }
+
+/* Botones selectores */
+.color-dot {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+.color-dot:hover { transform: scale(1.2); }

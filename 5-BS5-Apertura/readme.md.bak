@@ -1,0 +1,46 @@
+# ⚡ Bootstrap 5 Simples - Remake 7
+
+![dialog BootStrap](lookme.png)
+
+Este repositorio contiene un conjunto de pruebas técnicas y componentes aislados utilizando **Bootstrap 5**, enfocándose en la implementación de patrones de UI comunes con el mínimo código posible.
+
+## 🚀 Vista Previa de Componentes
+
+Haz clic en los enlaces a continuación para abrir los archivos principales:
+
+* 📂 [Abrir Formulario (Form_BS5.html)](Form_BS5.html)
+* 📂 [Abrir Modal con Iframe (Modal_bs5_Iframe.html)](Modal_bs5_Iframe.html)
+
+---
+
+## 💡 Concepto del Proyecto
+
+A diferencia de los proyectos basados en Pug, aquí se trabaja directamente sobre **HTML5 y JavaScript Vanilla**, explorando la versatilidad de Bootstrap para componentes interactivos como modales, formularios y dropdowns.
+
+## 📁 Estructura de Componentes
+
+El proyecto se organiza en archivos atómicos para facilitar el testeo de funcionalidades específicas:
+
+* **Modales e Iframes:** `Modal_bs5_Iframe.html` demuestra cómo cargar contenido externo dentro de un modal de Bootstrap.
+* **Formularios:** `Form_BS5.html` utiliza las clases de validación y layout de Bootstrap 5.
+* **Diálogos Nativos:** `DialogHTML5.html` explora la etiqueta `<dialog>` en combinación con los estilos para mostrar el contenido externo como página.
+* **Scripts de Apoyo:** Archivos como `752.js`, `c1.js` o `425.js` contienen la lógica específica para disparar eventos o manipular el DOM de sus respectivos archivos HTML/CSS.
+
+## 🛠️ Tecnologías y Técnicas
+
+### 1. Integración de Iframe en Modales
+Se optimiza la carga de contenido dinámico mediante el uso de `iframes` dentro de las ventanas modales de BS5, permitiendo aislar contextos de ejecución.
+
+### 2. JavaScript Atómico
+Cada componente tiene su propio archivo `.js` numerado o nombrado (ej. `c1.js`, `662.js`), siguiendo una arquitectura de "micro-scripts" que evita la contaminación global de variables.
+
+### 3. Bootstrap 5 sin jQuery
+Siguiendo la filosofía de los proyectos anteriores, todas las interacciones se realizan mediante el sistema de datos nativo de Bootstrap (`data-bs-*`) o JavaScript puro, aprovechando que BS5 ya no requiere jQuery.
+
+## 🚀 Cómo usar estos ejemplos
+
+1.  **Pruebas de Componentes:** Cada archivo `.html` es independiente. Puedes abrir `dropdown.html` o `frutos.html` para probar comportamientos específicos.
+2.  **Estilos Personalizados:** Se incluyen pequeños archivos `.css` (`c1.css`, `752.css`) para sobrescribir o extender los estilos por defecto de Bootstrap cuando es necesario.
+
+---
+**Nota:** Este directorio es una "sandbox" de componentes para el curso `IFCD0110`, orientada a dominar la interactividad y los modales avanzados.

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo de Botones</title>
+  <!-- Enlazamos tu CSS de botones -->
+  <link rel="stylesheet" href="css/button.css">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      padding: 20px;
+      background: white;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    .button-grid {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Tipos de Botones (btn)</h1>
+
+  <div class="button-grid">
+    <button class="btn btn-primary">btn btn-primary</button>
+    <button class="btn btn-secondary">btn btn-secondary</button>
+    <button class="btn btn-info">btn btn-info</button>
+    <button class="btn btn-warning">btn btn-warning</button>
+    <button class="btn btn-alert">btn btn-alert</button>
+    <button class="btn btn-clear">btn btn-clear</button>
+
+    <!-- Outline variants -->
+    <button class="btn btn-outline btn-outline-primary">btn-outline-primary</button>
+    
+    <button class="btn btn-outline btn-outline-warning">Outline Warning</button>
+    <button class="btn btn-outline btn-outline-alert">Outline Alert</button>
+  </div>
+
+</body>
+</html>

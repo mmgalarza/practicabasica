@@ -1,0 +1,137 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework
+
+04/02/2026  03:37    <DIR>          .
+04/02/2026  03:37    <DIR>          ..
+29/11/2025  09:37             2.017 about.html
+27/11/2025  09:01               447 barra.html
+24/11/2025  11:25             1.284 beneficios.html
+28/11/2025  06:35             1.753 blog.html
+30/11/2025  08:14             1.329 botones.html
+30/11/2025  08:54             2.944 card.html
+25/11/2025  12:10             2.019 carrusel.html
+28/11/2025  09:22             1.922 catalogo.html
+28/11/2025  08:11             2.631 contacta.html
+04/02/2026  03:20    <DIR>          css
+30/11/2025  07:49             1.007 dialog.html
+30/11/2025  09:49            32.950 diseno.html
+28/11/2025  09:41             1.476 estadisticas.html
+04/02/2026  03:37                 0 files.txt
+28/11/2025  05:19             8.945 footer.html
+30/11/2025  07:55             4.520 form.html
+29/11/2025  09:52             4.997 form2.html
+29/11/2025  10:12             2.569 form3.html
+29/11/2025  10:43             5.270 form4.html
+29/11/2025  11:11             1.922 form5.html
+02/12/2025  10:25             4.841 formreg.html
+30/11/2025  09:07             3.209 fx.html
+28/11/2025  06:10               548 hero.html
+04/02/2026  03:20    <DIR>          images
+29/11/2025  08:40               693 inputavatar.html
+29/11/2025  11:08               800 inputDocs.html
+29/11/2025  10:35             1.104 inputfotoperfil.html
+29/11/2025  10:08               798 inputImage.html
+04/02/2026  03:20    <DIR>          js
+09/12/2025  07:49             1.166 layout.html
+09/12/2025  08:45               898 layout.pug
+27/11/2025  08:57               445 menu.html
+05/12/2025  11:05            26.056 mi-diseno.html
+04/02/2026  03:33            27.278 mi-diseno.pug
+10/12/2025  09:05             3.577 navbar.html
+30/11/2025  09:43             2.098 panel-fx.html
+30/11/2025  09:58             1.914 panel.html
+28/11/2025  07:07             2.405 servicios.html
+28/11/2025  05:57               726 sidebar.html
+09/12/2025  08:48               471 sidebar.pug
+09/12/2025  08:48                 0 sidebar.pug.bak
+              38 archivos        159.029 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework\css
+
+04/02/2026  03:20    <DIR>          .
+04/02/2026  03:20    <DIR>          ..
+28/11/2025  06:26               966 about.css
+27/11/2025  09:15               522 barra.css
+24/11/2025  11:25             1.010 beneficios.css
+28/11/2025  06:38             1.685 blog.css
+30/11/2025  07:47             1.520 button.css
+30/11/2025  08:52             1.349 card.css
+28/11/2025  06:45             2.193 carrusel.css
+28/11/2025  09:19             2.963 catalogo.css
+28/11/2025  08:22               207 contacta.css
+30/11/2025  07:48             1.523 dialog.css
+30/11/2025  09:50               454 diseno.css
+01/12/2025  21:34             2.883 display.css
+28/11/2025  08:58             1.736 estadisticas.css
+24/11/2025  20:11             1.025 footer.css
+01/12/2025  21:29             3.644 form.css
+29/11/2025  09:58               206 form2.css
+29/11/2025  10:23               153 form3.css
+29/11/2025  10:42               195 form4.css
+29/11/2025  11:20               150 form5.css
+02/12/2025  10:06               773 formreg.css
+01/12/2025  14:23             1.797 fx.css
+27/11/2025  18:20             1.324 hero.css
+29/11/2025  08:46               736 inputavatar.css
+29/11/2025  11:20             3.118 inputDocs.css
+29/11/2025  09:35               947 inputfotoperfil.css
+29/11/2025  10:22             2.603 inputImage.css
+28/11/2025  08:36             1.005 layout.css
+27/11/2025  09:13               494 menu.css
+30/11/2025  10:09             5.708 navbar.css
+30/11/2025  09:39             2.062 panel.css
+28/11/2025  07:18             1.598 servicios.css
+28/11/2025  08:43             2.255 sidebar.css
+28/11/2025  09:39               288 viajes.css
+              33 archivos         49.092 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework\images
+
+04/02/2026  03:20    <DIR>          .
+04/02/2026  03:20    <DIR>          ..
+04/02/2026  03:20    <DIR>          avatars
+25/11/2025  11:40           274.419 blog1.jpg
+25/11/2025  11:40           277.281 blog2.jpg
+25/11/2025  11:42            66.857 blog3.jpg
+25/11/2025  11:44            89.328 blog4.jpg
+25/11/2025  06:53           118.040 foto_perfil.webp
+04/02/2026  03:20    <DIR>          vectores
+               5 archivos        825.925 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework\images\avatars
+
+04/02/2026  03:20    <DIR>          .
+04/02/2026  03:20    <DIR>          ..
+29/11/2025  07:14            13.704 avatar1.svg
+29/11/2025  07:15            10.705 avatar2.svg
+29/11/2025  07:15             8.777 avatar3.svg
+29/11/2025  07:16            10.240 avatar4.svg
+29/11/2025  07:18            12.559 avatar5.svg
+29/11/2025  07:21            14.669 avatar6.svg
+               6 archivos         70.654 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework\images\vectores
+
+04/02/2026  03:20    <DIR>          .
+04/02/2026  03:20    <DIR>          ..
+29/11/2025  09:22             1.827 camara.svg
+               1 archivos          1.827 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework\js
+
+04/02/2026  03:20    <DIR>          .
+04/02/2026  03:20    <DIR>          ..
+29/11/2025  09:48                21 form2.js
+02/12/2025  11:06             4.467 formreg.js
+29/11/2025  08:41               918 inputavatar.js
+28/11/2025  19:24             1.790 inputDocs.js
+29/11/2025  09:29               491 inputfotoperfil.js
+28/11/2025  19:12             1.876 inputImage.js
+28/11/2025  06:48               781 script.js
+               7 archivos         10.344 bytes
+
+     Total de archivos en la lista:
+              90 archivos      1.116.871 bytes
+              17 dirs  835.008.294.912 bytes libres

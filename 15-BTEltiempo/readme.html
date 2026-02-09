@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({ startOnLoad: true, theme: 'light' });
+    </script>
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card-ficha { border: none; border-radius: 15px; overflow: hidden; }
+        .header-ficha { background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%); color: white; }
+        .tech-badge { background-color: #e9ecef; color: #495057; border-radius: 20px; padding: 5px 15px; font-size: 0.85rem; font-weight: 600; display: inline-block; margin: 2px; }
+        .preview-img { transition: transform 0.3s ease; cursor: pointer; border-radius: 8px; }
+        .preview-img:hover { transform: scale(1.02); }
+        
+        /* AÑADIDOS para ajustar el contenido adicional */
+        .section-title { color: #0d6efd; border-bottom: 2px solid #0d6efd; padding-bottom: 8px; margin-top: 30px; margin-bottom: 20px; }
+        .code-block { background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0d6efd; margin: 15px 0; font-family: 'Courier New', monospace; font-size: 0.9em; }
+        .feature-list li { margin-bottom: 8px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table th, table td { padding: 12px; text-align: left; border: 1px solid #dee2e6; }
+        table th { background-color: #f8f9fa; font-weight: 600; }
+        .analogy-box { background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); border-radius: 10px; padding: 20px; margin: 20px 0; border-left: 4px solid #0d6efd; }
+        .character-card { background: white; border-radius: 8px; padding: 15px; border: 1px solid #dee2e6; transition: all 0.3s ease; height: 100%; }
+        .character-card:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .orchestra-diagram { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin: 25px 0; }
+        .orchestra-item { text-align: center; width: 120px; }
+    </style>
+</head>
+<body class="py-4 bg-white">
+
+<div class="container mw-100">
+    <div class="row">
+        <div class="col">
+
+            <!-- SECCIÓN DESCRIPCIÓN -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-info-circle me-2"></i>Introducción</h5>
+                <p class="text-secondary">
+                    Este documento traduce la complejidad técnica de los archivos de código a una narrativa de personajes. Es una guía para entender cómo el <strong>desacoplamiento</strong> permite que cada pieza cumpla su rol sin interferir con las demás, siguiendo la analogía de una orquesta sinfónica.
+                </p>
+            </section>
+
+            <!-- IMAGEN DE ANALOGÍA -->
+            <div class="text-center mb-4">
+                <img src="analogia.png" alt="Analogía de la Orquesta de Software" class="preview-img img-fluid" style="max-width: 800px;">
+                <p class="text-muted mt-2">Representación conceptual del flujo de datos y responsabilidades como una orquesta</p>
+            </div>            
+              <!-- SECCIÓN DE GALERÍA - CARRUSEL -->
+            <section class="mb-5">
+                <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-images me-2"></i>Galería del Proyecto</h2>
+
+                <div id="projectCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="2"></button>
+                        <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="3"></button>
+                        <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="4"></button>
+                        <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="5"></button>
+                        <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="6"></button>
+                    </div>
+
+                    <div class="carousel-inner rounded shadow">
+                        <div class="carousel-item active">
+                            <img src="images/imagen1.png" class="d-block w-100" alt="Captura 1 del proyecto">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/imagen2.png" class="d-block w-100" alt="Captura 2 del proyecto">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/imagen3.png" class="d-block w-100" alt="Captura 3 del proyecto">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/imagen4.png" class="d-block w-100" alt="Captura 4 del proyecto">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/imagen5.png" class="d-block w-100" alt="Captura 5 del proyecto">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/imagen6.png" class="d-block w-100" alt="Captura 6 del proyecto">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/imagen7.png" class="d-block w-100" alt="Captura 7 del proyecto">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#projectCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+                <h5 class="section-title"><i class="bi bi-alexa"></i> Selección de ciudades</h5>
+                <div class="d-flex justify-content-center">
+                    <img src="images/lookme1.png" class="d-block" alt="Captura 1 del proyecto">
+                </div>
+                
+            </section>          
+
+            
+            <!-- TABLA DE INFORMACIÓN -->
+            <div class="table-responsive mb-4">
+                <table class="table table-sm table-borderless bg-light rounded p-2">
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold text-primary" style="width: 30%">Metáfora:</td>
+                            <td>Orquesta Sinfónica de Software</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Arquitectura:</td>
+                            <td>Componentes Desacoplados</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Estilo:</td>
+                            <td>Event-Driven & Async</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Propósito:</td>
+                            <td>Explicación Visual de Arquitectura</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- TECNOLOGÍAS APLICADAS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-cpu me-2"></i>Tecnologías Aplicadas</h5>
+                <div class="mt-2">
+                    <span class="tech-badge"><i class="bi bi-filetype-ts me-1 text-info"></i>TypeScript</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-js me-1 text-warning"></i>JavaScript ES6+</span>
+                    <span class="tech-badge"><i class="bi bi-broadcast me-1 text-primary"></i>Event-Driven</span>
+                    <span class="tech-badge"><i class="bi bi-puzzle me-1 text-success"></i>Componentes</span>
+                    <span class="tech-badge"><i class="bi bi-cloud-arrow-down me-1 text-danger"></i>API REST</span>
+                    <span class="tech-badge"><i class="bi bi-palette me-1 text-purple"></i>Canvas Animation</span>
+                </div>
+            </section>
+
+            <!-- IDENTIFICACIÓN DE PERSONAJES -->
+            <section class="mb-4">
+                <h5 class="section-title">👥 Identificación de Personajes (Componentes)</h5>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Personaje</th>
+                                <th>Archivo(s)</th>
+                                <th>Responsabilidad</th>
+                                <th>Rol en la Orquesta</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong class="text-primary">El Director</strong></td>
+                                <td><code>controlador.ts</code></td>
+                                <td>Orquestador central. Define el flujo y delega tareas</td>
+                                <td>Director de orquesta</td>
+                            </tr>
+                            <tr>
+                                <td><strong>La Sra. Rígida</strong></td>
+                                <td><code>index.html</code></td>
+                                <td>Estructura estática (DOM). El soporte físico de la obra</td>
+                                <td>Partitura/Atril</td>
+                            </tr>
+                            <tr>
+                                <td><strong>El Artesano</strong></td>
+                                <td><code>index.ts</code></td>
+                                <td>Bootstrap. Monta el taller y arranca la función</td>
+                                <td>Técnico de escenario</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Los Artistas</strong></td>
+                                <td><code>cssAnimation.ts</code> / <code>CanvasAnimator.ts</code></td>
+                                <td>Renderizado. Se ensucian las manos con píxeles y colores</td>
+                                <td>Músicos visuales</td>
+                            </tr>
+                            <tr>
+                                <td><strong>El Chico Listo</strong></td>
+                                <td><code>clima.ts</code></td>
+                                <td>Lógica de negocio. Traduce datos crudos a clima real</td>
+                                <td>Solista principal</td>
+                            </tr>
+                            <tr>
+                                <td><strong>El Sr. Huso</strong></td>
+                                <td><code>huso.ts</code></td>
+                                <td>Especialista en tiempo y precisión horaria global</td>
+                                <td>Metrónomo</td>
+                            </tr>
+                            <tr>
+                                <td><strong>El Fotógrafo</strong></td>
+                                <td><code>fotoStorage.ts</code></td>
+                                <td>Persistencia. Guarda snapshots del estado en memoria</td>
+                                <td>Archivista</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- DIAGRAMA DE ORQUESTA -->
+            <section class="mb-4">
+                <div class="analogy-box">
+                    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-diagram-3 me-2"></i>🎼 Composición de la Orquesta</h5>
+                    
+                    <div class="orchestra-diagram">
+                        <div class="orchestra-item">
+                            <div class="bg-primary text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                                <i class="bi bi-music-note-beamed" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">Director</h6>
+                            <p class="small text-muted mb-0"><code>controlador.ts</code></p>
+                        </div>
+                        <div class="orchestra-item">
+                            <div class="bg-info text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                                <i class="bi bi-file-earmark-text" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">Partitura</h6>
+                            <p class="small text-muted mb-0"><code>index.html</code></p>
+                        </div>
+                        <div class="orchestra-item">
+                            <div class="bg-success text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                                <i class="bi bi-tools" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">Artesano</h6>
+                            <p class="small text-muted mb-0"><code>index.ts</code></p>
+                        </div>
+                        <div class="orchestra-item">
+                            <div class="bg-warning text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                                <i class="bi bi-palette" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">Artistas</h6>
+                            <p class="small text-muted mb-0">CSS/Canvas</p>
+                        </div>
+                        <div class="orchestra-item">
+                            <div class="bg-danger text-white rounded-circle p-3 mb-2" style="width: 70px; height: 70px; margin: 0 auto;">
+                                <i class="bi bi-cloud-sun" style="font-size: 1.5rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">Chico Listo</h6>
+                            <p class="small text-muted mb-0"><code>clima.ts</code></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- INTERACCIÓN SINCRÓNICA -->
+            
+
+
+            <section id="diagrama" class="mb-5">
+                <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-diagram-3 me-2"></i>Interacción Sincrónica</h2>
+                <div class="mermaid">
+                    sequenceDiagram
+                        participant A as Artesano (index.ts)
+                        participant C as Director (controlador.ts)
+                        participant S as Expertos (clima/huso)
+                        participant M as Merche (APIs)
+                        participant V as Artistas (render)
+                        participant F as Fotógrafo (storage)
+
+                        A->>C: ¡Despierta! Escenario listo.
+                        C->>F: ¿Hay fotos anteriores?
+                        F-->>C: Sí, aquí están los datos.
+                        C->>S: Consultad a Merche datos nuevos.
+                        S->>M: ¿Qué tiempo hace?
+                        M-->>S: Envía JSON fresco.
+                        S-->>C: Datos procesados.
+                        C->>V: ¡Artistas, a pintar!
+                        V-->>C: Lienzo actualizado.
+                        C->>F: Saca una foto (Guardar).
+                </div>
+            </section>            
+
+            <section class="mb-4">
+                <div class="bg-light p-4 rounded">
+                    <ol class="feature-list">
+                        <li><strong>Arranque y Memoria:</strong> El Artesano inicializa y el Fotógrafo recupera "recuerdos" para una carga instantánea sin esperar a la API.</li>
+                        <li><strong>Sincronización Externa:</strong> El Director pide al Chico Listo y al Sr. Huso que salgan al mundo (APIs) a por información fresca.</li>
+                        <li><strong>Procesamiento:</strong> Los datos crudos se transforman en información útil para la presentación.</li>
+                        <li><strong>Renderizado:</strong> Los Artistas (CSS/Canvas) interpretan los datos y crean la experiencia visual.</li>
+                        <li><strong>Persistencia:</strong> El Fotógrafo guarda el estado actual para futuras recuperaciones.</li>
+                    </ol>
+                </div>
+            </section>
+            
+            <!-- CONECTORES DE API -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-cloud-arrow-down me-2"></i> Conectores de API</h5>
+                <div class="row">
+                    <div class="col-md-8">
+                        <p class="text-secondary">
+                            Implementación de <strong>Request/Response Schemas</strong> para validar la integridad de los datos antes de que entren al dominio de nuestra orquesta.
+                        </p>
+                        <div class="code-block">
+                            <pre>// Ejemplo de tipado estricto en TypeScript
+export interface WeatherResponse {
+    temperature: number;
+    windSpeed: number;
+    description: string;
+    icon: string;
+    humidity: number;
+    pressure: number;
+}
+
+export interface TimezoneResponse {
+    timezone: string;
+    currentTime: string;
+    offset: number;
+}</pre>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold"><i class="bi bi-shield-check me-2 text-success"></i>Validación de Datos</h6>
+                            <ul class="small text-muted mb-0 ps-3">
+                                <li>Schemas TypeScript</li>
+                                <li>Validación en runtime</li>
+                                <li>Tipado estricto</li>
+                                <li>Manejo de errores</li>
+                                <li>Fallback automático</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MOTOR DE DIBUJO -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-palette me-2"></i>🎨 Motor de Dibujo (Canvas)</h5>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="character-card">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-brush me-2"></i>Drawings (Lib)</h6>
+                            <p class="small text-muted">Componentes aislados para renderizar elementos vectoriales:</p>
+                            <ul class="small text-muted mb-0 ps-3">
+                                <li><code>birds.ts</code>: Algoritmos de vuelo (Boids)</li>
+                                <li><code>bats.ts</code>: Comportamiento nocturno</li>
+                                <li><code>thunder.ts</code>: Rayos aleatorios</li>
+                                <li><code>rain.ts</code>: Sistema de partículas lluvia</li>
+                                <li><code>snow.ts</code>: Simulación de nieve</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="character-card">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-soundwave me-2"></i>Sound System</h6>
+                            <p class="small text-muted">Integración de <code>sound.ts</code> para feedback auditivo dinámico basado en el estado atmosférico.</p>
+                            <ul class="small text-muted mb-0 ps-3">
+                                <li>Lluvia suave vs tormenta</li>
+                                <li>Viento según intensidad</li>
+                                <li>Truenos aleatorios</li>
+                                <li>Transiciones suaves</li>
+                                <li>Control de volumen</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- STACK TECNOLÓGICO -->
+            <section class="mb-4">
+                <h5 class="section-title">🛠️ Stack Tecnológico</h5>
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th style="width: 30%">Tecnología</th>
+                                <th>Propósito</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>TypeScript 5.x</strong></td>
+                                <td>Lenguaje principal (Tipado estricto y OOP)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vite / NPM</strong></td>
+                                <td>Tooling y gestión de dependencias</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Canvas API</strong></td>
+                                <td>Renderizado de elementos dinámicos de alto rendimiento</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Bootstrap 5</strong></td>
+                                <td>Maquetación del panel de control y visor</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Zod</strong></td>
+                                <td>Sistema de validación</td>
+                            </tr>                            
+                            <tr>
+                                <td><strong>Mermaid.js</strong></td>
+                                <td>Documentación técnica mediante diagramas dinámicos</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- ESTRUCTURA DE DIRECTORIOS -->
+            <section class="mb-4">
+                <h5 class="section-title">📂 Estructura de Directorios Clave</h5>
+                <div class="code-block">
+                    <pre>src/
+            ├── api/             # Conectores y esquemas de servicios externos
+            ├── assets/          # Estilos CSS y recursos multimedia
+            ├── lib/             # Motores de animación y dibujos vectoriales
+            │   └── drawings/    # Componentes visuales aislados (Sol, Aves, Rayos)
+            ├── render/          # Lógica de actualización del DOM y UI
+            ├── clima.ts         # El corazón lógico (Dominio)
+            └── controlador.ts   # Orquestador de la aplicación</pre>
+                </div>
+
+                <div class="row mt-3">
+                    <div class="col-md-6">
+                        <div class="bg-light p-3 rounded">
+                            <h6 class="fw-bold"><i class="bi bi-folder me-2 text-primary"></i>Módulos Principales</h6>
+                            <ul class="small text-muted mb-0 ps-3">
+                                <li><code>api/</code> - Comunicación con APIs externas</li>
+                                <li><code>lib/drawings/</code> - Componentes visuales Canvas</li>
+                                <li><code>render/</code> - Gestión de actualizaciones UI</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bg-light p-3 rounded">
+                            <h6 class="fw-bold"><i class="bi bi-file-earmark-code me-2 text-success"></i>Archivos Clave</h6>
+                            <ul class="small text-muted mb-0 ps-3">
+                                <li><code>clima.ts</code> - Lógica central del dominio</li>
+                                <li><code>controlador.ts</code> - Orquestador principal</li>
+                                <li><code>index.ts</code> - Punto de entrada de la app</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>            
+            
+            <!-- GUÍA DE DIAGNÓSTICO -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-wrench me-2"></i> Guía de Diagnóstico Rápido</h5>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <div class="bg-light p-3 rounded text-center h-100">
+                            <div class="bg-info text-white rounded-circle p-2 mb-2" style="width: 50px; height: 50px; margin: 0 auto;">
+                                <i class="bi bi-clock" style="font-size: 1.2rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">¿Hora incorrecta?</h6>
+                            <p class="small text-muted mb-0"><strong>Sr. Huso</strong><br><code>huso.ts</code></p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-light p-3 rounded text-center h-100">
+                            <div class="bg-warning text-white rounded-circle p-2 mb-2" style="width: 50px; height: 50px; margin: 0 auto;">
+                                <i class="bi bi-sun" style="font-size: 1.2rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">¿No hay animaciones?</h6>
+                            <p class="small text-muted mb-0"><strong>Artistas</strong><br><code>CanvasAnimator.ts</code></p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="bg-light p-3 rounded text-center h-100">
+                            <div class="bg-danger text-white rounded-circle p-2 mb-2" style="width: 50px; height: 50px; margin: 0 auto;">
+                                <i class="bi bi-cloud-slash" style="font-size: 1.2rem;"></i>
+                            </div>
+                            <h6 class="fw-bold mb-1">¿Sin datos climáticos?</h6>
+                            <p class="small text-muted mb-0"><strong>API Externa</strong><br><code>api.connector.ts</code></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- INSTALACIÓN Y DESARROLLO -->
+            <section class="mb-4">
+                <h5 class="section-title">📖 Instalación y Desarrollo</h5>
+                <p class="text-secondary mb-4">Para trabajar en este proyecto de forma profesional o realizar modificaciones en el core de TypeScript:</p>
+
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-4 rounded border h-100">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary text-white rounded-circle p-2 me-3">
+                                    <i class="bi bi-download" style="font-size: 1.2rem;"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-0">1. Instalar dependencias</h6>
+                                </div>
+                            </div>
+                            <div class="code-block">
+                                <pre>npm install</pre>
+                            </div>
+                            <p class="small text-muted mb-0 mt-2">Descarga e instala todas las dependencias del proyecto desde package.json</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-4 rounded border h-100">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-success text-white rounded-circle p-2 me-3">
+                                    <i class="bi bi-play-circle" style="font-size: 1.2rem;"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-0">2. Iniciar desarrollo</h6>
+                                </div>
+                            </div>
+                            <div class="code-block">
+                                <pre>npm run dev</pre>
+                            </div>
+                            <p class="small text-muted mb-0 mt-2">Inicia servidor local con Vite HMR (Hot Module Replacement) para desarrollo en tiempo real</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-4 rounded border h-100">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-warning text-white rounded-circle p-2 me-3">
+                                    <i class="bi bi-gear" style="font-size: 1.2rem;"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-0">3. Construir producción</h6>
+                                </div>
+                            </div>
+                            <div class="code-block">
+                                <pre>npm run build</pre>
+                            </div>
+                            <p class="small text-muted mb-0 mt-2">Genera bundle optimizado y minificado para despliegue en producción</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONFIGURACIÓN Y EXTENSIBILIDAD -->
+            <section class="mb-4">
+                <div class="analogy-box">
+                    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-gear me-2"></i>⚙️ Configuración y Extensibilidad</h5>
+                    <p class="text-secondary mb-4">
+                        Este sistema está diseñado bajo el principio de <strong>Open/Closed</strong>: Abierto para extensión, cerrado para modificación.
+                    </p>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="bg-white p-4 rounded border h-100">
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="bg-info text-white rounded-circle p-2 me-3">
+                                        <i class="bi bi-plus-circle" style="font-size: 1.2rem;"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Añadir nuevos climas</h6>
+                                        <p class="small text-muted mb-0">Crear nuevo archivo en <code>src/lib/drawings/</code> y registrar su lógica en el <code>efectoCfg</code> del renderizador.</p>
+                                    </div>
+                                </div>
+
+                                <div class="code-block">
+                                    <pre>// Ejemplo: añadir efecto "niebla"
+            const efectoCfg = {
+                // ... otros climas
+                niebla: {
+                    particulas: true,
+                    icono: 'bi-cloud-fog',
+                    cantidad: 40,
+                    clase: "particula-niebla anim-flotar"
+                }
+            };</pre>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <div class="bg-white p-4 rounded border h-100">
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="bg-success text-white rounded-circle p-2 me-3">
+                                        <i class="bi bi-arrow-left-right" style="font-size: 1.2rem;"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Cambiar de API</h6>
+                                        <p class="small text-muted mb-0">Modificar solo el <code>api.connector.ts</code>; el resto de la aplicación (Dominio y UI) permanece intacto gracias al desacoplamiento.</p>
+                                    </div>
+                                </div>
+
+                                <div class="code-block">
+                                    <pre>// Ejemplo: cambiar proveedor de clima
+            export class WeatherAPIConnector {
+                async fetchWeather(lat: number, lon: number) {
+                    // Cambiar URL y formato de respuesta
+                    const response = await fetch(
+                        `https://nueva-api.com/weather?lat=${lat}&lon=${lon}`
+                    );
+                    return await response.json();
+                }
+            }</pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row mt-3">
+                        <div class="col-md-6">
+                            <div class="bg-light p-3 rounded">
+                                <h6 class="fw-bold"><i class="bi bi-check-circle me-2 text-success"></i>Ventajas del Principio Open/Closed</h6>
+                                <ul class="small text-muted mb-0 ps-3">
+                                    <li>Nuevas funcionalidades sin modificar código existente</li>
+                                    <li>Reducción de riesgos al hacer cambios</li>
+                                    <li>Facilita testing y mantenimiento</li>
+                                    <li>Mayor estabilidad del sistema</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bg-light p-3 rounded">
+                                <h6 class="fw-bold"><i class="bi bi-lightning-charge me-2 text-warning"></i>Escenarios de Extensión</h6>
+                                <ul class="small text-muted mb-0 ps-3">
+                                    <li>Añadir nuevos efectos visuales</li>
+                                    <li>Integrar más fuentes de datos</li>
+                                    <li>Agregar soporte para más idiomas</li>
+                                    <li>Implementar temas visuales personalizados</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>            
+
+<section class="mb-5">
+    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-play-circle me-2"></i>Video Explicativo</h2>
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <div class="ratio ratio-16x9 mb-4">
+                <iframe 
+                    src="https://www.youtube-nocookie.com/embed/rRl5reO2MmE" 
+                    title="Video Explicativo del Proyecto" 
+                    class="rounded shadow"
+                    style="border: 3px solid #0d6efd;"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="bg-light p-4 rounded border">
+                <h5 class="fw-bold text-primary mb-3">
+                    <i class="bi bi-info-circle me-2"></i>Descripción del Video
+                </h5>
+                <p class="text-secondary mb-0">
+                    Este video muestra la aplicación en funcionamiento, explicando cómo cada "personaje" (componente) 
+                    interactúa siguiendo la analogía de la orquesta sinfónica.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>            
+            
+            <!-- DEMO INTEGRADA -->
+            <section class="mb-4">
+                <div class="bg-primary text-white p-5 rounded text-center">
+                    <div class="mb-4">
+                        <i class="bi bi-play-circle display-1"></i>
+                    </div>
+                    <h2 class="fw-bold mb-3"># Demo Integrada</h2>
+                    <p class="mb-4 mx-auto" style="max-width: 600px;">
+Descarga el código fuente completo con todos los módulos TypeScript y componentes.
+                    </p>
+                    <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+                        <a href="./17-BTEltiempo.7z" class="btn btn-light btn-lg px-5 fw-bold">Descargar Proyecto (.7z)</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- REFLEXIÓN TÉCNICA -->
+            <section class="mb-4">
+                <h5 class="section-title">💡 Reflexión Técnica - Separación de Responsabilidades</h5>
+                <div class="bg-light p-4 rounded">
+                    <h6 class="fw-bold text-primary mb-3"><i class="bi bi-shield-check me-2"></i>Superpoderes de esta Arquitectura</h6>
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            <div class="bg-white p-3 rounded border h-100">
+                                <h6 class="fw-bold"><i class="bi bi-puzzle me-2 text-primary"></i>Modularidad</h6>
+                                <p class="small text-muted mb-0">Cambiar un músico no arruina la orquesta. Los componentes son intercambiables y actualizables independientemente.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="bg-white p-3 rounded border h-100">
+                                <h6 class="fw-bold"><i class="bi bi-graph-up me-2 text-success"></i>Escalabilidad</h6>
+                                <p class="small text-muted mb-0">Añadir nuevos efectos es tan simple como contratar a un nuevo artista. La arquitectura soporta crecimiento horizontal.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <div class="bg-white p-3 rounded border h-100">
+                                <h6 class="fw-bold"><i class="bi bi-tools me-2 text-info"></i>Mantenibilidad</h6>
+                                <p class="small text-muted mb-0">Los fallos están confinados en sus respectivos archivos. Debugging y testing se simplifican dramáticamente.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mt-4 p-3 border rounded bg-white">
+                        <p class="mb-0 fst-italic text-primary">
+                            <i class="bi bi-quote me-1"></i>
+                            En esta orquesta, el código no solo se ejecuta; se interpreta.
+                            <i class="bi bi-quote ms-1"></i>
+                        </p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- REQUISITOS DEL SISTEMA -->
+            <section class="mb-4">
+                <div class="analogy-box">
+                    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-clipboard-check me-2"></i>📋 Requisitos del Sistema</h5>
+                    <p class="text-secondary mb-4">
+                        Para ejecutar correctamente esta aplicación en modo desarrollo o producción, se requieren los siguientes componentes y configuraciones:
+                    </p>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="bg-white p-4 rounded border h-100">
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="bg-danger text-white rounded-circle p-2 me-3">
+                                        <i class="bi bi-server" style="font-size: 1.2rem;"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Infraestructura Básica</h6>
+                                        <p class="small text-muted mb-0">Requisitos fundamentales del entorno</p>
+                                    </div>
+                                </div>
+
+                                <ul class="feature-list">
+                                    <li><strong>Servidor HTTP</strong>: Node.js 16+ o cualquier servidor web estático</li>
+                                    <li><strong>TypeScript 5.x+</strong>: Compilador TypeScript instalado global o localmente</li>
+                                    <li><strong>Vite 4.x+</strong>: Herramienta de build y desarrollo moderno</li>
+                                    <li><strong>NPM/Node.js</strong>: Gestor de paquetes y runtime JavaScript</li>
+                                    <li><strong>Navegador Moderno</strong>: Chrome 90+, Firefox 88+, Edge 90+ con soporte ES6+</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <div class="bg-white p-4 rounded border h-100">
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="bg-warning text-white rounded-circle p-2 me-3">
+                                        <i class="bi bi-key" style="font-size: 1.2rem;"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="fw-bold mb-1">Configuración de APIs</h6>
+                                        <p class="small text-muted mb-0">Llaves y credenciales necesarias</p>
+                                    </div>
+                                </div>
+
+                                <div class="alert alert-warning border-warning">
+                                    <i class="bi bi-exclamation-triangle me-2"></i>
+                                    <strong>Importante:</strong> El usuario debe obtener sus propias llaves API para desarrollo
+                                </div>
+
+                                <ul class="feature-list">
+                                    <li><strong>API de Clima</strong>: Llave gratuita de OpenWeatherMap o similar</li>
+                                    <li><strong>API de Geocodificación</strong>: Credenciales para servicios de ubicación</li>
+                                    <li><strong>API de Husos Horarios</strong>: Acceso a servicios de tiempo mundial</li>
+                                    <li><strong>Variables de Entorno</strong>: Configuración en archivo <code>.env</code></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CONFIGURACIÓN DE APIS -->
+                    <div class="bg-light p-4 rounded border mt-3">
+                        <h6 class="fw-bold text-primary mb-3"><i class="bi bi-cloud-check me-2"></i>🔐 Nota sobre las APIs Utilizadas</h6>
+
+                        <div class="row">
+                            <div class="col-md-8">
+                                <p class="text-secondary mb-3">
+                                    Esta aplicación utiliza <strong>APIs públicas gratuitas</strong> para servicios de clima y geolocalización. 
+                                    Sin embargo, es importante entender la distinción entre el carácter público del servicio y el uso privado en desarrollo:
+                                </p>
+
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="bg-white p-3 rounded border mb-3">
+                                            <h6 class="fw-bold"><i class="bi bi-globe me-2 text-success"></i>Carácter Público</h6>
+                                            <ul class="small text-muted mb-0 ps-3">
+                                                <li>Acceso abierto y gratuito</li>
+                                                <li>Documentación disponible públicamente</li>
+                                                <li>Sin costo para desarrollo</li>
+                                                <li>Limitaciones de uso (rate limits)</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="bg-white p-3 rounded border mb-3">
+                                            <h6 class="fw-bold"><i class="bi bi-lock me-2 text-danger"></i>Uso Privado</h6>
+                                            <ul class="small text-muted mb-0 ps-3">
+                                                <li>Llaves API personales requeridas</li>
+                                                <li>Responsabilidad individual del uso</li>
+                                                <li>Configuración en entorno local</li>
+                                                <li>No incluidas en repositorio público</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="bg-primary text-white p-3 rounded">
+                                    <h6 class="fw-bold"><i class="bi bi-shield-check me-2"></i>Guía Rápida de Configuración</h6>
+                                    <div class="code-block bg-dark mt-2">
+                                        <pre class="text-white"># 1. Obtén tus llaves API
+            # 2. Crea archivo .env
+            VITE_WEATHER_API_KEY=tu_llave_aqui
+            VITE_GEOCODING_API_KEY=tu_llave_aqui
+
+            # 3. Instala dependencias
+            npm install</pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- VERIFICACIÓN DE REQUISITOS -->
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <div class="card border-primary">
+                                <div class="card-header bg-primary text-white">
+                                    <h6 class="fw-bold mb-0"><i class="bi bi-terminal me-2"></i>Verificación de Instalación</h6>
+                                </div>
+                                <div class="card-body">
+                                    <div class="code-block">
+                                        <pre># Verificar Node.js
+            node --version
+            # ≥ v16.0.0
+
+            # Verificar NPM
+            npm --version
+            # ≥ 8.0.0
+
+            # Verificar TypeScript
+            tsc --version
+            # ≥ 5.0.0</pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card border-success">
+                                <div class="card-header bg-success text-white">
+                                    <h6 class="fw-bold mb-0"><i class="bi bi-check-circle me-2"></i>Servicios API Recomendados</h6>
+                                </div>
+                                <div class="card-body">
+                                    <ul class="small text-muted mb-0">
+                                        <li><strong>OpenWeatherMap</strong>: API de clima gratuito (60 llamadas/minuto)</li>
+                                        <li><strong>GeoNames</strong>: Base de datos geográfica gratuita</li>
+                                        <li><strong>TimeZoneDB</strong>: Husos horarios mundiales (free tier)</li>
+                                        <li><strong>LocationIQ</strong>: Geocodificación (2,500 req/día gratis)</li>
+                                    </ul>
+                                    <div class="alert alert-light border mt-3 small">
+                                        <i class="bi bi-info-circle me-1"></i>
+                                        Todas estas APIs ofrecen planes gratuitos suficientes para desarrollo y testing.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>            
+        </div>
+    </div>
+</div>
+
+<div class="bg-white text-center py-3 text-muted mt-4">
+    <small>Arquitectura de componentes desacoplados - Analogía de orquesta sinfónica para desarrollo de software</small>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<h1>?? Proyecto PugPower - Remake 5</h1>
+<p><img src="lookme.png" alt="Vista previa"></p>
+<p><img src="puginclude.png" alt="Incluyendo otros Pugs"></p>
+<p>Este proyecto es una demostraci¨®n t¨¦cnica de c¨®mo optimizar el desarrollo web utilizando <strong>Pug</strong> como motor de plantillas, priorizando la modularizaci¨®n y eliminando dependencias innecesarias de librer¨ªas externas.</p>
+<h2>?? Filosof¨ªa de Desarrollo</h2>
+<ul>
+<li><strong>Zero-Dependency (jQuery-free):</strong> Se prescinde totalmente de jQuery. La interactividad se gestiona con CSS moderno (Checkbox Hack) y elementos HTML5 nativos.</li>
+<li><strong>Modularizaci¨®n Pug:</strong> El proyecto se divide en componentes reutilizables (<code>navbar.pug</code>, <code>sliders.pug</code>) para mantener un c¨®digo limpio y escalable.</li>
+<li><strong>JS en Tiempo de Dise?o:</strong> Uso de l¨®gica JavaScript durante la compilaci¨®n para generar estructuras repetitivas (como el contenido del Main o men¨²s) sin engrosar el archivo fuente.</li>
+<li><strong>Dise?o Ligero:</strong> El archivo fuente <code>.pug</code> es aproximadamente un 90% m¨¢s peque?o que el HTML resultante, facilitando la mantenibilidad.</li>
+</ul>
+<h2>?? Estructura del Proyecto</h2>
+<p>La organizaci¨®n de archivos sigue un patr¨®n de segmentaci¨®n por componentes:</p>
+<pre><code class="language-text">5-pugpower/
+©À©¤©¤ layoutGrid2.pug       # Archivo maestro (Layout principal)
+©À©¤©¤ navbar.pug            # Componente de navegaci¨®n modular
+©À©¤©¤ css/                  # Estilos segmentados por responsabilidad
+©¦   ©À©¤©¤ layoutGrid2.css   # Core del Grid Layout
+©¦   ©À©¤©¤ navbar.css        # Estilos espec¨ªficos de la barra de navegaci¨®n
+©¦   ©À©¤©¤ panel.css         # Estilos para contenedores de la sidebar
+©¦   ©¸©¤©¤ ... (otros 14 archivos CSS espec¨ªficos)
+©À©¤©¤ images/
+©¦   ©À©¤©¤ icon/             # Librer¨ªa local de 55 iconos SVG
+©¦   ©¸©¤©¤ vectores/         # Gr¨¢ficos vectoriales complementarios
+©¸©¤©¤ layoutGrid2.html      # Resultado compilado (Producci¨®n)
+</code></pre>

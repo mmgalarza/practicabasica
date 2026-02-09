@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación - La Sinfonía del Software</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({ startOnLoad: true, theme: 'dark' });
+    </script>
+    <style>
+        body { background-color: #0f111a; --bs-body-color: white; }
+        .list-group-item-action:hover { background-color: #1a1d27 !important; color: #0dcaf0 !important; }
+        .code-header { font-family: monospace; color: #8b949e; display: block; margin-bottom: 5px; font-size: 0.9em; }
+        .table { --bs-table-bg: transparent; --bs-table-color: #e6edf3; border-color: #30363d; }
+        .card-tech { background: #161b22; border: 1px solid #30363d; border-radius: 8px; }
+        .mermaid { background: #161b22; padding: 20px; border-radius: 10px; border: 1px solid #30363d; overflow-x: auto; }
+        .text-info-emphasis { color: #0dcaf0 !important; }
+        section { scroll-margin-top: 100px; }
+        .img-analogia { 
+            border: 1px solid #30363d; 
+            border-radius: 12px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease;
+        }
+        .img-analogia:hover { transform: scale(1.01); }
+    </style>
+</head>
+<body class="text-white">
+
+    <nav class="navbar navbar-dark bg-dark border-bottom border-secondary mb-5 sticky-top">
+        <div class="container">
+            <span class="navbar-brand mb-0 h1"><i class="bi bi-music-note-beamed me-2 text-info"></i> La Sinfonía del Software</span>
+            <a href="index.html" class="btn btn-outline-info btn-sm">Volver a la App</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 d-none d-md-block">
+                <div class="sticky-top" style="top: 80px;">
+                    <h5 class="mb-3 text-secondary">Arquitectura Narrativa</h5>
+                    <div class="list-group list-group-flush shadow-sm rounded">
+                        <a href="#introduccion" class="list-group-item list-group-item-action bg-dark text-light border-secondary">Introducción</a>
+                        <a href="#visual" class="list-group-item list-group-item-action bg-dark text-light border-secondary">Analogía Visual</a>
+                        <a href="#reparto" class="list-group-item list-group-item-action bg-dark text-light border-secondary">El Reparto</a>
+                        <a href="#diagrama" class="list-group-item list-group-item-action bg-dark text-light border-secondary">Diagrama de Flujo</a>
+                        <a href="#coreografia" class="list-group-item list-group-item-action bg-dark text-light border-secondary">La Coreografía</a>
+                        <a href="#diagnostico" class="list-group-item list-group-item-action bg-dark text-light border-secondary">Guía de Diagnóstico</a>
+                        <a href="#api" class="list-group-item list-group-item-action bg-dark text-light border-secondary ">Conectores de API</a>
+                        <a href="#lib" class="list-group-item list-group-item-action bg-dark text-light border-secondary"> Motor de Dibujo (Canvas)</a>
+                        <a href="#demo" class="list-group-item list-group-item-action bg-dark text-light border-secondary"> Demo Integrada</a>
+						<a href="#reflexion" class="list-group-item list-group-item-action bg-dark text-info border-secondary fw-bold"># Reflexión Técnica</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-9">
+                <section id="introduccion" class="mb-5">
+                    <h1 class="display-5 fw-bold mb-3">🎭 El Sistema como una Orquesta</h1>
+                    <p class="lead text-secondary">Una analogía visual para entender la interacción entre componentes.</p>
+                    <div class="card card-tech p-4 mb-4 border-start border-info border-4">
+                        <p class="mb-0">Este documento traduce la complejidad técnica de los archivos de código a una narrativa de personajes. Es una guía para entender cómo el <strong>desacoplamiento</strong> permite que cada pieza cumpla su rol sin interferir con las demás.</p>
+                    </div>
+                </section>
+
+                <section id="visual" class="mb-5">
+                    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-eye me-2"></i>Analogía Visual</h2>
+                    <div class="text-center p-3">
+                        <img src="analogia.png" alt="Analogía de la Orquesta de Software" class="img-fluid img-analogia mb-3">
+                        <p class="small text-muted italic">Figura 1: Representación conceptual del flujo de datos y responsabilidades.</p>
+                    </div>
+                </section>
+
+                <section id="reparto" class="mb-5">
+                    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-people-fill me-2"></i>Identificación de Personajes</h2>
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Personaje</th>
+                                    <th>Archivo(s)</th>
+                                    <th>Responsabilidad</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong class="text-info">El Director</strong></td>
+                                    <td><code>controlador.ts</code></td>
+                                    <td>Orquestador central. Define el flujo y delega tareas.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>La Sra. Rígida</strong></td>
+                                    <td><code>index.html</code></td>
+                                    <td>Estructura estática (DOM). El soporte físico de la obra.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>El Artesano</strong></td>
+                                    <td><code>index.ts</code></td>
+                                    <td>Bootstrap. Monta el taller y arranca la función.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Los Artistas</strong></td>
+                                    <td><code>cssAnimation.ts</code> / <code>CanvasAnimator.ts</code></td>
+                                    <td>Renderizado. Se ensucian las manos con píxeles y colores.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>El Chico Listo</strong></td>
+                                    <td><code>clima.ts</code></td>
+                                    <td>Lógica de negocio. Traduce datos crudos a clima real.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>El Sr. Huso</strong></td>
+                                    <td><code>huso.ts</code></td>
+                                    <td>Especialista en tiempo y precisión horaria global.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>El Fotógrafo</strong></td>
+                                    <td><code>fotoStorage.ts</code></td>
+                                    <td>Persistencia. Guarda snapshots del estado en memoria.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section id="diagrama" class="mb-5">
+                    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-diagram-3 me-2"></i>Interacción Sincrónica</h2>
+                    <div class="mermaid">
+                        sequenceDiagram
+                            participant A as Artesano (index.ts)
+                            participant C as Director (controlador.ts)
+                            participant S as Expertos (clima/huso)
+                            participant M as Merche (APIs)
+                            participant V as Artistas (render)
+                            participant F as Fotógrafo (storage)
+
+                            A->>C: ¡Despierta! Escenario listo.
+                            C->>F: ¿Hay fotos anteriores?
+                            F-->>C: Sí, aquí están los datos.
+                            C->>S: Consultad a Merche datos nuevos.
+                            S->>M: ¿Qué tiempo hace?
+                            M-->>S: Envía JSON fresco.
+                            S-->>C: Datos procesados.
+                            C->>V: ¡Artistas, a pintar!
+                            V-->>C: Lienzo actualizado.
+                            C->>F: Saca una foto (Guardar).
+                    </div>
+                </section>
+
+                <section id="coreografia" class="mb-5">
+                    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-activity me-2"></i>La Coreografía</h2>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card card-tech h-100 p-3">
+                                <h6>1. Arranque y Memoria</h6>
+                                <p class="small text-secondary">El Artesano inicializa y el Fotógrafo recupera "recuerdos" para una carga instantánea sin esperar a la API.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card card-tech h-100 p-3">
+                                <h6>2. Sincronización Externa</h6>
+                                <p class="small text-secondary">El Director pide al Chico Listo y al Sr. Huso que salgan al mundo (APIs) a por información fresca.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="diagnostico" class="mb-5">
+                    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-wrench-adjustable me-2"></i>Guía de Diagnóstico</h2>
+                    <div class="alert alert-dark border-secondary">
+                        <div class="row text-center g-2">
+                            <div class="col-4">
+                                <div class="p-2 border border-secondary rounded">
+                                    <small class="d-block text-info">¿Hora mal?</small>
+                                    <strong>Sr. Huso</strong>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="p-2 border border-secondary rounded">
+                                    <small class="d-block text-info">¿No hay sol?</small>
+                                    <strong>Artistas</strong>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="p-2 border border-secondary rounded">
+                                    <small class="d-block text-info">¿Sin datos?</small>
+                                    <strong>Merche/API</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="api" class="mb-5">
+                    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-cloud-arrow-down-fill me-2"></i>Conectores de API</h2>
+                    <div class="card card-tech p-4">
+                        <p class="small text-muted">Ubicación: <code>src/api/weather/point/api.connector.ts</code></p>
+                        <p>Implementación de <strong>Request/Response Schemas</strong> para validar la integridad de los datos antes de que entren al dominio de nuestra orquesta.</p>
+                        <pre><code class="language-typescript">// Ejemplo de tipado estricto en el servicio
+export interface WeatherResponse {
+    temperature: number;
+    windSpeed: number;
+    description: string;
+    icon: string;
+}</code></pre>
+                    </div>
+                </section>
+
+                <section id="lib" class="mb-5">
+                    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-palette-fill me-2"></i>Motor de Dibujo (Canvas)</h2>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="card card-tech p-3 h-100">
+                                <h5><i class="bi bi-brush me-2"></i>Drawings (Lib)</h5>
+                                <p class="small text-secondary">Componentes aislados para renderizar elementos vectoriales:</p>
+                                <ul class="small text-secondary">
+                                    <li><code>birds.ts</code>: Algoritmos de vuelo (Boids).</li>
+                                    <li><code>bats.ts</code>: Comportamiento nocturno.</li>
+                                    <li><code>thunder.ts</code>: Rayos aleatorios.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card card-tech p-3 h-100">
+                                <h5><i class="bi bi-soundwave me-2"></i>Sound System</h5>
+                                <p class="small text-secondary">Integración de <code>sound.ts</code> para feedback auditivo dinámico basado en el estado atmosférico.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="demo" class="mb-5">
+                    <div class="card card-tech p-5 text-center border-info shadow-lg">
+                        <div class="mb-4">
+                            <i class="bi bi-play-circle-fill text-info display-1"></i>
+                        </div>
+                        <h2 class="text-info fw-bold mb-3"># Demo Integrada</h2>
+                        <p class="text-secondary mx-auto mb-4" style="max-width: 600px;">
+                            Ejecuta la aplicación en vivo o descarga el código fuente completo con todos los módulos TypeScript.
+                        </p>
+                        <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+                            <a href="index.html" class="btn btn-info btn-lg px-5 fw-bold shadow">Abrir Aplicación</a>
+                            <a href="./17-BTEltiempo.7z" class="btn btn-outline-light btn-lg px-5 fw-bold">Descargar Proyecto (.7z)</a>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="reflexion" class="mb-5">
+                    <h2 class="text-info mb-4"># Reflexión Técnica</h2>
+                    <div class="card card-tech p-4">
+                        <h5 class="text-white"><i class="bi bi-shield-check me-2"></i>Separación de Responsabilidades (SoC)</h5>
+                        <p>Esta arquitectura nos otorga tres superpoderes:</p>
+                        <ul class="text-secondary">
+                            <li><strong>Modularidad:</strong> Cambiar un músico no arruina la orquesta.</li>
+                            <li><strong>Escalabilidad:</strong> Añadir nuevos efectos es tan simple como contratar a un nuevo artista.</li>
+                            <li><strong>Mantenibilidad:</strong> Los fallos están confinados en sus respectivos archivos.</li>
+                        </ul>
+                        <hr class="border-secondary">
+                        <p class="mb-0 font-monospace text-center text-info">"En esta orquesta, el código no solo se ejecuta; se interpreta."</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <footer class="py-5 mt-5 border-top border-secondary text-center text-muted">
+        <div class="container">
+            <p class="mb-1">Manual de Arquitectura v1.0 - Basado en la Analogía de la Orquesta</p>
+            <small>Desacoplamiento | Escalabilidad | Diseño Orientado a Eventos</small>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-typescript.min.js"></script>
+</body>
+</html>

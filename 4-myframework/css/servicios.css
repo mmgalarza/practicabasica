@@ -1,0 +1,83 @@
+:root {
+  --fg-servicios: #000000;
+  --bg-servicios: #ffffff;
+  --bg-card-servicio: #e5e5e5;
+  --btn-servicio: #323ec7;
+  --btn-hover-servicio: #000000;
+}
+
+/* ======== Servicios ======== */
+.servicios {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+  background: var(--bg-servicios);
+  color: var(--fg-servicios);
+}
+
+.servicios > h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin: 23px;
+  /* color: var(--fg-servicios); */
+}
+
+/* Grid */
+.servicios-grid {
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* Tarjetas */
+.servicio-card {
+  background: var(--bg-card-servicio);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 0 12px 2px rgb(0 0 0 / 31%);
+  text-align: center;
+  transition: 0.3s ease;
+  border: 1px solid #0000002b;
+}
+
+.servicio-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgb(0 0 0 / 49%);
+}
+
+/* Iconos */
+.icono svg {
+  width: 60px;
+  height: 60px;
+  stroke: #878787;
+  margin-bottom: 20px;
+}
+
+/* Título y texto */
+.servicio-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: var(--fg-servicios);
+}
+
+.servicio-card p {
+  color: #888b90;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Botón */
+.btn-servicio {
+  display: inline-block;
+  padding: 10px 22px;
+  background: var(--btn-servicio);
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-servicio:hover {
+  background: var(--btn-hover-servicio);
+}

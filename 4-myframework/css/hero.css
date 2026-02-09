@@ -1,0 +1,63 @@
+
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Sección Hero */
+.hero {
+    height: 70vh; /* puedes cambiarlo a 100vh si quieres pantalla completa */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    background-image: url("https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1200&q=80");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    color: white;
+}
+
+/* Capa oscura para mejorar contraste del texto */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/* Contenido */
+.hero > div {
+    position: relative;
+    max-width: 700px;
+}
+
+.hero > div h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero > div p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    opacity: 0.95;
+}
+
+/* Botón CTA */
+.hero > div .cta {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #ff6b00;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.cta:hover {
+    background: #ff8533;
+}

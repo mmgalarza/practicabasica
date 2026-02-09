@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "outDir": "./dist",
+    "rootDir": "./src/scripting",
+    "esModuleInterop": true,
+    "strict": true
+  },
+  "include": ["src/scripting/**/*"]
+}

@@ -1,0 +1,80 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    link(rel="stylesheet", href="https://fonts.googleapis.com/css?family=Lato:300,400,700&display=swap")
+    link(rel="stylesheet", href="https://fonts.googleapis.com/css?family=Arvo:400,700&display=swap")
+    link(rel="preload" as="image" href="https://picsum.photos/1200/400")
+    title Sidebar
+    link(rel="stylesheet" href="css/layoutGrid2.css")
+  body
+    .container
+      // Hero
+      .hero
+        .hero-body
+          h1 Bienvenido
+          p A mi plantilla web
+        .hero-acciones 
+          button.btn.btn-primary Iniciar
+          button.btn.btn-secondary Aprender más
+        .hero-pie
+          img.btn-down(src="images/icon/circledown.svg" alt="Scroll Down")
+
+      header
+        include navbar.pug
+      
+      //- Sidebar controlado por CSS
+      .sidebar
+        .sidebar-header
+            input#sd-expandida(type="checkbox")
+            label.menu-btn(for="sd-expandida") ☰
+        .sidebar-body
+            details.panel.panel-info( open )
+                summary Menú de Navegación
+                ul.menu
+                    - for(let i=1; i<=3; i++)
+                        li 
+                            a(href="") Item #{i}
+
+            details.panel.panel-alert
+                summary Preliminar
+                p Este es un panel de alerta dentro de la barra lateral.
+                img(src="https://picsum.photos/200/100" alt="Imagen de ejemplo")
+
+            details.panel.panel-warning
+                summary Advertencia
+                p Este es un panel de advertencia dentro de la barra lateral.
+                button.btn.btn-secondary Mas datos...
+
+            details.panel.panel-normal
+                summary Slider
+                include sliders.pug
+
+      //- Main content
+      .main
+        h1 Main Content
+        - for (let i = 1; i <= 100; i++)
+          p Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+          p Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.
+
+      footer
+        .footer-start
+        .footer-center
+            .footer-logo
+            img.logo(src="images/icon/logo.svg" alt="Servihogar Logo" width="50")    
+            .footer-logo-label
+            strong SERVIHOGAR
+            span Ofreciendo servicios desde 1992
+            small Copyright © 2025 - Reservados
+            .footer-social-icons
+            strong Síguenos
+            nav.d-flex.gap-2.justify-center
+                a
+                    img.social-icon(src="images/icon/twitter.svg" alt="Twitter" width="24" height="24")
+                a
+                    img.social-icon(src="images/icon/youtube.svg" alt="YouTube" width="24" height="24")
+                a
+                    img.social-icon(src="images/icon/facebook.svg" alt="Facebook" width="24" height="24")
+        .footer-end
+

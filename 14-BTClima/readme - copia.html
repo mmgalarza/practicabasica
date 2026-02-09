@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación - Simulador Climático Pro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({ startOnLoad: true, theme: 'dark' });
+    </script>
+    <style>
+        body { background-color: #0f111a; color: #e6edf3; }
+        .list-group-item-action:hover { background-color: #1a1d27 !important; color: #0dcaf0 !important; }
+        .code-header { font-family: monospace; color: #8b949e; display: block; margin-bottom: 5px; font-size: 0.9em; }
+        .table { --bs-table-bg: transparent; --bs-table-color: #e6edf3; border-color: #30363d; }
+        .card-tech { background: #161b22; border: 1px solid #30363d; border-radius: 8px; }
+        .iframe-wrapper { position: relative; width: 100%; height: 500px; border-radius: 12px; overflow: hidden; border: 2px solid #30363d; }
+        iframe { width: 100%; height: 100%; border: none; }
+        .mermaid { background: #161b22; padding: 20px; border-radius: 10px; border: 1px solid #30363d; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-dark bg-dark border-bottom border-secondary mb-5 sticky-top">
+        <div class="container">
+            <span class="navbar-brand mb-0 h1"><i class="bi bi-cloud-sun-fill me-2 text-info"></i> Documentación Técnica</span>
+            <a href="vista.html" class="btn btn-outline-info btn-sm">Ir a la App</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 d-none d-md-block">
+                <div class="sticky-top" style="top: 80px;">
+                    <h5 class="mb-3 text-secondary">Navegación</h5>
+                    <div class="list-group list-group-flush shadow-sm rounded">
+                        <a href="#introduccion" class="list-group-item list-group-item-action bg-dark text-light border-secondary">Introducción</a>
+                        <a href="#arquitectura" class="list-group-item list-group-item-action bg-dark text-light border-secondary">Arquitectura de Capas</a>
+                        <a href="#diagramas" class="list-group-item list-group-item-action bg-dark text-light border-secondary">Flujo de Datos</a>
+                        <a href="#ingenieria" class="list-group-item list-group-item-action bg-dark text-light border-secondary">Ingeniería Visual</a>
+                        <a href="#implementacion" class="list-group-item list-group-item-action bg-dark text-light border-secondary">Código Maestro</a>
+                        <a href="#seccion-aplicacion" class="list-group-item list-group-item-action bg-dark text-info border-secondary fw-bold"># Demo en Vivo</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-9">
+                <section id="introduccion" class="mb-5">
+                    <h1 class="display-5 fw-bold mb-3">🌦️ Simulador Climático Pro</h1>
+                    <p class="lead text-secondary">Sistemas Dinámicos y Arquitectura de Capas Desacopladas.</p>
+                    <div class="card card-tech p-4 mb-4">
+                        <p class="mb-0">Este proyecto es un simulador atmosférico interactivo de alto rendimiento que recrea diversos estados meteorológicos separando estrictamente la <strong>lógica de negocio</strong> de la <strong>infraestructura visual</strong>.</p>
+                    </div>
+                </section>
+
+                <section id="arquitectura" class="mb-5">
+                    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-layers me-2"></i>Arquitectura del Sistema</h2>
+                    
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <h5 class="text-info">1. Dominio</h5>
+                            <p class="small"><code>clima.js</code>: La "Fuente de Verdad". Gestiona estados y factores físicos (presión, viento, temp) mediante OOP y encapsulamiento.</p>
+                        </div>
+                        <div class="col-md-4">
+                            <h5 class="text-info">2. Aplicación</h5>
+                            <p class="small"><code>controlador.js</code>: El Orquestador. Suscribe eventos del dominio y coordina las actualizaciones del motor de renderizado.</p>
+                        </div>
+                        <div class="col-md-4">
+                            <h5 class="text-info">3. Infraestructura</h5>
+                            <p class="small"><code>render.js</code>: Motor reactivo. Gestión de partículas y caché de nodos para optimizar el rendimiento del DOM.</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-4">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Capa</th>
+                                    <th>Tecnología Clave</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><strong>Lógica</strong></td><td>JS ES6+ (Event-Driven & DDD)</td></tr>
+                                <tr><td><strong>Interfaz</strong></td><td>HTML5 / Bootstrap 5 / Icons</td></tr>
+                                <tr><td><strong>Estilos</strong></td><td>CSS3 (Glassmorphism & Keyframes)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section id="diagramas" class="mb-5">
+                    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-diagram-3 me-2"></i>Flujo de Comunicación</h2>
+                    <div class="mermaid">
+                        graph TD
+                            User((Usuario)) -- Click --&gt; A[vista.html]
+                            A -- "Eventos UI" --&gt; B(controlador.js)
+                            B -- "setEstado()" --&gt; C{ClimaService}
+                            C -- "CustomEvent: cambio" --&gt; B
+                            B -- "Update UI" --&gt; D[render.js]
+                            D -- "Mutar DOM" --&gt; A
+                    </div>
+                </section>
+
+                <section id="ingenieria" class="mb-5">
+                    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-cpu me-2"></i>Ingeniería Visual</h2>
+                    <ul class="list-unstyled">
+                        <li class="mb-3"><i class="bi bi-check-circle-fill text-info me-2"></i><strong>Sistema de Partículas:</strong> Generación procedural de gotas, nieve y viento con <code>Math.random()</code> para evitar patrones repetitivos.</li>
+                        <li class="mb-3"><i class="bi bi-check-circle-fill text-info me-2"></i><strong>Termómetro Dinámico:</strong> Representación visual del nivel de mercurio con gradientes adaptativos según temperatura.</li>
+                        <li class="mb-3"><i class="bi bi-check-circle-fill text-info me-2"></i><strong>Glassmorphism:</strong> UI moderna basada en <code>backdrop-filter</code> para el panel de factores.</li>
+                    </ul>
+                </section>
+
+                <section id="implementacion" class="mb-5">
+                    <h2 class="border-bottom pb-2 mb-4"><i class="bi bi-code-slash me-2"></i>Código Destacado</h2>
+                    
+                    <div class="mb-4">
+                        <span class="code-header">// clima.js - Notificación reactiva</span>
+                        <pre><code class="language-javascript">this.dispatchEvent(new CustomEvent("cambio", {
+    detail: { 
+        estado: this._estado, 
+        factores: this.factores, 
+        anterior: estadoAnterior 
+    }
+}));</code></pre>
+                    </div>
+
+                    <div class="mb-4">
+                        <span class="code-header">// render.js - Configuración de estados</span>
+                        <pre><code class="language-javascript">const efectoCfg = Object.freeze({
+    lluvioso:  { particulas: true, icono: 'bi-cloud-drizzle-fill', cantidad: 25, clase: "gota anim-caer" },
+    tormenta:  { particulas: true, icono: 'bi-cloud-lightning-rain-fill', cantidad: 50, clase: "gota anim-tormenta" }
+});</code></pre>
+                    </div>
+                </section>
+
+                <section id="seccion-aplicacion" class="mb-5">
+                    <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-4">
+                        <h2 class="text-info mb-0"># Demo Interactiva</h2>
+                        <a href="vista.html" target="_blank" class="btn btn-sm btn-outline-info">
+                            <i class="bi bi-box-arrow-up-right me-1"></i> Pantalla Completa
+                        </a>
+                    </div>
+                    
+                    <div class="iframe-wrapper shadow-lg">
+                        <iframe src="vista.html" title="Simulador Climático App"></iframe>
+                    </div>
+                    
+                    <div class="alert alert-dark mt-3 border-secondary">
+                        <i class="bi bi-info-circle me-2 text-info"></i>
+                        <strong>Aislamiento de Entorno:</strong> La aplicación se ejecuta dentro de un <code>iframe</code>, garantizando que el motor de renderizado y sus animaciones no colisionen con los estilos de la documentación.
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <footer class="py-5 mt-5 border-top border-secondary text-center text-muted">
+        <div class="container">
+            <p class="mb-1">Arquitectura DDD / OOP - Proyecto Simulador Climático Pro v1.0</p>
+            <small>Diseñado para escalabilidad y desacoplamiento de infraestructura.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+</body>
+</html>

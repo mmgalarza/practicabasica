@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card-ficha { border: none; border-radius: 15px; overflow: hidden; }
+        .header-ficha { background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%); color: white; }
+        .tech-badge { background-color: #e9ecef; color: #495057; border-radius: 20px; padding: 5px 15px; font-size: 0.85rem; font-weight: 600; display: inline-block; margin: 2px; }
+        .preview-img { transition: transform 0.3s ease; cursor: pointer; border-radius: 8px; }
+        .preview-img:hover { transform: scale(1.02); }
+        
+        /* AÑADIDOS para ajustar el contenido adicional */
+        .section-title { color: #0d6efd; border-bottom: 2px solid #0d6efd; padding-bottom: 8px; margin-top: 30px; margin-bottom: 20px; }
+        .code-block { background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0d6efd; margin: 15px 0; }
+        .feature-list li { margin-bottom: 8px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table th, table td { padding: 12px; text-align: left; border: 1px solid #dee2e6; }
+        table th { background-color: #f8f9fa; font-weight: 600; }
+        .image-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 20px 0; }
+        .image-grid img { width: 100%; height: auto; border-radius: 8px; }
+        .tip-box { background: linear-gradient(135deg, #d1ecf1 0%, #c3e6cb 100%); border-left: 4px solid #0d6efd; padding: 15px; border-radius: 8px; margin: 20px 0; }
+    </style>
+</head>
+<body class="py-4 bg-white">
+
+<div class="container mw-100">
+    <div class="row">
+        <div class="col">
+
+            <!-- SECCIÓN DESCRIPCIÓN -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-info-circle me-2"></i>Descripción</h5>
+                <p class="text-secondary">
+                    Este proyecto consiste en la recreación de un sitio web de noticias y blog (basado en el diseño de <code>practico1.PNG</code>), elevando el estándar técnico mediante el uso de un motor de plantillas. La transición de HTML puro a <strong>Pug</strong> permitió una estructura más limpia, lógica y fácil de mantener.
+                </p>
+                <p class="text-secondary">
+                    El objetivo principal fue alcanzar la fidelidad visual total ("Pixel Perfect") mientras se optimizaba el tiempo de desarrollo mediante la automatización con <strong>Node.js</strong>.
+                </p>
+
+                <div class="table-responsive mb-4">
+                    <table class="table table-bordered text-center">
+                        <thead class="table-light">
+                            <tr>
+                                <th colspan="2" class="bg-primary text-white py-2">
+                                    <i class="bi bi-images me-2"></i>Comparación Visual: Original vs Recreación
+                                </th>
+                            </tr>
+                            <tr>
+                                <th class="w-50">Diseño Original</th>
+                                <th class="w-50">Recreación con Pug</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-3">
+                                    <img src="original.png" alt="Diseño original del sitio web" 
+                                         class="img-fluid rounded border shadow-sm preview-img" 
+                                         style="max-height: 400px;">
+                                    <p class="mt-2 small text-muted">
+                                        <strong>practico1.PNG</strong><br>
+                                        <span class="badge bg-secondary mt-1">HTML Estático</span>
+                                    </p>
+                                </td>
+                                <td class="p-3">
+                                    <img src="copia.png" alt="Recreación con Pug y Node.js" 
+                                         class="img-fluid rounded border shadow-sm preview-img" 
+                                         style="max-height: 400px;">
+                                    <p class="mt-2 small text-muted">
+                                        <strong>index.html (compilado)</strong><br>
+                                        <span class="badge bg-success mt-1">Pug Template</span>
+                                        <span class="badge bg-info mt-1">Node.js</span>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="small text-start">
+                                    <ul class="mb-0 ps-3">
+                                        <li>HTML manual repetitivo</li>
+                                        <li>Sin motor de plantillas</li>
+                                        <li>Mantenimiento complejo</li>
+                                        <li>Código estático</li>
+                                    </ul>
+                                </td>
+                                <td class="small text-start">
+                                    <ul class="mb-0 ps-3">
+                                        <li>HTML generado dinámicamente</li>
+                                        <li>Componentes reutilizables</li>
+                                        <li>Compilación automática</li>
+                                        <li>Fidelidad "Pixel Perfect"</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>                
+            <!-- TABLA DE CATEGORÍA -->
+            <div class="table-responsive mb-4">
+                <table class="table table-sm table-borderless bg-light rounded p-2">
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold text-primary" style="width: 30%">Tipo:</td>
+                            <td>Maquetación de Interfaz de Blog / News Feed</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Estructura:</td>
+                            <td>Motor de plantillas Pug (JS Mix)</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Estilos:</td>
+                            <td>CSS3 con layouts fijos y variables</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Entorno:</td>
+                            <td>Node.js (Automatización de compilación)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- TECNOLOGÍAS APLICADAS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-cpu me-2"></i>Tecnologías Aplicadas</h5>
+                <div class="mt-2">
+                    <span class="tech-badge"><i class="bi bi-file me-1 text-warning"></i>Pug Template Engine</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-html me-1 text-danger"></i>HTML5 Compilado</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-css me-1 text-primary"></i>CSS3 Avanzado</span>
+                    <span class="tech-badge"><i class="bi bi-filetype-js me-1 text-warning"></i>Node.js</span>
+                    <span class="tech-badge"><i class="bi bi-arrow-repeat me-1 text-info"></i>Automatización</span>
+                    <span class="tech-badge"><i class="bi bi-layout-wtf me-1 text-success"></i>Layout Fijo</span>
+                </div>
+            </section>
+
+            <!-- CARACTERÍSTICAS PRINCIPALES -->
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <h6 class="fw-bold"><i class="bi bi-lightning-charge me-2"></i>Preprocesamiento Pug</h6>
+                    <ul class="small text-muted ps-3">
+                        <li><strong>Arrays y Bucles:</strong> Uso de <code>each..in</code> para renderizar dinámicamente menús, categorías y artículos</li>
+                        <li><strong>DRY (Don't Repeat Yourself):</strong> Reducción drástica de código repetitivo</li>
+                        <li><strong>Sintaxis Indentada:</strong> Mayor legibilidad y menos errores</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h6 class="fw-bold"><i class="bi bi-gear me-2"></i>Automatización Workflow</h6>
+                    <ul class="small text-muted ps-3">
+                        <li><strong>Node.js Watcher:</strong> Script que compila automáticamente archivos .pug a .html</li>
+                        <li><strong>Productividad:</strong> Enfoque en lógica y diseño</li>
+                        <li><strong>Compilación Instantánea:</strong> Cambios reflejados en tiempo real</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- SECCIÓN INCLUYENDO SUBCOMPONENTES -->
+            <section class="mt-5">
+                <h2 class="section-title"><i class="bi bi-puzzle me-2"></i>Incluyendo subcomponentes (.pug)</h2>
+                <p class="text-secondary">Como parte de la evolución técnica en el manejo de motores de plantillas, también desarrollé <strong>PugPower</strong>, un enfoque avanzado que prioriza la modularización extrema y el rendimiento.</p>
+
+                <!-- VISTA PREVIA DE MODULARIZACIÓN -->
+                <div class="text-center mb-4">
+                    <h6 class="fw-bold mb-3"><i class="bi bi-image me-2"></i>📸 Vista Previa</h6>
+                    <p><em>Estructura de componentes y lógica de compilación:</em></p>
+                    <img src="puginclude.png" alt="Modularización con Includes" class="preview-img img-fluid" style="max-width: 600px;">
+                </div>
+
+                <!-- DIFERENCIALES TÉCNICOS -->
+                <h5 class="mt-4">🚀 Diferenciales Técnicos</h5>
+                <ul class="feature-list">
+                    <li><strong>Modularización Extrema:</strong> Uso intensivo de <code>include</code> para separar componentes como <code>navbar</code> y <code>sliders</code>.</li>
+                    <li><strong>Zero-Dependency:</strong> Implementación de interactividad (como menús desplegables) mediante <strong>CSS puro</strong> (Checkbox Hack), eliminando la necesidad de JavaScript en el cliente.</li>
+                    <li><strong>Eficiencia de Código:</strong> Reducción del 90% en el tamaño del archivo fuente comparado con el HTML final.</li>
+                </ul>
+                <h5><i class="bi bi-eye"></i> Ver componentes mezclados y resultado.</h5>
+                <ul>
+                    <li><i class="bi bi-1-square"></i> <a target="_blank" href="including/index.pug">Diseño layout general</a></li>
+                    <li><i class="bi bi-2-square"></i> <a target="_blank" href="including/navbar.pug">Subcomponente Navbar</a></li>
+                    <li><i class="bi bi-3-square"></i> <a target="_blank" href="including/index.html">HTML5 Resultante</a></li>
+                </ul>
+            </section>
+
+            <!-- SECCIÓN NODEJS SCRIPTING -->
+            <section class="mt-5">
+                <h2 class="section-title"><i class="bi bi-terminal me-2"></i>NodeJs - Scripting</h2>
+                <p class="text-secondary">Este es un truco de trabajo ultra ligero para trabajar con <strong>Pug</strong> de forma local sin configuraciones complejas. Utiliza un script de Node.js que vigila tus archivos y los compila instantáneamente.</p>
+
+                <!-- IMAGEN DEL TRUCO -->
+                <div class="text-center mb-4">
+                    <img src="lookme.png" alt="truco de compilación Node.js" class="preview-img img-fluid" style="max-width: 400px;">
+                </div>
+
+                <!-- REQUISITOS E INSTALACIÓN -->
+                <h5 class="mt-4">📋 Requisitos e Instalación</h5>
+                <p>Para que este flujo funcione, necesitas preparar tu entorno:</p>
+                <ol class="feature-list">
+                    <li><strong>Instalar Node.js:</strong> Descárgalo de nodejs.org.</li>
+                    <li><strong>Extensión de VS Code:</strong> Instala <strong>Live Preview</strong> (de Microsoft).</li>
+                    <li><strong>Dependencia de Pug:</strong> Ejecuta en tu terminal:
+                        <div class="code-block">
+                            <code>npm install pug</code>
+                        </div>
+                    </li>
+                </ol>
+
+                <!-- EL SCRIPT DE COMPILACIÓN -->
+                <h5 class="mt-4">⚙️ El Script de Compilación (watcher.js)</h5>
+                <p>Crea un archivo llamado <strong>watcher.js</strong> y pega el siguiente código:</p>
+                <div class="code-block">
+                    <pre><code>const fs = require("fs");
+const path = require("path");
+const pug = require("pug");
+
+const dir = "./"; 
+
+fs.watch(dir, (eType, fname) => {
+    if (!fname) return;
+    if (!fname.endsWith(".pug")) return;
+
+    const pugPath = path.join(dir, fname);
+    const htmlName = fname.replace(".pug", ".html");
+    const htmlPath = path.join(dir, htmlName);
+
+    try {
+        const compile = pug.compileFile(pugPath, { pretty: true });
+        const html = compile();
+
+        fs.writeFileSync(htmlPath, html, "utf8");
+        console.log(`✔ Compilado: ${fname} → ${htmlName}`);
+    } catch (err) {
+        console.error("❌ Error compilando Pug:", err.message);
+    }
+});
+
+console.log("👀 Vigilando archivos .pug...");</code></pre>
+                </div>
+
+                <!-- CÓMO USARLO -->
+                <h5 class="mt-4">🛠️ Cómo usarlo (Paso a Paso)</h5>
+                <p>Sigue este orden para tener una experiencia de desarrollo fluida:</p>
+                <ol class="feature-list">
+                    <li><strong>Ajustar la carpeta:</strong> Si tus archivos no están en la raíz, cambia la variable <strong>dir</strong> en el script (ej: "./src").</li>
+                    <li><strong>Ejecutar el script:</strong> En la terminal ejecuta: <code>node watcher.js</code></li>
+                    <li><strong>Generar el primer archivo:</strong> Crea <strong>index.pug</strong> y guárdalo. Se generará <strong>index.html</strong> automáticamente.</li>
+                    <li><strong>Abrir la Vista Preliminar:</strong>
+                        <ul class="small text-muted">
+                            <li>Ve al archivo <strong>index.html</strong>.</li>
+                            <li>Haz clic derecho y selecciona <strong>Live Preview: Show Preview</strong>.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Desarrollo en tiempo real:</strong>
+                        <ul class="small text-muted">
+                            <li>Modifica tu archivo <strong>.pug</strong>.</li>
+                            <li>Al guardar (<strong>Ctrl + S</strong>), el HTML se actualiza y la vista previa se refresca sola.</li>
+                        </ul>
+                    </li>
+                </ol>
+
+                <!-- CONCLUSIÓN -->
+                <div class="tip-box">
+                    <h6 class="fw-bold mb-2"><i class="bi bi-lightbulb me-2"></i>🎯 Conclusión</h6>
+                    <p class="mb-2">Es la forma más cómoda de trabajar localmente. Es rápido, ligero y permite ver el resultado final mientras maquetas sin salir del editor.</p>
+                    <p class="mb-0">
+                        <strong>> [!TIP]</strong><br>
+                        Puedes ver el detalle completo de este enfoque en el repositorio de <a href="./ruta-a-tu-carpeta-o-link" class="text-decoration-none">PugPower - Remake 5</a>.
+                    </p>
+                </div>
+            </section>
+
+            <!-- CONTENIDO ADICIONAL - TECNOLOGÍAS Y METODOLOGÍA -->
+            <section class="mt-5">
+                <h2 class="section-title">🛠️ Tecnologías y Metodología</h2>
+
+                <h5 class="mt-3">1. Preprocesamiento con Pug</h5>
+                <p class="text-secondary">En lugar de escribir HTML estático, se implementó una lógica de programación para el marcado:</p>
+                <ul class="feature-list">
+                    <li><strong>Arrays y Bucles:</strong> Uso de <code>each..in</code> para renderizar dinámicamente el menú de navegación, las categorías y los artículos del blog.</li>
+                    <li><strong>DRY (Don't Repeat Yourself):</strong> Reducción drástica de código repetitivo, facilitando cambios globales en segundos.</li>
+                    <li><strong>Sintaxis Indentada:</strong> Mayor legibilidad y eliminación de errores por etiquetas mal cerradas.</li>
+                </ul>
+
+                <h5 class="mt-3">2. Estilos CSS3 Avanzados</h5>
+                <ul class="feature-list">
+                    <li><strong>Layout Híbrido:</strong> Combinación de <code>position: fixed</code> para la cabecera y la barra lateral con márgenes calculados (<code>calc()</code>) para el área de contenido.</li>
+                    <li><strong>Componentización:</strong> Estilos específicos para paneles (<code>.panel</code>), barras de edición (<code>.editbar</code>) y artículos, manteniendo una coherencia visual en todo el sitio.</li>
+                    <li><strong>Diseño Responsivo:</strong> Estructura preparada para adaptarse a diferentes resoluciones mediante el uso de Flexbox.</li>
+                </ul>
+
+                <h5 class="mt-3">3. Automatización (Workflow)</h5>
+                <ul class="feature-list">
+                    <li><strong>Node.js Watcher:</strong> Implementación de un script observador que compila automáticamente los archivos <code>.pug</code> a <code>.html</code> ante cualquier cambio.</li>
+                    <li><strong>Productividad:</strong> Este flujo permitió centrarse en la lógica y el diseño, delegando la generación del HTML final a la herramienta.</li>
+                </ul>
+
+                <h2 class="section-title mt-5">💡 Conceptos Clave Implementados</h2>
+                <ul class="feature-list">
+                    <li><strong>Separación de Datos y Estructura:</strong> El contenido (títulos, fechas, enlaces) se gestiona como objetos de datos dentro del archivo Pug.</li>
+                    <li><strong>Interactividad CSS:</strong> Estados de <em>hover</em> dinámicos en menús y listas para mejorar la experiencia de usuario (UX).</li>
+                    <li><strong>Fidelidad Visual:</strong> Replicación exacta de la jerarquía visual del modelo original, incluyendo barras de herramientas de edición y sidebars informativos.</li>
+                </ul>
+            </section>
+
+            <!-- AUTOR -->
+            <section class="mt-5 pt-3 border-top">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-person-badge me-2"></i>Autor</h5>
+                <div class="row align-items-center mt-3">
+                    <div class="col-md-9">
+                        <p class="mb-1"><strong>Desarrollador:</strong> Martin M Galarza</p>
+                        <p class="mb-0"><strong>Stack:</strong> Pug, CSS3, Node.js</p>
+                    </div>
+                    <div class="col-md-3 text-md-end">
+                        <span class="tech-badge bg-primary text-white"><i class="bi bi-code-slash me-1"></i>Full Stack</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+<div class="bg-white text-center py-3 text-muted mt-4">
+    <small>Proyecto de maquetación avanzada con motor de plantillas Pug</small>
+</div>
+
+</body>
+</html>

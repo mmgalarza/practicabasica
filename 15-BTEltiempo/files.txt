@@ -1,0 +1,159 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo
+
+04/02/2026  08:54    <DIR>          .
+04/02/2026  08:54    <DIR>          ..
+28/01/2026  07:18               557 backup.sh
+28/01/2026  08:15             1.507 backup2.sh
+04/02/2026  08:54                 0 files.txt
+03/02/2026  18:45             9.505 index.html
+04/02/2026  08:54                21 lookme.png
+29/01/2026  14:17            55.747 package-lock.json
+28/01/2026  14:07               739 package.json
+28/01/2026  09:00             1.668 pop.cmd
+28/01/2026  08:51             1.994 pop.sh
+28/01/2026  07:09               623 push.cmd
+28/01/2026  08:17             1.458 push.sh
+04/02/2026  08:54                21 readme.html
+04/02/2026  08:54                21 readme.md
+28/01/2026  11:40            24.674 sounds.md
+04/02/2026  08:52    <DIR>          src
+28/01/2026  14:06               941 tsconfig.json
+28/01/2026  14:07               290 tsconfig.node.json
+              16 archivos         99.766 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src
+
+04/02/2026  08:52    <DIR>          .
+04/02/2026  08:52    <DIR>          ..
+04/02/2026  08:51    <DIR>          api
+04/02/2026  08:53    <DIR>          assets
+03/02/2026  11:56            11.497 clima.ts
+03/02/2026  19:37             8.615 controlador.ts
+03/02/2026  09:15             2.878 huso.ts
+04/02/2026  08:51    <DIR>          lib
+04/02/2026  08:51    <DIR>          render
+04/02/2026  08:51    <DIR>          scripting
+01/02/2026  11:35             1.430 sound.ts
+04/02/2026  08:51    <DIR>          utiles
+               4 archivos         24.420 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+03/02/2026  05:33             1.132 config.ts
+04/02/2026  08:51    <DIR>          timezone
+04/02/2026  08:51    <DIR>          weather
+               1 archivos          1.132 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api\timezone
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+04/02/2026  08:51    <DIR>          gettimezone
+03/02/2026  09:09               504 service.ts
+               1 archivos            504 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api\timezone\gettimezone
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+03/02/2026  08:51             2.275 api.connector.ts
+03/02/2026  05:43               406 request.schema.ts
+03/02/2026  10:06               725 response.schema.ts
+               3 archivos          3.406 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api\weather
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+04/02/2026  08:51    <DIR>          findplace
+04/02/2026  08:51    <DIR>          point
+02/02/2026  06:11             1.443 service.ts
+03/02/2026  07:22             2.024 ui.translate.ts
+               2 archivos          3.467 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api\weather\findplace
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+03/02/2026  05:33             1.040 api.connector.ts
+02/02/2026  05:38               352 request.schema.ts
+02/02/2026  05:41               505 response.schema.ts
+               3 archivos          1.897 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api\weather\point
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+03/02/2026  05:33             1.699 api.connector.ts
+26/01/2026  08:52               602 request.schema.ts
+26/01/2026  12:10             1.497 response.schema.ts
+               3 archivos          3.798 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\assets
+
+04/02/2026  08:53    <DIR>          .
+04/02/2026  08:53    <DIR>          ..
+31/01/2026  07:07             9.083 ground.json
+04/02/2026  08:53    <DIR>          sounds
+03/02/2026  09:51            19.681 styles.css
+               2 archivos         28.764 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\assets\sounds
+
+04/02/2026  08:53    <DIR>          .
+04/02/2026  08:53    <DIR>          ..
+               0 archivos              0 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\lib
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+03/02/2026  11:14             2.542 canvasAnimator.ts
+03/02/2026  20:47             7.037 cssAnimation.ts
+04/02/2026  08:51    <DIR>          drawings
+03/02/2026  18:20             1.361 fotoStorage.ts
+02/02/2026  04:28             1.091 singleCanvas.ts
+               4 archivos         12.031 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\lib\drawings
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+02/02/2026  04:17             1.717 bats.ts
+02/02/2026  04:03             1.484 birds.ts
+03/02/2026  11:42             1.576 comet.ts
+03/02/2026  11:42             1.613 luna.ts
+03/02/2026  11:39             1.423 sol.ts
+02/02/2026  04:13             1.528 thunder.ts
+               6 archivos          9.341 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\render
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+03/02/2026  19:34             2.699 cities.ts
+03/02/2026  19:37            14.148 index.ts
+               2 archivos         16.847 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\scripting
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+28/01/2026  13:54             2.608 scrapping.ts
+               1 archivos          2.608 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\utiles
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+02/02/2026  09:45            21.296 adminlist.ts
+               1 archivos         21.296 bytes
+
+     Total de archivos en la lista:
+              49 archivos        229.277 bytes
+              44 dirs  834.978.074.624 bytes libres

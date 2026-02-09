@@ -1,0 +1,81 @@
+:root {
+  /* Layout */
+  --estad-padding-general: 20px;
+  --estad-max-width: 1200px;
+
+  /* Colores principales */
+  --estad-color-fondo: #f9fafb;
+  --estad-color-texto: #1f2937;
+  --estad-color-titulo: #111827;
+
+  /* Tarjetas */
+  --estad-color-tarjeta-fondo: #ffffff;
+  --estad-color-borde: #e5e7eb;
+  --estad-radio-borde: 10px;
+
+  /* Iconos */
+  --estad-color-icono: #1f6cd7;
+
+  /* Tipografías */
+  --estad-font-family: Arial, Helvetica, sans-serif;
+
+  /* Responsive */
+  --estad-padding-movil: 40px 15px;
+}
+
+section.estadisticas {
+  font-family: var(--estad-font-family);
+  padding: 60px var(--estad-padding-general);
+  /* max-width: var(--estad-max-width); */
+  margin: auto;
+  text-align: center;
+  background: var(--estad-color-fondo);
+  color: var(--estad-color-texto);
+}
+
+section.estadisticas h2 {
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+  color: var(--estad-color-titulo);
+}
+
+.estadisticas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.estadistica {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background: var(--estad-color-tarjeta-fondo);
+  border-radius: var(--estad-radio-borde);
+  border: 1px solid var(--estad-color-borde);
+}
+
+.estadistica svg {
+  width: 50px;
+  height: 50px;
+  fill: var(--estad-color-icono);
+  margin-bottom: 15px;
+}
+
+.estadistica .numero {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.estadistica .descripcion {
+  font-size: 1rem;
+  color: var(--estad-color-icono);
+}
+
+@media (max-width: 600px) {
+  section.estadisticas {
+      padding: var(--estad-padding-movil);
+  }
+}

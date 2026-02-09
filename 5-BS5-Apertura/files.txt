@@ -1,0 +1,27 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake\7-Bootstrap5-simples
+
+04/02/2026  04:29    <DIR>          .
+04/02/2026  04:29    <DIR>          ..
+20/01/2026  11:01               600 425.js
+20/01/2026  12:07             1.984 662.js
+21/01/2026  10:31               114 752.css
+21/01/2026  10:32               590 752.js
+21/01/2026  03:50               162 c1.css
+20/01/2026  19:17               305 c1.js
+20/01/2026  19:51               717 c2.js
+20/01/2026  19:16             1.499 DialogHTML5.html
+20/01/2026  11:03             1.497 dropdown.html
+04/02/2026  04:29                 0 files.txt
+20/01/2026  19:41             2.562 Form_BS5.html
+21/01/2026  04:16             1.218 frutos.html
+20/01/2026  11:55             2.858 Listas.html
+04/02/2026  04:21             1.309 Modal_bs5_Iframe.html
+04/02/2026  04:20             1.312 Modal_bs5_Iframe.html.bak
+              15 archivos         16.727 bytes
+
+     Total de archivos en la lista:
+              15 archivos         16.727 bytes
+               2 dirs  835.007.377.408 bytes libres

@@ -1,0 +1,21 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake\15-BTFormValidator
+
+04/02/2026  07:29    <DIR>          .
+04/02/2026  07:29    <DIR>          ..
+23/01/2026  20:40             2.968 controller.js
+04/02/2026  07:29                 0 files.txt
+04/02/2026  07:29                21 lookme.png
+04/02/2026  07:29                21 readme.html
+04/02/2026  07:29                21 readme.md
+23/01/2026  20:27             4.086 service.js
+23/01/2026  21:05             2.977 style.css
+23/01/2026  20:30               825 utiles.js
+23/01/2026  19:35             4.818 vista.html
+               9 archivos         15.737 bytes
+
+     Total de archivos en la lista:
+               9 archivos         15.737 bytes
+               2 dirs  835.005.890.560 bytes libres

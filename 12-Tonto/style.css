@@ -1,0 +1,44 @@
+/* Contenedor principal que oculta lo que excede */
+.escena {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden; /* Oculta el coche cuando está fuera */
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Primer hijo: El fondo */
+.fondo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url('images/fondo.png');
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+/* Segundo hijo: El coche */
+.coche {
+    position: absolute;
+    bottom: 20px;
+    left: -250px; /* Inicialmente fuera del límite izquierdo */
+    width: 200px;  /* Ajusta según el tamaño de tu imagen */
+    z-index: 2;
+}
+
+/* Clave de animación (Keyframes) */
+@keyframes desplazarCoche {
+    0% {
+        left: -250px;
+    }
+    100% {
+        left: 110%; /* Sale por completo por la derecha */
+    }
+}
+
+/* Clase que aplicaremos con JS */
+.animar-coche {
+    animation: desplazarCoche 3s linear forwards;
+}

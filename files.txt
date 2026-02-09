@@ -1,0 +1,888 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake
+
+04/02/2026  19:36    <DIR>          .
+04/02/2026  19:36    <DIR>          ..
+04/02/2026  12:27    <DIR>          1-html5_css3
+04/02/2026  19:23    <DIR>          10-cronometro
+04/02/2026  06:45    <DIR>          11-BTNavbar-pug
+04/02/2026  06:57    <DIR>          12-BTForm-contacta
+04/02/2026  07:07    <DIR>          13-BTTeclado
+04/02/2026  07:23    <DIR>          14-Tonto
+04/02/2026  07:34    <DIR>          15-BTFormValidator
+04/02/2026  08:47    <DIR>          16-BTClima
+04/02/2026  12:25    <DIR>          17-BTEltiempo
+04/02/2026  05:22    <DIR>          2-form_css3
+04/02/2026  03:12    <DIR>          3-pug
+04/02/2026  05:35    <DIR>          4-myframework
+04/02/2026  05:46    <DIR>          5-pugpower
+04/02/2026  18:35    <DIR>          6-NodeJs-Watcher
+04/02/2026  18:56    <DIR>          7-Bootstrap5-simples
+04/02/2026  19:11    <DIR>          8-OOP-SVG-Animado
+04/02/2026  19:20    <DIR>          9-calculadora
+04/02/2026  19:36                 0 files.txt
+               1 archivos              0 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\1-html5_css3
+
+04/02/2026  12:27    <DIR>          .
+04/02/2026  12:27    <DIR>          ..
+06/11/2025  06:29             2.254 contrato.txt
+04/02/2026  02:43    <DIR>          iconos
+04/02/2026  02:43    <DIR>          images
+16/11/2025  21:19            44.136 index.html
+04/02/2026  12:27             3.684 readme.html
+04/02/2026  02:51             2.987 readme.md
+16/11/2025  21:16               900 script.js
+16/11/2025  21:30             8.545 styles.css
+               6 archivos         62.506 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\1-html5_css3\iconos
+
+04/02/2026  02:43    <DIR>          .
+04/02/2026  02:43    <DIR>          ..
+14/11/2025  09:37             5.138 buscar.png
+14/11/2025  09:37             6.313 facebook.png
+14/11/2025  09:37             9.062 instagram.png
+14/11/2025  09:37             7.949 whatsapp.png
+               4 archivos         28.462 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\1-html5_css3\images
+
+04/02/2026  02:43    <DIR>          .
+04/02/2026  02:43    <DIR>          ..
+14/11/2025  09:11            36.722 albanileria.webp
+14/11/2025  09:11            37.092 alicatado.webp
+14/11/2025  09:11            59.234 altura.webp
+14/11/2025  09:11            28.412 ba¤os.webp
+14/11/2025  09:11            72.918 cocina.webp
+14/11/2025  09:11            23.992 cortinas.webp
+14/11/2025  09:11            43.158 decoracion.webp
+14/11/2025  09:11            30.632 electricidad.webp
+14/11/2025  09:29           183.906 empresa.webp
+14/11/2025  09:11            49.786 fachadas.webp
+14/11/2025  09:11            43.750 fontanero.webp
+14/11/2025  09:11            27.182 fur1.webp
+14/11/2025  08:27            19.554 fur3.webp
+14/11/2025  08:27            16.280 fur4.webp
+14/11/2025  08:27            11.092 fur5.webp
+14/11/2025  08:27            41.846 furaire.webp
+14/11/2025  08:27            12.676 furgonata1.webp
+14/11/2025  09:11            58.478 hardware.webp
+14/11/2025  09:12            61.332 limpieza.webp
+14/11/2025  09:12            62.602 limpiezapro.webp
+14/11/2025  09:31           110.204 login.webp
+05/11/2025  10:44            23.326 logo1.png
+05/11/2025  10:46            18.516 logo2.png
+14/11/2025  09:12            43.700 pintura.webp
+14/11/2025  09:27            71.052 recep.webp
+05/11/2025  11:39         1.717.728 repair.mp4
+14/11/2025  09:12            76.244 software.webp
+14/11/2025  08:28            14.466 stores.webp
+14/11/2025  09:30            64.226 tecnico.webp
+04/02/2026  02:43    <DIR>          vectores
+              29 archivos      3.060.106 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\1-html5_css3\images\vectores
+
+04/02/2026  02:43    <DIR>          .
+04/02/2026  02:43    <DIR>          ..
+14/11/2025  05:10             6.653 logo.svg
+14/11/2025  05:04             5.679 logo.svg.bak
+               2 archivos         12.332 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\10-cronometro
+
+04/02/2026  19:23    <DIR>          .
+04/02/2026  19:23    <DIR>          ..
+21/01/2026  04:27               621 c2.css
+21/01/2026  05:07             1.277 c2.html
+04/02/2026  04:48               730 c2.js
+24/01/2026  05:39               730 c2.js.bak
+21/01/2026  05:41               559 correccion.md
+24/01/2026  05:38             1.266 crono.js
+04/02/2026  04:49               828 files.txt
+04/02/2026  19:24            16.308 lookme.png
+04/02/2026  19:23             3.026 readme.html
+04/02/2026  04:54             2.823 readme.html.bak
+04/02/2026  19:22             2.352 readme.md
+04/02/2026  04:51             2.185 readme.md.bak
+              12 archivos         32.705 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\11-BTNavbar-pug
+
+04/02/2026  06:45    <DIR>          .
+04/02/2026  06:45    <DIR>          ..
+21/01/2026  18:08             2.314 BTNavbar.pug
+04/02/2026  06:11             3.357 BTNavbarAuto.pug
+04/02/2026  06:01             3.803 BTNavbarAuto.pug.bak
+04/02/2026  06:48               975 files.txt
+04/02/2026  06:51             9.185 lookme.png
+04/02/2026  06:38             4.378 NavBarBT.html
+04/02/2026  06:37             2.703 NavBarBT.html.bak
+04/02/2026  19:30             2.863 readme.html
+04/02/2026  06:50             2.727 readme.html.bak
+04/02/2026  19:29             2.425 readme.md
+04/02/2026  06:50             2.360 readme.md.bak
+              11 archivos         37.090 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\12-BTForm-contacta
+
+04/02/2026  06:57    <DIR>          .
+04/02/2026  06:57    <DIR>          ..
+21/01/2026  19:34             1.706 controller.js
+04/02/2026  06:52               800 files.txt
+21/01/2026  19:38             3.032 index.html
+04/02/2026  06:58            28.028 lookme.png
+04/02/2026  06:57             3.380 readme.html
+04/02/2026  06:52                21 readme.html.bak
+04/02/2026  06:56             2.771 readme.md
+04/02/2026  06:52                21 readme.md.bak
+21/01/2026  19:08             2.023 service.js
+21/01/2026  18:55             1.645 style.css
+              10 archivos         43.427 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\13-BTTeclado
+
+04/02/2026  07:07    <DIR>          .
+04/02/2026  07:07    <DIR>          ..
+22/01/2026  12:06             3.824 controller.js
+04/02/2026  07:03               843 files.txt
+22/01/2026  12:08             6.132 index.html
+04/02/2026  07:09            28.252 lookme.png
+04/02/2026  07:07             3.369 readme.html
+04/02/2026  07:03                21 readme.html.bak
+04/02/2026  07:06             2.688 readme.md
+04/02/2026  07:03                21 readme.md.bak
+22/01/2026  11:39             2.471 style.css
+22/01/2026  12:10             3.148 teclado.js
+22/01/2026  11:40             2.309 utilidad.js
+              11 archivos         53.078 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\14-Tonto
+
+04/02/2026  07:23    <DIR>          .
+04/02/2026  07:23    <DIR>          ..
+22/01/2026  13:24               283 controller.js
+04/02/2026  07:15             1.068 files.txt
+04/02/2026  07:13    <DIR>          images
+22/01/2026  13:23               934 index.html
+04/02/2026  07:25            36.662 lookme.png
+04/02/2026  07:23             2.560 readme.html
+04/02/2026  07:15                21 readme.html.bak
+04/02/2026  07:22             2.143 readme.md
+04/02/2026  07:15                21 readme.md.bak
+22/01/2026  13:22             1.034 style.css
+               9 archivos         44.726 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\14-Tonto\images
+
+04/02/2026  07:13    <DIR>          .
+04/02/2026  07:13    <DIR>          ..
+22/01/2026  13:26            14.320 coche.png
+22/01/2026  13:10           122.658 fondo.png
+               2 archivos        136.978 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\15-BTFormValidator
+
+04/02/2026  07:34    <DIR>          .
+04/02/2026  07:34    <DIR>          ..
+23/01/2026  20:40             2.968 controller.js
+04/02/2026  07:29               847 files.txt
+04/02/2026  07:35            33.385 lookme.png
+04/02/2026  07:34             3.075 readme.html
+04/02/2026  07:29                21 readme.html.bak
+04/02/2026  07:33             2.494 readme.md
+04/02/2026  07:29                21 readme.md.bak
+23/01/2026  20:27             4.086 service.js
+23/01/2026  21:05             2.977 style.css
+23/01/2026  20:30               825 utiles.js
+23/01/2026  19:35             4.818 vista.html
+              11 archivos         55.517 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\16-BTClima
+
+04/02/2026  08:47    <DIR>          .
+04/02/2026  08:47    <DIR>          ..
+04/02/2026  07:45    <DIR>          css
+04/02/2026  07:44             1.895 files.txt
+04/02/2026  07:45    <DIR>          images
+04/02/2026  07:45    <DIR>          js
+04/02/2026  07:44                21 lookme.png
+04/02/2026  08:46            10.804 readme.html
+04/02/2026  08:39             4.026 readme.md
+25/01/2026  09:51             4.159 vista.html
+               5 archivos         20.905 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\16-BTClima\css
+
+04/02/2026  07:45    <DIR>          .
+04/02/2026  07:45    <DIR>          ..
+25/01/2026  07:12             7.017 estilo.css
+25/01/2026  09:53             1.123 index.css
+               2 archivos          8.140 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\16-BTClima\images
+
+04/02/2026  07:45    <DIR>          .
+04/02/2026  07:45    <DIR>          ..
+25/01/2026  07:28            80.708 diagram.png
+25/01/2026  09:59            79.142 screen_0.png
+25/01/2026  07:30            95.320 screen_1.png
+25/01/2026  07:31            81.306 screen_2.png
+25/01/2026  07:32           139.246 screen_3.png
+               5 archivos        475.722 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\16-BTClima\js
+
+04/02/2026  07:45    <DIR>          .
+04/02/2026  07:45    <DIR>          ..
+25/01/2026  05:19             3.725 clima.js
+25/01/2026  05:54               759 controlador.js
+25/01/2026  11:32             5.756 render.js
+               3 archivos         10.240 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo
+
+04/02/2026  12:25    <DIR>          .
+04/02/2026  12:25    <DIR>          ..
+04/02/2026  10:49           844.782 analogia.png
+28/01/2026  07:18               557 backup.sh
+28/01/2026  08:15             1.507 backup2.sh
+04/02/2026  11:26             5.724 doc.md
+04/02/2026  08:54             6.278 files.txt
+03/02/2026  18:45             9.505 index.html
+04/02/2026  08:54                21 lookme.png
+29/01/2026  14:17            55.747 package-lock.json
+28/01/2026  14:07               739 package.json
+28/01/2026  09:00             1.668 pop.cmd
+28/01/2026  08:51             1.994 pop.sh
+28/01/2026  07:09               623 push.cmd
+28/01/2026  08:17             1.458 push.sh
+04/02/2026  12:25            17.631 readme.html
+04/02/2026  12:15            17.630 readme.html.bak
+04/02/2026  09:00             4.406 readme.md
+04/02/2026  11:32            12.811 readmedocs.html
+04/02/2026  08:52    <DIR>          src
+28/01/2026  14:06               941 tsconfig.json
+28/01/2026  14:07               290 tsconfig.node.json
+              19 archivos        984.312 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src
+
+04/02/2026  08:52    <DIR>          .
+04/02/2026  08:52    <DIR>          ..
+04/02/2026  19:35    <DIR>          api
+04/02/2026  08:53    <DIR>          assets
+03/02/2026  11:56            11.497 clima.ts
+03/02/2026  19:37             8.615 controlador.ts
+03/02/2026  09:15             2.878 huso.ts
+04/02/2026  08:51    <DIR>          lib
+04/02/2026  08:51    <DIR>          render
+04/02/2026  08:51    <DIR>          scripting
+01/02/2026  11:35             1.430 sound.ts
+04/02/2026  08:51    <DIR>          utiles
+               4 archivos         24.420 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api
+
+04/02/2026  19:35    <DIR>          .
+04/02/2026  19:35    <DIR>          ..
+04/02/2026  19:35             1.120 config.ts
+03/02/2026  05:33             1.132 config.ts.bak
+04/02/2026  08:51    <DIR>          timezone
+04/02/2026  08:51    <DIR>          weather
+               2 archivos          2.252 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api\timezone
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+04/02/2026  08:51    <DIR>          gettimezone
+03/02/2026  09:09               504 service.ts
+               1 archivos            504 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api\timezone\gettimezone
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+03/02/2026  08:51             2.275 api.connector.ts
+03/02/2026  05:43               406 request.schema.ts
+03/02/2026  10:06               725 response.schema.ts
+               3 archivos          3.406 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api\weather
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+04/02/2026  08:51    <DIR>          findplace
+04/02/2026  08:51    <DIR>          point
+02/02/2026  06:11             1.443 service.ts
+03/02/2026  07:22             2.024 ui.translate.ts
+               2 archivos          3.467 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api\weather\findplace
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+03/02/2026  05:33             1.040 api.connector.ts
+02/02/2026  05:38               352 request.schema.ts
+02/02/2026  05:41               505 response.schema.ts
+               3 archivos          1.897 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\api\weather\point
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+03/02/2026  05:33             1.699 api.connector.ts
+26/01/2026  08:52               602 request.schema.ts
+26/01/2026  12:10             1.497 response.schema.ts
+               3 archivos          3.798 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\assets
+
+04/02/2026  08:53    <DIR>          .
+04/02/2026  08:53    <DIR>          ..
+31/01/2026  07:07             9.083 ground.json
+04/02/2026  08:53    <DIR>          sounds
+03/02/2026  09:51            19.681 styles.css
+               2 archivos         28.764 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\assets\sounds
+
+04/02/2026  08:53    <DIR>          .
+04/02/2026  08:53    <DIR>          ..
+               0 archivos              0 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\lib
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+03/02/2026  11:14             2.542 canvasAnimator.ts
+03/02/2026  20:47             7.037 cssAnimation.ts
+04/02/2026  08:51    <DIR>          drawings
+03/02/2026  18:20             1.361 fotoStorage.ts
+02/02/2026  04:28             1.091 singleCanvas.ts
+               4 archivos         12.031 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\lib\drawings
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+02/02/2026  04:17             1.717 bats.ts
+02/02/2026  04:03             1.484 birds.ts
+03/02/2026  11:42             1.576 comet.ts
+03/02/2026  11:42             1.613 luna.ts
+03/02/2026  11:39             1.423 sol.ts
+02/02/2026  04:13             1.528 thunder.ts
+               6 archivos          9.341 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\render
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+03/02/2026  19:34             2.699 cities.ts
+03/02/2026  19:37            14.148 index.ts
+               2 archivos         16.847 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\scripting
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+28/01/2026  13:54             2.608 scrapping.ts
+               1 archivos          2.608 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\17-BTEltiempo\src\utiles
+
+04/02/2026  08:51    <DIR>          .
+04/02/2026  08:51    <DIR>          ..
+02/02/2026  09:45            21.296 adminlist.ts
+               1 archivos         21.296 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\2-form_css3
+
+04/02/2026  05:22    <DIR>          .
+04/02/2026  05:22    <DIR>          ..
+04/02/2026  02:57    <DIR>          css
+04/02/2026  02:57    <DIR>          docs
+05/12/2025  07:24             6.380 formreg.html
+04/02/2026  02:57    <DIR>          images
+04/02/2026  02:57    <DIR>          js
+04/02/2026  05:23            53.730 lookme.png
+04/02/2026  05:22             3.687 readme.html
+04/02/2026  05:21             2.833 readme.md
+               4 archivos         66.630 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\2-form_css3\css
+
+04/02/2026  02:57    <DIR>          .
+04/02/2026  02:57    <DIR>          ..
+30/11/2025  07:47             1.520 button.css
+09/12/2025  11:53             1.590 buttons.css
+30/11/2025  08:52             1.349 card.css
+30/11/2025  07:48             1.523 dialog.css
+04/12/2025  06:18             3.047 display.css
+03/12/2025  22:03             3.673 form.css
+03/12/2025  19:57               826 formreg.css
+07/12/2025  11:42               756 formu1.css
+01/12/2025  14:23             1.797 fx.css
+29/11/2025  09:35               947 inputfotoperfil.css
+09/12/2025  11:51             2.860 layoutGrid.css
+12/12/2025  07:19             4.214 layoutGrid2.css
+27/11/2025  09:13               494 menu.css
+07/12/2025  09:44             2.390 misitioweb.css
+10/12/2025  09:46             5.991 navbar.css
+30/11/2025  09:39             2.062 panel.css
+09/12/2025  07:08             2.193 sliders.css
+              17 archivos         37.232 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\2-form_css3\docs
+
+04/02/2026  02:57    <DIR>          .
+04/02/2026  02:57    <DIR>          ..
+03/12/2025  18:57             1.601 enunciado.txt
+03/12/2025  20:01           239.114 Formulario.pdf
+03/12/2025  18:58            18.199 referencia.PNG
+               3 archivos        258.914 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\2-form_css3\images
+
+04/02/2026  02:57    <DIR>          .
+04/02/2026  02:57    <DIR>          ..
+25/11/2025  06:53           118.040 foto_perfil.webp
+04/02/2026  02:57    <DIR>          icon
+04/02/2026  02:57    <DIR>          vectores
+               1 archivos        118.040 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\2-form_css3\images\icon
+
+04/02/2026  02:57    <DIR>          .
+04/02/2026  02:57    <DIR>          ..
+20/01/2016  19:28             4.381 airplane.svg
+20/01/2016  19:28             2.188 bank.svg
+20/01/2016  19:28             2.390 beacon.svg
+20/01/2016  19:28            18.232 beats.svg
+20/01/2016  19:28             1.070 bell.svg
+20/01/2016  19:28             3.448 bicycle.svg
+20/01/2016  19:28             1.410 book.svg
+20/01/2016  19:28             1.119 box.svg
+20/01/2016  19:28             2.002 browser.svg
+20/01/2016  19:28             3.124 bulb.svg
+20/01/2016  19:28             4.353 calendar.svg
+20/01/2016  19:28             5.449 casino.svg
+20/01/2016  19:28             2.266 chair.svg
+20/01/2016  19:28             1.252 chat.svg
+20/01/2016  19:28            52.637 circle.png
+09/12/2025  11:31               617 circledown.svg
+09/12/2025  11:30               617 circledown.svg.bak
+20/01/2016  19:28             1.899 clipboard.svg
+20/01/2016  19:28             1.155 clocks.svg
+20/01/2016  19:28             2.968 compas.svg
+20/01/2016  19:28             3.688 config.svg
+20/01/2016  19:28             2.389 cup.svg
+12/12/2025  07:09               298 facebook.svg
+20/01/2016  19:28             1.136 folder.svg
+20/01/2016  19:28             3.692 football.svg
+20/01/2016  19:28             4.449 gift-box.svg
+20/01/2016  19:28             4.253 headphones.svg
+20/01/2016  19:28             1.758 heart.svg
+20/01/2016  19:28             9.398 laptop.svg
+20/01/2016  19:28             1.613 letter.svg
+20/01/2016  19:28             3.908 like.svg
+12/12/2025  07:06             5.631 logo.svg
+20/01/2016  19:28               657 loop.svg
+20/01/2016  19:28             1.223 mail.svg
+20/01/2016  19:28             1.399 map.svg
+20/01/2016  19:28             1.775 medal.svg
+20/01/2016  19:28             2.079 mic.svg
+20/01/2016  19:28             1.764 milk.svg
+20/01/2016  19:28               682 paper-bag.svg
+20/01/2016  19:28             1.484 pencil.svg
+20/01/2016  19:28             2.194 pencils.svg
+20/01/2016  19:28             2.048 picture.svg
+20/01/2016  19:28             1.806 polaroid.svg
+20/01/2016  19:28             1.752 printer.svg
+20/01/2016  19:28             1.745 retina.svg
+20/01/2016  19:28             1.882 search.svg
+20/01/2016  19:28             1.621 shopping bag.svg
+20/01/2016  19:28             1.476 speed.svg
+20/01/2016  19:28             2.014 stopwatch.svg
+20/01/2016  19:28             3.840 tactics.svg
+20/01/2016  19:28             1.279 toilet-paper.svg
+20/01/2016  19:28             2.516 tweet.svg
+12/12/2025  07:07               676 twitter.svg
+20/01/2016  19:28             2.550 watch.svg
+12/12/2025  07:09               411 youtube.svg
+              55 archivos        193.663 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\2-form_css3\images\vectores
+
+04/02/2026  02:57    <DIR>          .
+04/02/2026  02:57    <DIR>          ..
+29/11/2025  09:22             1.827 camara.svg
+               1 archivos          1.827 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\2-form_css3\js
+
+04/02/2026  02:57    <DIR>          .
+04/02/2026  02:57    <DIR>          ..
+02/12/2025  11:06             4.467 formreg.js
+29/11/2025  09:29               491 inputfotoperfil.js
+               2 archivos          4.958 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\3-pug
+
+04/02/2026  03:12    <DIR>          .
+04/02/2026  03:12    <DIR>          ..
+04/02/2026  03:06    <DIR>          css
+07/12/2025  09:40             5.932 misitioweb.html
+07/12/2025  09:40             5.618 misitioweb.pug
+07/12/2025  06:41            48.748 practico1.PNG
+04/02/2026  03:12             2.745 readme.md
+               4 archivos         63.043 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\3-pug\css
+
+04/02/2026  03:06    <DIR>          .
+04/02/2026  03:06    <DIR>          ..
+09/12/2025  18:02             2.483 misitioweb.css
+               1 archivos          2.483 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework
+
+04/02/2026  05:35    <DIR>          .
+04/02/2026  05:35    <DIR>          ..
+29/11/2025  09:37             2.017 about.html
+27/11/2025  09:01               447 barra.html
+24/11/2025  11:25             1.284 beneficios.html
+28/11/2025  06:35             1.753 blog.html
+30/11/2025  08:14             1.329 botones.html
+30/11/2025  08:54             2.944 card.html
+25/11/2025  12:10             2.019 carrusel.html
+28/11/2025  09:22             1.922 catalogo.html
+28/11/2025  08:11             2.631 contacta.html
+04/02/2026  03:20    <DIR>          css
+30/11/2025  07:49             1.007 dialog.html
+30/11/2025  09:49            32.950 diseno.html
+28/11/2025  09:41             1.476 estadisticas.html
+04/02/2026  03:37             6.033 files.txt
+28/11/2025  05:19             8.945 footer.html
+30/11/2025  07:55             4.520 form.html
+29/11/2025  09:52             4.997 form2.html
+29/11/2025  10:12             2.569 form3.html
+29/11/2025  10:43             5.270 form4.html
+29/11/2025  11:11             1.922 form5.html
+02/12/2025  10:25             4.841 formreg.html
+30/11/2025  09:07             3.209 fx.html
+28/11/2025  06:10               548 hero.html
+04/02/2026  03:20    <DIR>          images
+29/11/2025  08:40               693 inputavatar.html
+29/11/2025  11:08               800 inputDocs.html
+29/11/2025  10:35             1.104 inputfotoperfil.html
+29/11/2025  10:08               798 inputImage.html
+04/02/2026  03:20    <DIR>          js
+09/12/2025  07:49             1.166 layout.html
+09/12/2025  08:45               898 layout.pug
+04/02/2026  05:12           492.128 lookme.png
+04/02/2026  05:26            52.386 lookme_1.png
+04/02/2026  05:38            22.159 lookme_2.png
+04/02/2026  05:37             9.759 lookme_3.png
+04/02/2026  05:36            17.335 lookme_4.png
+27/11/2025  08:57               445 menu.html
+05/12/2025  11:05            26.056 mi-diseno.html
+05/12/2025  11:08            23.785 mi-diseno.pug
+10/12/2025  09:05             3.577 navbar.html
+30/11/2025  09:43             2.098 panel-fx.html
+30/11/2025  09:58             1.914 panel.html
+04/02/2026  05:35             3.783 readme.html
+04/02/2026  05:33             3.768 readme.html.bak
+04/02/2026  05:34             3.053 readme.md
+04/02/2026  05:32             3.052 readme.md.bak
+28/11/2025  07:07             2.405 servicios.html
+28/11/2025  05:57               726 sidebar.html
+09/12/2025  08:48               471 sidebar.pug
+09/12/2025  08:48                 0 sidebar.pug.bak
+              47 archivos        768.992 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework\css
+
+04/02/2026  03:20    <DIR>          .
+04/02/2026  03:20    <DIR>          ..
+28/11/2025  06:26               966 about.css
+27/11/2025  09:15               522 barra.css
+24/11/2025  11:25             1.010 beneficios.css
+28/11/2025  06:38             1.685 blog.css
+30/11/2025  07:47             1.520 button.css
+30/11/2025  08:52             1.349 card.css
+28/11/2025  06:45             2.193 carrusel.css
+28/11/2025  09:19             2.963 catalogo.css
+28/11/2025  08:22               207 contacta.css
+30/11/2025  07:48             1.523 dialog.css
+30/11/2025  09:50               454 diseno.css
+01/12/2025  21:34             2.883 display.css
+28/11/2025  08:58             1.736 estadisticas.css
+24/11/2025  20:11             1.025 footer.css
+01/12/2025  21:29             3.644 form.css
+29/11/2025  09:58               206 form2.css
+29/11/2025  10:23               153 form3.css
+29/11/2025  10:42               195 form4.css
+29/11/2025  11:20               150 form5.css
+02/12/2025  10:06               773 formreg.css
+01/12/2025  14:23             1.797 fx.css
+27/11/2025  18:20             1.324 hero.css
+29/11/2025  08:46               736 inputavatar.css
+29/11/2025  11:20             3.118 inputDocs.css
+29/11/2025  09:35               947 inputfotoperfil.css
+29/11/2025  10:22             2.603 inputImage.css
+28/11/2025  08:36             1.005 layout.css
+27/11/2025  09:13               494 menu.css
+30/11/2025  10:09             5.708 navbar.css
+30/11/2025  09:39             2.062 panel.css
+28/11/2025  07:18             1.598 servicios.css
+28/11/2025  08:43             2.255 sidebar.css
+28/11/2025  09:39               288 viajes.css
+              33 archivos         49.092 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework\images
+
+04/02/2026  03:20    <DIR>          .
+04/02/2026  03:20    <DIR>          ..
+04/02/2026  03:20    <DIR>          avatars
+25/11/2025  11:40           274.419 blog1.jpg
+25/11/2025  11:40           277.281 blog2.jpg
+25/11/2025  11:42            66.857 blog3.jpg
+25/11/2025  11:44            89.328 blog4.jpg
+25/11/2025  06:53           118.040 foto_perfil.webp
+04/02/2026  03:20    <DIR>          vectores
+               5 archivos        825.925 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework\images\avatars
+
+04/02/2026  03:20    <DIR>          .
+04/02/2026  03:20    <DIR>          ..
+29/11/2025  07:14            13.704 avatar1.svg
+29/11/2025  07:15            10.705 avatar2.svg
+29/11/2025  07:15             8.777 avatar3.svg
+29/11/2025  07:16            10.240 avatar4.svg
+29/11/2025  07:18            12.559 avatar5.svg
+29/11/2025  07:21            14.669 avatar6.svg
+               6 archivos         70.654 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework\images\vectores
+
+04/02/2026  03:20    <DIR>          .
+04/02/2026  03:20    <DIR>          ..
+29/11/2025  09:22             1.827 camara.svg
+               1 archivos          1.827 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\4-myframework\js
+
+04/02/2026  03:20    <DIR>          .
+04/02/2026  03:20    <DIR>          ..
+29/11/2025  09:48                21 form2.js
+02/12/2025  11:06             4.467 formreg.js
+29/11/2025  08:41               918 inputavatar.js
+28/11/2025  19:24             1.790 inputDocs.js
+29/11/2025  09:29               491 inputfotoperfil.js
+28/11/2025  19:12             1.876 inputImage.js
+28/11/2025  06:48               781 script.js
+               7 archivos         10.344 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\5-pugpower
+
+04/02/2026  05:46    <DIR>          .
+04/02/2026  05:46    <DIR>          ..
+04/02/2026  03:43    <DIR>          css
+04/02/2026  03:47             5.144 files.txt
+04/02/2026  03:43    <DIR>          images
+12/12/2025  07:19            27.143 layoutGrid2.html
+12/12/2025  07:19             2.989 layoutGrid2.pug
+04/02/2026  05:02           114.770 lookme.png
+10/12/2025  09:38             4.378 navbar.pug
+04/02/2026  05:40            23.979 puginclude.png
+04/02/2026  05:44             2.051 readme.html
+04/02/2026  05:43             1.890 readme.md
+04/02/2026  05:41             1.889 readme.md.bak
+               9 archivos        184.233 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\5-pugpower\css
+
+04/02/2026  03:43    <DIR>          .
+04/02/2026  03:43    <DIR>          ..
+30/11/2025  07:47             1.520 button.css
+09/12/2025  11:53             1.590 buttons.css
+30/11/2025  08:52             1.349 card.css
+30/11/2025  07:48             1.523 dialog.css
+04/12/2025  06:18             3.047 display.css
+03/12/2025  22:03             3.673 form.css
+03/12/2025  19:57               826 formreg.css
+07/12/2025  11:42               756 formu1.css
+01/12/2025  14:23             1.797 fx.css
+29/11/2025  09:35               947 inputfotoperfil.css
+09/12/2025  11:51             2.860 layoutGrid.css
+12/12/2025  07:19             4.214 layoutGrid2.css
+27/11/2025  09:13               494 menu.css
+07/12/2025  09:44             2.390 misitioweb.css
+10/12/2025  09:46             5.991 navbar.css
+30/11/2025  09:39             2.062 panel.css
+09/12/2025  07:08             2.193 sliders.css
+              17 archivos         37.232 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\5-pugpower\images
+
+04/02/2026  03:43    <DIR>          .
+04/02/2026  03:43    <DIR>          ..
+25/11/2025  06:53           118.040 foto_perfil.webp
+04/02/2026  03:43    <DIR>          icon
+04/02/2026  03:43    <DIR>          vectores
+               1 archivos        118.040 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\5-pugpower\images\icon
+
+04/02/2026  03:43    <DIR>          .
+04/02/2026  03:43    <DIR>          ..
+20/01/2016  19:28             4.381 airplane.svg
+20/01/2016  19:28             2.188 bank.svg
+20/01/2016  19:28             2.390 beacon.svg
+20/01/2016  19:28            18.232 beats.svg
+20/01/2016  19:28             1.070 bell.svg
+20/01/2016  19:28             3.448 bicycle.svg
+20/01/2016  19:28             1.410 book.svg
+20/01/2016  19:28             1.119 box.svg
+20/01/2016  19:28             2.002 browser.svg
+20/01/2016  19:28             3.124 bulb.svg
+20/01/2016  19:28             4.353 calendar.svg
+20/01/2016  19:28             5.449 casino.svg
+20/01/2016  19:28             2.266 chair.svg
+20/01/2016  19:28             1.252 chat.svg
+20/01/2016  19:28            52.637 circle.png
+09/12/2025  11:31               617 circledown.svg
+09/12/2025  11:30               617 circledown.svg.bak
+20/01/2016  19:28             1.899 clipboard.svg
+20/01/2016  19:28             1.155 clocks.svg
+20/01/2016  19:28             2.968 compas.svg
+20/01/2016  19:28             3.688 config.svg
+20/01/2016  19:28             2.389 cup.svg
+12/12/2025  07:09               298 facebook.svg
+20/01/2016  19:28             1.136 folder.svg
+20/01/2016  19:28             3.692 football.svg
+20/01/2016  19:28             4.449 gift-box.svg
+20/01/2016  19:28             4.253 headphones.svg
+20/01/2016  19:28             1.758 heart.svg
+20/01/2016  19:28             9.398 laptop.svg
+20/01/2016  19:28             1.613 letter.svg
+20/01/2016  19:28             3.908 like.svg
+12/12/2025  07:06             5.631 logo.svg
+20/01/2016  19:28               657 loop.svg
+20/01/2016  19:28             1.223 mail.svg
+20/01/2016  19:28             1.399 map.svg
+20/01/2016  19:28             1.775 medal.svg
+20/01/2016  19:28             2.079 mic.svg
+20/01/2016  19:28             1.764 milk.svg
+20/01/2016  19:28               682 paper-bag.svg
+20/01/2016  19:28             1.484 pencil.svg
+20/01/2016  19:28             2.194 pencils.svg
+20/01/2016  19:28             2.048 picture.svg
+20/01/2016  19:28             1.806 polaroid.svg
+20/01/2016  19:28             1.752 printer.svg
+20/01/2016  19:28             1.745 retina.svg
+20/01/2016  19:28             1.882 search.svg
+20/01/2016  19:28             1.621 shopping bag.svg
+20/01/2016  19:28             1.476 speed.svg
+20/01/2016  19:28             2.014 stopwatch.svg
+20/01/2016  19:28             3.840 tactics.svg
+20/01/2016  19:28             1.279 toilet-paper.svg
+20/01/2016  19:28             2.516 tweet.svg
+12/12/2025  07:07               676 twitter.svg
+20/01/2016  19:28             2.550 watch.svg
+12/12/2025  07:09               411 youtube.svg
+              55 archivos        193.663 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\5-pugpower\images\vectores
+
+04/02/2026  03:43    <DIR>          .
+04/02/2026  03:43    <DIR>          ..
+29/11/2025  09:22             1.827 camara.svg
+               1 archivos          1.827 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\6-NodeJs-Watcher
+
+04/02/2026  18:35    <DIR>          .
+04/02/2026  18:35    <DIR>          ..
+04/02/2026  04:00               744 autohtml.js
+06/12/2025  19:15               776 autohtml.js.bak
+04/02/2026  18:39             7.537 lookme.png
+06/12/2025  14:28            21.320 package-lock.json
+06/12/2025  14:28               335 package.json
+04/02/2026  18:39             2.888 readme.html
+04/02/2026  18:38             2.888 readme.html.bak
+04/02/2026  18:39             2.344 readme.md
+04/02/2026  18:37             2.344 readme.md.bak
+               9 archivos         41.176 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\7-Bootstrap5-simples
+
+04/02/2026  18:56    <DIR>          .
+04/02/2026  18:56    <DIR>          ..
+20/01/2026  11:01               600 425.js
+20/01/2026  12:07             1.984 662.js
+04/02/2026  18:47               113 752.css
+04/02/2026  18:46               113 752.css.bak
+21/01/2026  10:32               590 752.js
+21/01/2026  03:50               162 c1.css
+04/02/2026  18:44               311 c1.js
+20/01/2026  19:17               305 c1.js.bak
+20/01/2026  19:51               717 c2.js
+20/01/2026  19:16             1.499 DialogHTML5.html
+20/01/2026  11:03             1.497 dropdown.html
+04/02/2026  04:29             1.147 files.txt
+20/01/2026  19:41             2.562 Form_BS5.html
+21/01/2026  04:16             1.218 frutos.html
+20/01/2026  11:55             2.858 Listas.html
+04/02/2026  18:54            16.159 lookme.png
+04/02/2026  04:21             1.309 Modal_bs5_Iframe.html
+04/02/2026  04:20             1.312 Modal_bs5_Iframe.html.bak
+04/02/2026  18:56             3.323 readme.html
+04/02/2026  18:52             3.304 readme.html.bak
+04/02/2026  18:57             2.755 readme.md
+04/02/2026  18:51             2.742 readme.md.bak
+              22 archivos         46.580 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\8-OOP-SVG-Animado
+
+04/02/2026  19:11    <DIR>          .
+04/02/2026  19:11    <DIR>          ..
+21/01/2026  10:31               114 752.css
+21/01/2026  06:51             1.310 752.html
+21/01/2026  10:32               590 752.js
+04/02/2026  19:09            24.617 lookme.png
+04/02/2026  19:16             3.410 readme.html
+04/02/2026  19:13             3.404 readme.html.bak
+04/02/2026  19:08             2.697 readme.md
+04/02/2026  19:07             2.697 readme.md.bak
+21/01/2026  06:22               371 reloj.css
+21/01/2026  06:28             1.316 reloj.html
+21/01/2026  06:23             2.787 reloj.js
+              11 archivos         43.313 bytes
+
+ Directorio de D:\CURSO_IFCD0110\remake\9-calculadora
+
+04/02/2026  19:20    <DIR>          .
+04/02/2026  19:20    <DIR>          ..
+21/01/2026  11:41             2.735 calcu.js
+21/01/2026  11:39             3.715 calculator.css
+04/02/2026  04:36             3.906 calculator.html
+21/01/2026  19:19             2.114 controller.js
+04/02/2026  04:37               754 files.txt
+04/02/2026  04:59            22.187 lookme.png
+04/02/2026  19:20             3.093 readme.html
+04/02/2026  04:58             2.873 readme.html.bak
+04/02/2026  19:19             2.582 readme.md
+04/02/2026  04:57             2.402 readme.md.bak
+              10 archivos         46.361 bytes
+
+     Total de archivos en la lista:
+             498 archivos      8.382.926 bytes
+             164 dirs  834.970.759.168 bytes libres

@@ -1,0 +1,155 @@
+<!---
+
+🎉 Resumen: Tu formulario está muy bien hecho
+
+✔ Accesible
+✔ Semántico
+✔ Limpio
+✔ Etiquetas correctas
+✔ Grupos ARIA bien formados
+✔ Sin errores de usabilidad para lectores de pantalla
+✔ Cumple WCAG 2.1 AA sin problemas
+
+--->
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario Moderno</title>
+    <link rel="stylesheet" href="css/formreg.css" />
+    <script src="js/formreg.js" defer></script>
+    <script src="js/inputfotoperfil.js" defer></script>
+  </head>
+  <body>
+    <section class="form">
+      <h2>Registro de usuario</h2>
+      <form id="frmReg" method="post" action="#" enctype="application/x-www-form-urlencoded">
+        <!--- FOTO PERFIL --->
+        <div class="campo foto-perfil fx-hover-bright">
+          <label class="foto-perfil-btn fx fx-hover-rotate" for="inputFotoPerfil">
+            <span class="sr-only">Subir foto de perfil</span>
+            <img src="images/vectores/camara.svg" width="24" height="24" alt="camara de fotos" />
+          </label>
+          <input type="file" id="inputFotoPerfil" accept="image/*" />
+          <div class="foto-perfil-preview" id="fotoPerfilPreview">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.3 0-9.8 1.7-9.8 5v2.7h19.6v-2.7c0-3.3-6.5-5-9.8-5z" />
+            </svg>
+          </div>
+        </div>
+
+        <fieldset class="panel panel-warning">
+          <legend>Datos personales:</legend>
+          <!-- NOMBRE Y APELLIDOS -->
+          <div class="d-flex flex-justify-between gap-4">
+            <div class="campo flex-1">
+              <label for="nombreReg">Nombre</label>
+              <input
+                id="nombreReg"
+                type="text"
+                name="nombreReg"
+                placeholder="Ej: Manuel"
+                required
+                minlength="2"
+                maxlength="50"
+                pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,50}"
+                title="Solo letras y espacios, entre 2 y 50 caracteres" />
+            </div>
+
+            <div class="campo flex-1">
+              <label for="apellidoReg">Apellidos</label>
+              <input
+                id="apellidoReg"
+                type="text"
+                name="apellidoReg"
+                placeholder="Ej: García López"
+                required
+                minlength="2"
+                maxlength="80"
+                pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{2,80}"
+                title="Solo letras y espacios, entre 2 y 80 caracteres" />
+            </div>
+          </div>
+
+          <!-- DIRECCIÓN -->
+          <div class="campo flex-1">
+            <label for="dirReg">Dirección</label>
+            <input id="dirReg" name="dirReg" type="text" placeholder="Calle Mayor, 123, 5D, 15160, Sada, A Coruña" required />
+          </div>
+          
+          <div class="d-flex flex-justify-between gap-4">
+            <!-- FECHA NACIMIENTO -->
+            <div class="campo flex-1">
+              <label for="fecNacim">Fecha</label>
+              <input id="fecNacim" name="fecNacim" type="date" />
+            </div>
+
+            <!-- GENERO -->
+            <div class="campo flex-1">
+              <label id="lblGen">Género</label>
+              <div class="opciones d-flex gap-4" role="radiogroup" aria-labelledby="lblGen">
+                <label><input type="radio" name="generoReg" class="fx fx-hover-scale" value="h" /> ♂ Hombre</label>
+                <label><input type="radio" name="generoReg" class="fx fx-hover-scale" value="m" /> ♀ Mujer</label>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="panel panel-info">
+          <legend>Marque las clases a las quieras asistir:</legend>
+
+          <!-- CHECKBOXs -->
+          <div class="campo">
+            <label id="lblMat">Materia</label>
+            <div class="opciones d-flex flex-row flex-justify-around" role="group" aria-labelledby="lblMat">
+              <label><input name="matReg" type="checkbox" value="matematica" /> Matemáticas</label>
+              <label><input name="matReg" type="checkbox" value="historia" /> Historia</label>
+              <label><input name="matReg" type="checkbox" value="geografia" /> Geografía</label>
+              <label><input name="matReg" type="checkbox" value="lengua" /> Lengua</label>
+            </div>
+          </div>
+
+          <!--- Idioma --->
+          <div class="campo">
+            <label for="idiomaReg">Idioma</label>
+            <select id="idiomaReg" name="idiomaReg">
+              <option value="">Seleccionar</option>
+              <option value="1">Ingles</option>
+              <option value="2">Frances</option>
+              <option value="3">Italiano</option>
+              <option value="4">Portugues</option>
+            </select>
+          </div>
+
+          <div class="d-flex flex-justify-between gap-4">
+            <!-- FECHA INICIO -->
+            <div class="campo flex-1">
+              <label for="fecInicio">Inicio:</label>
+              <input id="fecInicio" name="fecInicio" type="date" />
+            </div>
+
+            <!--- HORA INICIO -->
+            <div class="campo flex-1">
+              <label for="horaInicioReg">Hora</label>
+              <input id="horaInicioReg" name="horaInicioReg" type="time" />
+            </div>
+          </div>
+
+          <!-- TEXTAREA -->
+          <div class="campo">
+            <label for="notaReg">Comentarios</label>
+            <textarea id="notaReg" name="notaReg" placeholder="Escribe tus observaciones..."></textarea>
+          </div>
+        </fieldset>
+        <!-- BOTONES -->
+        <div class="botones">
+          <button id="btnOk" type="submit" class="btn btn-primary">Enviar</button>
+          <button id="btnReset" type="reset" class="btn btn-secondary">Limpiar</button>
+          <button id="btnCancel" type="button" class="btn btn-alert" aria-label="Salir de la página">Cancelar</button>
+        </div>
+      </form>
+    </section>
+  </body>
+</html>

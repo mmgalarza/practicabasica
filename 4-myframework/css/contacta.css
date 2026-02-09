@@ -1,0 +1,15 @@
+@import url("form.css");
+
+.contacta {
+    width: 100%;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    place-items: center;
+    background: #153070;
+}
+
+
+
+.contacta h2 {
+    color: white;
+}

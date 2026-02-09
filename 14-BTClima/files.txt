@@ -1,0 +1,50 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\guion\clima
+
+04/02/2026  07:44    <DIR>          .
+04/02/2026  07:44    <DIR>          ..
+25/01/2026  09:53    <DIR>          css
+04/02/2026  07:44                 0 files.txt
+25/01/2026  09:59    <DIR>          images
+25/01/2026  09:54             6.952 index.html
+25/01/2026  09:49    <DIR>          js
+04/02/2026  07:44                21 lookme.png
+04/02/2026  07:44                21 readme.html
+04/02/2026  07:44                21 readme.md
+25/01/2026  07:24             2.721 readme2.md
+25/01/2026  09:51             4.159 vista.html
+               7 archivos         13.895 bytes
+
+ Directorio de D:\CURSO_IFCD0110\guion\clima\css
+
+25/01/2026  09:53    <DIR>          .
+25/01/2026  09:53    <DIR>          ..
+25/01/2026  07:12             7.017 estilo.css
+25/01/2026  09:53             1.123 index.css
+               2 archivos          8.140 bytes
+
+ Directorio de D:\CURSO_IFCD0110\guion\clima\images
+
+25/01/2026  09:59    <DIR>          .
+25/01/2026  09:59    <DIR>          ..
+25/01/2026  07:28            80.708 diagram.png
+25/01/2026  09:59            79.142 screen_0.png
+25/01/2026  07:30            95.320 screen_1.png
+25/01/2026  07:31            81.306 screen_2.png
+25/01/2026  07:32           139.246 screen_3.png
+               5 archivos        475.722 bytes
+
+ Directorio de D:\CURSO_IFCD0110\guion\clima\js
+
+25/01/2026  09:49    <DIR>          .
+25/01/2026  09:49    <DIR>          ..
+25/01/2026  05:19             3.725 clima.js
+25/01/2026  05:54               759 controlador.js
+25/01/2026  11:32             5.756 render.js
+               3 archivos         10.240 bytes
+
+     Total de archivos en la lista:
+              17 archivos        507.997 bytes
+              11 dirs  835.005.841.408 bytes libres

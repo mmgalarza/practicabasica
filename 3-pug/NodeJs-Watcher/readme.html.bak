@@ -1,0 +1,58 @@
+<h1>🚀 Pug to HTML Watcher - Local Workflow</h1>
+<p>Este es un flujo de trabajo ultra ligero para trabajar con <strong>Pug</strong> de forma local sin configuraciones complejas. Utiliza un script de Node.js que vigila tus archivos y los compila instantáneamente.</p>
+<p><img src="lookme.png" alt="truco"></p>
+<h2>📋 Requisitos e Instalación</h2>
+<p>Para que este flujo funcione, necesitas preparar tu entorno:</p>
+<ol>
+<li><strong>Instalar Node.js</strong>: Descárgalo de nodejs.org.</li>
+<li><strong>Extensión de VS Code</strong>: Instala <strong>Live Preview</strong> (de Microsoft).</li>
+<li><strong>Dependencia de Pug</strong>: Ejecuta en tu terminal:
+npm install pug</li>
+</ol>
+<hr>
+<h2>⚙️ El Script de Compilación (watcher.js)</h2>
+<p>Crea un archivo llamado <strong>watcher.js</strong> y pega el siguiente código:</p>
+<p>const fs = require(&quot;fs&quot;);
+const path = require(&quot;path&quot;);
+const pug = require(&quot;pug&quot;);</p>
+<p>const dir = &quot;./&quot;; </p>
+<p>fs.watch(dir, (eType, fname) =&gt; {
+    if (!fname) return;
+    if (!fname.endsWith(&quot;.pug&quot;)) return;</p>
+<pre><code>const pugPath = path.join(dir, fname);
+const htmlName = fname.replace(&quot;.pug&quot;, &quot;.html&quot;);
+const htmlPath = path.join(dir, htmlName);
+
+try {
+    const compile = pug.compileFile(pugPath, { pretty: true });
+    const html = compile();
+
+    fs.writeFileSync(htmlPath, html, &quot;utf8&quot;);
+    console.log(`✔ Compilado: ${fname} → ${htmlName}`);
+} catch (err) {
+    console.error(&quot;❌ Error compilando Pug:&quot;, err.message);
+}
+</code></pre>
+<p>});</p>
+<p>console.log(&quot;👀 Vigilando archivos .pug...&quot;);</p>
+<hr>
+<h2>🛠️ Cómo usarlo (Paso a Paso)</h2>
+<p>Sigue este orden para tener una experiencia de desarrollo fluida:</p>
+<ol>
+<li><strong>Ajustar la carpeta</strong>: Si tus archivos no están en la raíz, cambia la variable <strong>dir</strong> en el script (ej: &quot;./src&quot;).</li>
+<li><strong>Ejecutar el script</strong>: En la terminal ejecuta: <strong>node watcher.js</strong></li>
+<li><strong>Generar el primer archivo</strong>: Crea <strong>index.pug</strong> y guárdalo. Se generará <strong>index.html</strong> automáticamente.</li>
+<li><strong>Abrir la Vista Preliminar</strong>:<ul>
+<li>Ve al archivo <strong>index.html</strong>.</li>
+<li>Haz clic derecho y selecciona <strong>Live Preview: Show Preview</strong>.</li>
+</ul>
+</li>
+<li><strong>Desarrollo en tiempo real</strong>: <ul>
+<li>Modifica tu archivo <strong>.pug</strong>.</li>
+<li>Al guardar (<strong>Ctrl + S</strong>), el HTML se actualiza y la vista previa se refresca sola.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2>🎯 Conclusión</h2>
+<p>Es la forma más cómoda de trabajar localmente. Es rápido, ligero y permite ver el resultado final mientras maquetas sin salir del editor.</p>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con Validación</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="c2.js" defer></script>
+</head>
+<body>
+<div class="container mt-5">
+    <h2>Formulario de Registro</h2>
+    <form id="formu" class="needs-validation" novalidate 
+          action="mailto:mmgalarza@gmail.com" method="post" enctype="text/plain">
+        
+        <!-- Nombre -->
+        <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="nombre" name="nombre" required>
+            <div class="invalid-feedback">
+                Falta información: ingrese su nombre.
+            </div>
+        </div>
+
+        <!-- Edad -->
+        <div class="mb-3">
+            <label for="edad" class="form-label">Edad</label>
+            <input type="number" class="form-control" id="edad" name="edad" min="1" max="120" required>
+            <div class="invalid-feedback">
+                Debe ser un número entre 1 y 120.
+            </div>
+        </div>
+
+        <!-- Código Postal -->
+        <div class="mb-3">
+            <label for="cpostal" class="form-label">Código Postal</label>
+            <input type="text" class="form-control" id="cpostal" name="cpostal" 
+                   pattern="\d{5}" required>
+            <div class="invalid-feedback">
+                El código postal debe tener 5 dígitos.
+            </div>
+        </div>
+
+        <!-- DNI -->
+        <div class="mb-3">
+            <label for="dni" class="form-label">DNI</label>
+            <input type="text" class="form-control" id="dni" name="dni" 
+                   pattern="\d{8}-[A-Za-z]" required>
+            <div class="invalid-feedback">
+                El DNI debe tener 8 dígitos, un guion y una letra (Ej: 12345678-A).
+            </div>
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" name="email" required>
+            <div class="invalid-feedback">
+                Ingrese un email válido que contenga "@" y un punto.
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Enviar</button>
+    </form>
+</div>
+
+</body>
+</html>

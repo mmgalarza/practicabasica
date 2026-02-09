@@ -1,0 +1,31 @@
+<h1>🏎️ Proyecto 14: Simulación de Carrera (El más tonto posible)</h1>
+<p><img src="lookme.png" alt="Vista previa del ejercicio"></p>
+<p>Este proyecto representa, probablemente, el punto más bajo en cuanto a desafío intelectual del curso. Es un ejercicio <strong>voluntariamente simple, plano y desmotivador</strong>, incluido aquí únicamente por compromiso con el temario y por completismo en la serie de remakes.</p>
+<h2>💡 Concepto: &quot;Animación por Decreto&quot;</h2>
+<p>El objetivo es mover una imagen de un coche sobre un fondo fijo. No hay cálculos de física, no hay aceleración, ni siquiera hay una meta real. Es simplemente un ciclo de animación CSS disparado por un botón.</p>
+<h2>🛠️ El único detalle técnico de valor</h2>
+<p>Incluso en un ejercicio tan básico, se ha implementado una solución elegante para un problema común en el desarrollo web: <strong>Reiniciar una animación de CSS</strong>.</p>
+<p>Para que el coche pueda volver a &quot;correr&quot; cada vez que pulsas el botón sin recargar la página, se utiliza el truco del <strong>Reflow forzado</strong>:</p>
+<pre><code class="language-javascript">coche.classList.remove(&#39;animar-coche&#39;);
+void coche.offsetWidth; // Fuerza al navegador a recalcular el estilo
+coche.classList.add(&#39;animar-coche&#39;);
+</code></pre>
+<h2>🚀 Características (Mínimas)</h2>
+<ul>
+<li><strong>Estructura:</strong> Bootstrap 5 para centrar los elementos (un cañón para matar una mosca).</li>
+<li><strong>Animación:</strong> Uso de <code>@keyframes</code> con interpolación lineal para el desplazamiento.</li>
+<li><strong>Gestión de Capas:</strong> Uso de <code>z-index</code> para asegurar que el coche se mantenga sobre el fondo.</li>
+</ul>
+<h2>📂 Archivos del Despropósito</h2>
+<ul>
+<li><strong>index.html</strong>: Estructura básica del visor y contenedor de la escena.</li>
+<li><strong>style.css</strong>: Definición de la escena, el fondo y los fotogramas clave.</li>
+<li><strong>controller.js</strong>: La mínima expresión de un controlador de eventos para el botón Play.</li>
+<li><strong>images/</strong>: El coche y el fondo que dan contexto visual a la escena.</li>
+</ul>
+<h2>🔗 Enlaces para valientes</h2>
+<ul>
+<li>🖥️ <strong>Ver el resultado:</strong> <a href="index.html">index.html</a></li>
+</ul>
+<hr>
+<p><strong>Nota del Autor:</strong> Si has llegado hasta aquí leyendo, tienes más paciencia que el programador que tuvo que picar este código. Pasemos a algo que de verdad valga la pena. 🤡</p>

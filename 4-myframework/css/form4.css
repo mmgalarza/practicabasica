@@ -1,0 +1,10 @@
+@import url("form.css");
+
+
+div#fotoPerfilPreview {
+    background: #e6fff8;
+    border: 2px solid var(--form-color-valid-border);
+    outline: none;
+}
+
+.campo.foto-perfil {margin: auto;}

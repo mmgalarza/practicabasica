@@ -1,0 +1,38 @@
+.input-avatar-selector {
+    width: 100%;
+    padding: 10px;
+}
+.input-avatar-selector > input {
+    display: none;
+}
+.input-avatar-grid {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 10px;
+    overflow-x: scroll;
+    grid-auto-columns: 80px;
+    border: 2px dashed #000000;
+    border-radius: 12px 12px 0 0;
+    padding: 2px;    
+}
+
+.input-avatar-grid img {
+    width: 70px;
+    height: 70px;
+    padding: 5px;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: 0.2s;
+    background: white;
+}
+
+.input-avatar-grid img:hover {
+    background: #eee;
+}
+
+.input-avatar-grid img.selected {
+    border-color: dodgerblue;
+    background: #e6f0ff;
+}
+

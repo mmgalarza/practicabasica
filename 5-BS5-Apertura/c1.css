@@ -1,0 +1,10 @@
+#selFrutos {
+    background-color: brown;
+    color: white;
+}
+#selFrutos ~ label {
+    color: yellow;
+}
+#selFrutos:hover {
+    background-color: green;
+}

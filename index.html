@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio IFCD0110 | Confección y Publicación de Páginas Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light">
+
+    <header class="bg-primary text-white py-1 mb-4 shadow-sm border-bottom border-black">
+        <div class="container m-0 mw-100">
+            <div class="row align-items-center">
+                <div class="col-md-2 col-lg-1 text-sm-center text-lg-start mb-3 mb-md-0">
+                    <img src="images/yo.jpg" alt="Mi Foto" class="img-profile rounded-circle shadow border border-4 border-secondary" style="width: 80px; height: 80px; object-fit: cover;">
+                </div>
+                <div class="col-md-10 col-lg-11 text-center text-md-start text-lg-start">
+                    <h1 class="fw-bold h4 mb-1">Portafolio IFCD0110</h1>
+                    <p class="mb-1 small">Confección y Publicación de Páginas Web</p>
+                    <p class="text-light small opacity-75">Proyectos y ejercicios de desarrollo frontend</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container-fluid px-3">
+        <div class="row">
+            <!-- Barra lateral de navegación -->
+            <div class="col-lg-3 col-md-4 mb-4">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="card-body p-3">
+                        <h6 class="card-title mb-3 fw-bold">
+                            <i class="bi bi-folder2-open"></i> Proyectos
+                        </h6>
+                        <div class="sidebar-nav">
+                            <div class="nav flex-column">
+                                <!--- Opciones, .... --->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visor de proyectos -->
+            <div class="col-lg-9 col-md-8 mb-4">
+                <div class="card card-ficha shadow-sm border-0 h-100">
+                    <div class="card-header header-ficha p-4">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h1 id="title" class="h3 fw-bold mb-1">ServiHogar</h1>
+                                <p id="description" class="mb-0 opacity-75">Servicio Técnico para el Hogar</p>
+                            </div>
+                            <i class="bi bi-house-gear fs-1"></i>
+                        </div>
+                    </div>                    
+                    <div class="card-body p-0">
+                        <div class="row align-items-stretch shadow-sm rounded overflow-hidden bg-white">
+                            <div class="col-lg-4 d-flex flex-column justify-content-between bg-light border-end p-0">
+
+                                <div class="d-flex align-items-center justify-content-center flex-grow-1 p-4" style="min-height: 250px;">
+                                    <img id="lookme" src="lookme.png" alt="Vista previa" 
+                                         class="img-fluid preview-img shadow-sm rounded">
+                                </div>
+
+                                <div class="p-3 bg-white border-top">
+                                    <div class="row g-2">
+                                        <div class="col-12">
+                                            <a id="runme" href="index.html" target="_blank" class="btn btn-primary w-100 fw-bold">
+                                                <i class="bi bi-rocket-takeoff me-2"></i>Ver Proyecto Live
+                                            </a>
+                                        </div>
+                                        <div class="col-12">
+                                            <a id="downloadme" href="proyecto.zip" download class="btn btn-outline-secondary w-100 btn-sm">
+                                                <i class="bi bi-cloud-arrow-down me-2"></i>Descargar Código
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-8 p-0">
+                                <div class="project-viewer" style="height: 500px;">
+                                    <iframe src="1-html5_css3/readme.html" id="viewer-iframe" title="Visor de Proyectos" class="w-100 h-100" style="border: none;"></iframe>
+                                </div>                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center py-3 mt-4 text-muted bg-white border-top">
+        <small>Certificado de Profesionalidad IFCD0110 &bull; 2026</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="js/script.js" defer></script>
+</body>
+</html>

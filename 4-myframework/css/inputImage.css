@@ -1,0 +1,108 @@
+:root {
+    /* Colores generales */
+    --upimg-bg-page: #f4f4f8;
+    --upimg-bg-box: #fff;
+    --upimg-bg-box-drag: #e8effa;
+
+    --upimg-border-color: #457b9d;
+    --upimg-border-color-drag: #1d3557;
+
+    --upimg-text-color: #1d3557;
+
+    /* Previews */
+    --upimg-preview-border: #ccc;
+    --upimg-preview-bg-delete: rgba(0,0,0,0.6);
+
+    /* TamaÃ±os */
+    --upimg-max-width: 520px;
+    --upimg-padding: 25px;
+    --upimg-margin: 40px;
+
+    --upimg-border-radius: 15px;
+    --upimg-preview-radius: 10px;
+
+    --upimg-preview-height: 110px;
+    --upimg-grid-gap: 12px;
+
+    /* BotÃ³n eliminar */
+    --upimg-delete-size: 22px;
+    --upimg-delete-font-size: 16px;
+
+    /* Transiciones */
+    --upimg-transition: .3s;
+
+    /* TipografÃ­a */
+    --upimg-font: Arial, sans-serif;
+}
+.input-image {
+    background: var(--upimg-bg-page);
+    display: flex;
+    justify-content: center;
+}
+
+.input-image-box {
+    font-family: var(--upimg-font);
+    width: 100%;
+    max-width: var(--upimg-max-width);
+    padding: var(--upimg-padding);
+    margin: var(--upimg-margin);
+    border: 2px dashed var(--upimg-border-color);
+    border-radius: var(--upimg-border-radius);
+    background: var(--upimg-bg-box);
+    cursor: pointer;
+    text-align: center;
+    transition: var(--upimg-transition);
+}
+
+.input-image-box.dragover {
+    background: var(--upimg-bg-box-drag);
+    border-color: var(--upimg-border-color-drag);
+}
+
+.input-image-box p {
+    color: var(--upimg-text-color);
+    margin-bottom: 10px;
+}
+
+.input-image-box input {
+    display: none;
+}
+
+/* GalerÃ­a */
+.input-image .image-preview-grid {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: var(--upimg-grid-gap);
+    /* font-family: monospace; */
+}
+
+.input-image .image-preview-item {
+    position: relative;
+}
+
+.input-image .image-preview-img {
+    width: 100%;
+    height: var(--upimg-preview-height);
+    object-fit: cover;
+    border-radius: var(--upimg-preview-radius);
+    border: 1px solid var(--upimg-preview-border);
+}
+
+.input-image .image-delete-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: var(--upimg-preview-bg-delete);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: var(--upimg-delete-size);
+    height: var(--upimg-delete-size);
+    font-size: var(--upimg-delete-font-size);
+    cursor: pointer;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+}

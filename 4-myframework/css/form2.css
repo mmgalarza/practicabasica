@@ -1,0 +1,10 @@
+@import url("form.css");
+
+div#inputAvatarGrid {
+    background-color: #e6fff8;
+    border: 1px solid var(--form-color-valid-border);
+}
+
+.input-avatar-grid img {
+    background-color: transparent;
+}

@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+body {
+    margin: 10px;
+    background: #e4e4e4;
+}
+header {
+    background: #97b3cf;
+    position: fixed;
+    width: calc(100% - 20px);
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+
+.cabecera {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px;
+    place-items: center;
+}
+
+nav.minav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    list-style: none;
+    padding: 10px 10px 0 10px;
+}
+
+nav.minav ul li {
+    margin-right: 0.4em;
+}
+nav.minav ul li a {
+    background-color: #3e72a6;
+    color: white;
+    padding-inline: 10px;
+    border-radius: 8px 8px 0 0; 
+    text-decoration: none;
+}
+
+.cuerpo {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+sidebar.barra-izq {
+    width: 240px;
+    background-color: #c4d5ff;
+    padding: 10px;
+    position: fixed;
+    height: 100%;
+    top: calc(100px + 10px);
+}
+
+main.contenido {
+    margin: 100px 240px 0 0;
+}
+
+article h3 {
+    background-color: #d4dde6;
+    padding: 4px 10px;
+}
+
+article {
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+.editbar {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: solid 1px #cfcfcf;
+    padding: 0 8px;
+}
+
+.editbar-body ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+
+.editbar-body ul a {
+    color: #97b3cf;
+}
+
+.editbar-body {
+    flex: 1;
+}
+
+.article-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 8px;
+}
+
+footer {
+    background: #97b3cf;
+    height: 100px;
+    padding: 10px;
+    /* margin: 0 240px 0 0; */
+    /* z-index: 100; */
+    position: sticky;
+}
+
+.panel-header {
+    background-color: #5d7892;
+    color: white;
+    padding: 4px 8px;
+}
+
+.panel-body {
+    padding: 10px;
+}
+
+.panel-body ul {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+}
+.panel-body ul li {
+    border-bottom: solid 1px #bcb7b7;
+}
+.itm {
+    text-decoration: none;
+    width: 100%;
+    display: block;
+}
+
+a.itm:hover {
+    background-color: lightgray;
+    color: white;
+}

@@ -1,0 +1,19 @@
+ El volumen de la unidad D es DATOS
+ El n£mero de serie del volumen es: AA7F-A515
+
+ Directorio de D:\CURSO_IFCD0110\remake\9-calculadora
+
+04/02/2026  04:37    <DIR>          .
+04/02/2026  04:37    <DIR>          ..
+21/01/2026  11:41             2.735 calcu.js
+21/01/2026  11:39             3.715 calculator.css
+04/02/2026  04:36             3.906 calculator.html
+21/01/2026  19:19             2.114 controller.js
+04/02/2026  04:37                 0 files.txt
+04/02/2026  04:35            36.823 lookme.png
+04/02/2026  04:37                 0 readme.md
+               7 archivos         49.293 bytes
+
+     Total de archivos en la lista:
+               7 archivos         49.293 bytes
+               2 dirs  835.007.307.776 bytes libres

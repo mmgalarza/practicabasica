@@ -1,0 +1,19 @@
+@import url("layout.css");
+@import url("navbar.css");
+@import url("menu.css");
+@import url("panel.css");
+@import url("footer.css");
+@import url("hero.css");
+@import url("beneficios.css");
+@import url("about.css");
+@import url("blog.css");
+@import url("carrusel.css");
+@import url("servicios.css");
+@import url("contacta.css");
+@import url("estadisticas.css");
+@import url("viajes.css");
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}

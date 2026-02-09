@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:300,400,700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Arvo:400,700&amp;display=swap">
+    <link rel="preload" as="image" href="https://picsum.photos/1200/400">
+    <title>Sidebar</title>
+    <link rel="stylesheet" href="css/layoutGrid2.css">
+  </head>
+  <body>
+    <div class="container">
+      <!-- Hero-->
+      <div class="hero">
+        <div class="hero-body">
+          <h1>Bienvenido</h1>
+          <p>A mi plantilla web</p>
+        </div>
+        <div class="hero-acciones"> 
+          <button class="btn btn-primary">Iniciar</button>
+          <button class="btn btn-secondary">Aprender más</button>
+        </div>
+        <div class="hero-pie"><img class="btn-down" src="images/icon/circledown.svg" alt="Scroll Down"></div>
+      </div>
+      <header>
+        <!-- ======================================================-->
+        <!-- NAVBAR COMPONENTE NATIVO-->
+        <!-- ======================================================-->
+        <!-- ======================================================-->
+        <!-- MIXIN MENU VERTICAL-->
+        <!-- ======================================================-->
+        <!-- ======================================================-->
+        <!-- MIXIN MENU HORIZONTAL-->
+        <!-- ======================================================--><!DOCTYPE html>
+        <html lang="es">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width,initial-scale=1">
+            <title>Componente: navbar Nativo</title>
+            <link rel="stylesheet" href="css/navbar.css">
+          </head>
+          <body>
+            <nav class="navbar" role="navigation" aria-label="Barra de navegación">
+              <!-- PANEL INICIO-->
+              <div class="navbar-panel start" role="group" aria-label="Panel inicio">
+                <!-- boton Menu (abre versión vertical)-->
+                <details class="nav-btn-start navbar-item-boton-start" role="list">
+                  <summary class="btn-summary" aria-haspopup="true" aria-expanded="false">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16"></path>
+                    </svg><span class="sr-only" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Menú inicio</span>
+                  </summary>
+                  <!-- --- generar vertical a partir del mismo menu.items ----->
+                          <ul class="vertical-menu" role="menu" aria-label="Menú inicio">
+                            <li><a role="menuitem" href="#inicio">Inicio</a>
+                            </li>
+                            <li><a role="menuitem" href="#perfil">Perfil</a>
+                            </li>
+                            <li><a role="menuitem" href="#ajustes">Ajustes</a>
+                            </li>
+                            <li><a role="menuitem" href="#blog">Blog</a>
+                            </li>
+                            <li>
+                              <details class="nav-more-vertical" aria-haspopup="true">
+                                <summary aria-expanded="false">Más
+                                  <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M7 10l5 5 5-5H7z" fill="currentColor"></path>
+                                  </svg>
+                                </summary>
+                                <div class="submenu-wrapper-vertical">
+                                  <ul class="submenu-vertical" role="menu" aria-label="Submenú Más">
+                                    <li><a role="menuitem" href="#equipo">Equipo</a></li>
+                                    <li><a role="menuitem" href="#contacto">Contacto</a></li>
+                                    <li><a role="menuitem" href="#ayuda">Ayuda</a></li>
+                                  </ul>
+                                </div>
+                              </details>
+                            </li>
+                          </ul>
+                </details>
+                <!-- logo-->
+                <div class="navbar-item navbar-item-logo" role="img" aria-label="Logotipo de la empresa">
+                  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                    <circle cx="50" cy="50" r="40" fill="#60a5fa"></circle>
+                    <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-size="36" font-family="Arial" fill="#07102a">M</text>
+                  </svg>
+                </div>
+              </div>
+              <!-- PANEL CENTER-->
+              <div class="navbar-panel center" role="group" aria-label="Panel central">
+                <div class="navbar-item navbar-item-menu-horizontal" role="list">
+                  <!-- --- generar horizontal a partir del mismo menu.items ----->
+                          <ul class="menu-horizontal" role="menubar" aria-label="Menú principal">
+                            <li><a role="menuitem" href="#inicio">Inicio</a>
+                            </li>
+                            <li><a role="menuitem" href="#perfil">Perfil</a>
+                            </li>
+                            <li><a role="menuitem" href="#ajustes">Ajustes</a>
+                            </li>
+                            <li><a role="menuitem" href="#blog">Blog</a>
+                            </li>
+                            <li>
+                              <details class="nav-more" role="menuitem" aria-haspopup="true">
+                                <summary aria-expanded="false">Más
+                                  <svg width="18" height="18" viewBox="0 0 24 24">
+                                    <path d="M7 10l5 5 5-5H7z" fill="currentColor"></path>
+                                  </svg>
+                                </summary>
+                                <div class="submenu-wrapper">
+                                  <div class="submenu" role="menu" aria-label="Submenú Más"><a role="menuitem" href="#equipo">Equipo</a><a role="menuitem" href="#contacto">Contacto</a><a role="menuitem" href="#ayuda">Ayuda</a>
+                                  </div>
+                                </div>
+                              </details>
+                            </li>
+                          </ul>
+                </div>
+              </div>
+              <!-- PANEL END-->
+              <div class="navbar-panel end" role="group" aria-label="Panel final">
+                <div class="navbar-item navbar-item-buscador" role="search">
+                  <label class="sr-only" for="nav-search" style="position:absolute;left:-9999px">Buscar</label>
+                  <input id="nav-search" type="search" placeholder="Buscar" aria-label="Buscar">
+                </div>
+              </div>
+            </nav>
+          </body>
+        </html>
+      </header>
+      <div class="sidebar">
+        <div class="sidebar-header">
+          <input id="sd-expandida" type="checkbox">
+          <label class="menu-btn" for="sd-expandida">☰</label>
+        </div>
+        <div class="sidebar-body">
+          <details class="panel panel-info" open>
+            <summary>Menú de Navegación</summary>
+            <ul class="menu">
+              <li> <a href="">Item 1</a></li>
+              <li> <a href="">Item 2</a></li>
+              <li> <a href="">Item 3</a></li>
+            </ul>
+          </details>
+          <details class="panel panel-alert">
+            <summary>Preliminar</summary>
+            <p>Este es un panel de alerta dentro de la barra lateral.</p><img src="https://picsum.photos/200/100" alt="Imagen de ejemplo">
+          </details>
+          <details class="panel panel-warning">
+            <summary>Advertencia</summary>
+            <p>Este es un panel de advertencia dentro de la barra lateral.</p>
+            <button class="btn btn-secondary">Mas datos...</button>
+          </details>
+          <details class="panel panel-normal">
+            <summary>Slider</summary><!DOCTYPE html>
+            <html lang="es">
+              <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <title>Carrusel Simple</title>
+                <link rel="stylesheet" href="css/sliders.css">
+              </head>
+              <body>
+                <section class="carrusel">
+                  <h2>Nuestros Productos Destacados</h2>
+                  <div class="carousel-container">
+                    <div class="carousel-slides" style="transform: translateX(0%);">
+                      <div class="carousel-slide"><img src="https://picsum.photos/1200/400?1" alt="Producto 1">
+                        <div class="slide-content">
+                          <h3>Producto 1</h3>
+                          <p>Descripción breve del producto 1, resaltando sus ventajas y características principales.</p>
+                        </div>
+                      </div>
+                      <div class="carousel-slide"><img src="https://picsum.photos/1200/400?2" alt="Producto 2">
+                        <div class="slide-content">
+                          <h3>Producto 2</h3>
+                          <p>Descripción breve del producto 2, enfocándose en los beneficios para el usuario.</p>
+                        </div>
+                      </div>
+                      <div class="carousel-slide"><img src="https://picsum.photos/1200/400?3" alt="Producto 3">
+                        <div class="slide-content">
+                          <h3>Producto 3</h3>
+                          <p>Descripción breve del producto 3, destacando su innovación y diseño moderno.</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="carousel-buttons">
+                      <button id="prev">❮</button>
+                      <button id="next">❯</button>
+                    </div>
+                  </div>
+                </section>
+                <script>
+                  const slides = document.querySelector('.carousel-slides');
+                  const totalSlides = document.querySelectorAll('.carousel-slide').length;
+                  let index = 0;
+                  
+                  document.getElementById('next').addEventListener('click', () => {
+                    index = (index + 1) % totalSlides;
+                    slides.style.transform = `translateX(-${index * 100}%)`;
+                  });
+                  
+                  document.getElementById('prev').addEventListener('click', () => {
+                    index = (index - 1 + totalSlides) % totalSlides;
+                    slides.style.transform = `translateX(-${index * 100}%)`;
+                  });
+                </script>
+              </body>
+            </html>
+          </details>
+        </div>
+      </div>
+      <div class="main">
+        <h1>Main Content</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+        <p>Nulla facilisi. Sed vitae metus vel ligula faucibus mollis.</p>
+      </div>
+      <footer>
+        <div class="footer-start"></div>
+        <div class="footer-center">
+          <div class="footer-logo"></div><img class="logo" src="images/icon/logo.svg" alt="Servihogar Logo" width="50">
+          <div class="footer-logo-label"></div><strong>SERVIHOGAR</strong><span>Ofreciendo servicios desde 1992</span><small>Copyright © 2025 - Reservados</small>
+          <div class="footer-social-icons"></div><strong>Síguenos</strong>
+          <nav class="d-flex gap-2 justify-center"><a><img class="social-icon" src="images/icon/twitter.svg" alt="Twitter" width="24" height="24"></a><a><img class="social-icon" src="images/icon/youtube.svg" alt="YouTube" width="24" height="24"></a><a><img class="social-icon" src="images/icon/facebook.svg" alt="Facebook" width="24" height="24"></a></nav>
+        </div>
+        <div class="footer-end"></div>
+      </footer>
+    </div>
+  </body>
+</html>

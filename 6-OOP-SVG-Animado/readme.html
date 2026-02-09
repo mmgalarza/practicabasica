@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #f8f9fa; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card-ficha { border: none; border-radius: 15px; overflow: hidden; }
+        .header-ficha { background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%); color: white; }
+        .tech-badge { background-color: #e9ecef; color: #495057; border-radius: 20px; padding: 5px 15px; font-size: 0.85rem; font-weight: 600; display: inline-block; margin: 2px; }
+        .preview-img { transition: transform 0.3s ease; cursor: pointer; border-radius: 8px; }
+        .preview-img:hover { transform: scale(1.02); }
+        
+        /* AÑADIDOS para ajustar el contenido adicional */
+        .section-title { color: #0d6efd; border-bottom: 2px solid #0d6efd; padding-bottom: 8px; margin-top: 30px; margin-bottom: 20px; }
+        .code-block { background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0d6efd; margin: 15px 0; font-family: 'Courier New', monospace; font-size: 0.9em; }
+        .feature-list li { margin-bottom: 8px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table th, table td { padding: 12px; text-align: left; border: 1px solid #dee2e6; }
+        table th { background-color: #f8f9fa; font-weight: 600; }
+        .concept-box { background: #f8f9fa; border-radius: 10px; padding: 20px; margin: 20px 0; border-left: 4px solid #0d6efd; }
+        .component-card { background: white; border-radius: 8px; padding: 20px; border: 1px solid #dee2e6; transition: all 0.3s ease; margin-bottom: 20px; }
+        .component-card:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="py-4 bg-white">
+
+<div class="container mw-100">
+    <div class="row">
+        <div class="col">
+
+            <!-- SECCIÓN DESCRIPCIÓN -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-info-circle me-2"></i>Descripción</h5>
+                <p class="text-secondary">
+                    Esta es una solución de ingeniería de interfaz que encapsula un reloj analógico funcional dentro de una clase de JavaScript Vanilla. Utiliza <strong>SVG (Scalable Vector Graphics)</strong> generado dinámicamente para el renderizado.
+                </p>
+            </section>
+
+            <!-- TABLA DE INFORMACIÓN -->
+            <div class="table-responsive mb-4">
+                <table class="table table-sm table-borderless bg-light rounded p-2">
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold text-primary" style="width: 30%">Tipo:</td>
+                            <td>Componente SVG Dinámico</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Tecnología:</td>
+                            <td>JavaScript Vanilla + SVG</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Enfoque:</td>
+                            <td>Programación Orientada a Objetos</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">Renderizado:</td>
+                            <td>Vectores dinámicos en tiempo real</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- TECNOLOGÍAS APLICADAS -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-cpu me-2"></i>Tecnologías Aplicadas</h5>
+                <div class="mt-2">
+                    <span class="tech-badge"><i class="bi bi-filetype-js me-1 text-warning"></i>JavaScript Vanilla</span>
+                    <span class="tech-badge"><i class="bi bi-vector-pen me-1 text-success"></i>SVG Dinámico</span>
+                    <span class="tech-badge"><i class="bi bi-calculator me-1 text-primary"></i>Geometría Coordenadas</span>
+                    <span class="tech-badge"><i class="bi bi-arrow-clockwise me-1 text-info"></i>Animación en Tiempo Real</span>
+                    <span class="tech-badge"><i class="bi bi-puzzle me-1 text-danger"></i>POO Encapsulada</span>
+                    <span class="tech-badge"><i class="bi bi-code-slash me-1 text-dark"></i>Sin Dependencias</span>
+                </div>
+            </section>
+
+            <!-- CONCEPTO TÉCNICO -->
+            <section class="mb-4">
+                <div class="concept-box">
+                    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-lightbulb me-2"></i>💡 Concepto Técnico</h5>
+                    <p class="text-secondary">
+                        El componente se basa en la manipulación de coordenadas polares convertidas a transformaciones de rotación de SVG. A diferencia de un reloj basado en imágenes, este se dibuja en el DOM con vectores, permitiendo una nitidez absoluta en cualquier tamaño.
+                    </p>
+                </div>
+            </section>
+
+            <!-- CARACTERÍSTICAS PRINCIPALES -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-star me-2"></i>🚀 Características Principales</h5>
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-box-seam me-2"></i>Encapsulamiento Total</h6>
+                            <p class="small text-muted mb-0">La lógica, estilos y estructura SVG viven dentro de la clase <code>Reloj</code>.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-image me-2"></i>Cero Gráficos Externos</h6>
+                            <p class="small text-muted mb-0">Marcas generadas con bucles y cálculos angulares de 30° cada una.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-play-circle me-2"></i>Movimiento Fluido</h6>
+                            <p class="small text-muted mb-0">Manecillas con desplazamiento realista basado en unidades menores.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-arrow-repeat me-2"></i>Sistema de Callbacks</h6>
+                            <p class="small text-muted mb-0">Parámetro <code>onTick</code> para ejecutar funciones externas cada segundo.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="bg-light p-3 rounded h-100">
+                            <h6 class="fw-bold text-primary"><i class="bi bi-infinity me-2"></i>Escalabilidad Infinita</h6>
+                            <p class="small text-muted mb-0">Vectores SVG que mantienen nitidez en cualquier tamaño o resolución.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VISTA PREVIA DE COMPONENTES -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-eye me-2"></i>🚀 Vista Previa de Componentes</h5>
+                <p class="text-secondary mb-3">Haz clic en los enlaces a continuación para abrir los archivos principales:</p>
+                
+                <div class="component-card">
+                    <a href="index.html" class="text-decoration-none text-dark">
+                        <div class="d-flex align-items-center">
+                            <div class="me-3">
+                                <i class="bi bi-clock text-primary" style="font-size: 2rem;"></i>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1"><i class="bi bi-window me-2"></i>Abrir Reloj desde página inicial</h6>
+                                <p class="small text-muted mb-1"><code>index.html</code></p>
+                                <p class="small mb-0">Instanciación completa del reloj SVG en una página independiente.</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <!-- ESTRUCTURA DEL CÓDIGO -->
+            <section class="mb-4">
+                <h5 class="section-title">🛠️ Estructura del Código</h5>
+
+                <h6 class="fw-bold mt-4">Generación de Interfaz</h6>
+                <p>El método privado <code>_generarInterfaz()</code> construye el esqueleto visual. Usa el atributo <code>transform="rotate(...)"</code> centrado en el radio del círculo para posicionar cada elemento y marca horaria.</p>
+                
+                <div class="code-block">
+                    <pre>// Fragmento de la generación de marcas en reloj.js
+for (let i = 0; i < 12; i++) {
+    const angulo = i * 30;
+    marcas += `&lt;line x1="${r}" y1="${r * 0.12}" x2="${r}" y2="${r * 0.22}" 
+                transform="rotate(${angulo} ${r} ${r})" 
+                stroke="#dee2e6" stroke-width="3" stroke-linecap="round" /&gt;`;
+}</pre>
+                </div>
+
+                <h6 class="fw-bold mt-4">Lógica de Rotación</h6>
+                <p>El cálculo de grados es directo y eficiente:</p>
+                <ul class="feature-list">
+                    <li><strong>Segundos/Minutos:</strong> 6° por unidad (360 / 60).</li>
+                    <li><strong>Horas:</strong> 30° por unidad (360 / 12).</li>
+                </ul>
+                
+                <div class="code-block">
+                    <pre>// Cálculo de tiempo en reloj.js
+_actualizar() {
+    const ahora = new Date();
+    const s = ahora.getSeconds();
+    const m = ahora.getMinutes() + s/60;
+    const h = (ahora.getHours() % 12) + m/60;
+
+    this._rotar(this._manecillas.segundo, s * 6);
+    this._rotar(this._manecillas.minuto, m * 6);
+    this._rotar(this._manecillas.hora, h * 30);
+}</pre>
+                </div>
+            </section>
+
+            <!-- INTEGRACIÓN UI -->
+            <section class="mb-4">
+                <div class="concept-box">
+                    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-layout-wtf me-2"></i>🖥️ Integración UI</h5>
+                    <p class="text-secondary mb-0">
+                        El reloj se integra en una ventana modal de Bootstrap que carga el componente mediante un <code>iframe</code>. La comunicación se realiza instanciando la clase y vinculando los botones de la interfaz a los métodos <code>iniciar()</code> y <code>detener()</code>.
+                    </p>
+                </div>
+            </section>
+
+            <!-- DIAGRAMA DE FUNCIONAMIENTO -->
+            <section class="mb-4">
+                <h5 class="fw-bold border-bottom pb-2"><i class="bi bi-diagram-3 me-2"></i>📊 Flujo de Funcionamiento</h5>
+                <div class="table-responsive">
+                    <table class="table table-bordered">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Paso</th>
+                                <th>Proceso</th>
+                                <th>Tecnología</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>1. Instanciación</strong></td>
+                                <td>Creación del objeto <code>Reloj</code> con parámetros de configuración</td>
+                                <td><span class="badge bg-warning text-dark">JavaScript POO</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>2. Renderizado SVG</strong></td>
+                                <td>Generación dinámica de elementos vectoriales en el DOM</td>
+                                <td><span class="badge bg-success">SVG Dinámico</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>3. Cálculo Angular</strong></td>
+                                <td>Conversión de tiempo a grados de rotación</td>
+                                <td><span class="badge bg-primary">Geometría</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>4. Animación</strong></td>
+                                <td>Actualización continua de posiciones de manecillas</td>
+                                <td><span class="badge bg-info">setInterval</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+<div class="bg-white text-center py-3 text-muted mt-4">
+    <small>Componente SVG de reloj analógico con JavaScript Vanilla - Geometría de coordenadas polares</small>
+</div>
+
+</body>
+</html>

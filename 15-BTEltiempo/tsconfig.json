@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    //"moduleResolution": "Node", 
+    "moduleResolution": "bundler", 
+    //"outDir": "./dist",      // Aquí se enviarán los archivos .js
+    //"rootDir": "./src",      // Aquí busca TypeScript los archivos .ts    
+    "baseUrl": "./",
+    "paths": {
+      "*": ["node_modules/*", "src/*"]
+    },
+    
+    // Quitamos "vite/client" de aquí:
+    //"types": [], 
+
+    "strict": true,
+    "sourceMap": true,
+    "declaration": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    //"verbatimModuleSyntax": false, // Cambiado a false para evitar problemas de importación directa
+    //"isolatedModules": false
+    "isolatedModules": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,442 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+}
+.hero {
+    height: 100vh;
+    background-color: #262014;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.5em;
+    position: relative;
+    flex-direction: column;
+    z-index: 1;
+}
+header {
+    position: sticky;
+    top: 0;
+    background: #000000;
+    color: white;
+    padding: 6px 4px;
+    text-align: center;
+    display: block;
+    z-index: 10;
+    /* opacity: 0.2; */
+    transition: 0.2s;
+    height: 40px;
+    /* border-bottom: 4px solid white; */
+    overflow: hidden;
+}
+header:hover {
+    opacity: 1;
+    cursor: pointer;
+    background: #000000;
+}
+main {
+    padding: 10px;
+    min-height: 600px;
+}
+main section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+aside {
+    width: 100vw;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content:end;
+    filter: sepia(1);
+    border-top: 8px black solid;
+    /* border-bottom: 8px solid black; */
+}
+aside h2 {
+    text-align:center;
+    color: #dbceb8;
+    background-color: #000000;
+    padding: 10px 2px;
+    margin: 0;
+    font-size: 1.8rem;
+    width: 100%;
+    /* text-shadow: 1px 2px black; */
+}
+
+#sat aside {
+    background-image: url(images/tecnico.webp);
+    background-size: cover;
+    background-position: bottom;
+}
+
+summary {
+    font-style: italic;
+}
+textarea {
+    width: -webkit-fill-available;
+}
+fieldset {
+    border-radius: 4px;
+    background-color: #ffffff69;
+    color: #435557;
+    font-weight: 700;
+    /* border: none; */
+    margin: 0.8em;
+    display: flex;
+    flex-direction: row;
+    align-content: space-between;
+    align-items: stretch;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+h1, h2, h3  {
+    text-transform: uppercase;
+}
+
+textarea {
+    padding: 4px;
+    border-radius: 8px;
+}
+input, select, textarea {
+    padding: 4px 6px;
+    border-radius: 4px;
+    background: #ffe8b47d;
+    border: solid 1px #39332754;
+    /* padding-inline: 4px; */
+}
+input:hover,select:hover, textarea:hover {
+    background: #4e4536cf;
+    color: white;
+}
+button {
+    padding: 4px 10px;
+    border: none;
+    background: #322c23cc;
+    color: white;
+    transition: 0.5s;
+}
+button:hover {
+    background: #5b564fbd;
+    cursor: pointer;
+    padding: 4px 12px;
+    
+}
+footer {
+    background: black;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+#backvideo {
+    position:absolute;
+    object-fit: cover;
+    z-index: -1;
+    min-height: 100vh;
+    opacity: 0.2;
+}
+#logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+#logoNombre {
+    font-size: 1.6em;
+    font-family: 'Tahoma', monospace;
+    font-weight: 800;
+    color: gold;
+}
+#logoSlogan {
+    font-size: 0.7em;
+    font-family: 'Tahoma', monospace;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: gold;    
+}
+.boton {
+    display: block;
+    background-color: yellowgreen;
+    color: black;
+    text-decoration: none;
+    font-size: 0.6em;
+    font-family: 'Tahoma', monospace;
+    text-transform: uppercase;    
+    font-weight: 600;    
+    padding: 5px 16px;
+    border-radius: 8px;transition: transform 0.2s ease-in-out;
+}
+.boton:hover {
+    background-color: lawngreen;
+    transform: scale(1.2);
+    text-decoration: underline;
+}
+#socialtest {
+    font-size: 0.5em;
+    font-family: 'Tahoma', monospace;
+    text-transform: uppercase;
+    font-weight: 600;    
+    color: gold;
+    position: absolute;
+    bottom: 5%;
+}
+
+#qSomos aside {
+    background-image: url(images/empresa.webp);
+    background-size: cover;
+    background-position: center;
+}
+#contacta aside {
+    background-image: url(images/recep.webp);
+    background-size: cover;
+    background-position: center;
+}
+#zonaPrivada aside {
+    background-image: url(images/login.webp);
+    background-size: cover;
+    background-position: center;
+}
+.contenido {
+    margin: 2em;
+    line-height: 1.6em;
+}
+
+/* Animación y propiedades de logotipo */
+
+#figLogo {
+  transform-origin: center center;
+    animation: giro360 6s ease-in-out infinite;
+}
+
+@keyframes giro360{
+    0% { transform: rotateZ(0deg); }
+    50% { transform: rotateZ(-360deg); }
+    100%   { transform: rotateZ(360deg); }
+}
+
+/**/
+
+.botonera {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+}
+
+.menu ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: center;
+    align-items: center;
+    list-style:none;
+    padding-left: 0;
+    margin: 0;
+}
+.iconMenu {
+    width: 32px;
+}
+
+div#logoMini {
+    margin-top: 2px;
+}
+
+nav#navHero ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    gap: 0.4em;
+    padding-left: 0;
+    flex-wrap: nowrap;
+    margin: 0;
+}
+
+.qsItem {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: space-around;
+}
+
+.rc {
+    flex-direction:row-reverse;
+}
+.sepia {
+    filter: sepia(2);
+}
+.toLeft {
+    animation: moveLeft 3s both;
+}
+
+@keyframes moveLeft {
+from {
+    transform: translateX(100%);
+    }
+to {
+    transform: translateX(0%);
+    }
+}
+.toRight {
+    animation: moveRight 3s both;
+}
+@keyframes toRight {
+    from {
+        tranform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0%);
+    }
+}
+.qsItem div:first-child {
+    width: 170px;
+    height: 170px;
+    overflow: hidden;
+    display: flex;
+    justify-items: center;
+    align-content: center;
+    justify-content: center;
+    border-radius: 20% 5%;
+    box-shadow: 5px 7px 2px #0000008c;
+    border: 4px solid #000000c7;
+}
+
+div#qsServicios ul {
+    list-style:  none;
+    padding-inline: 20px;
+}
+div#qsServicios h4 {
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 20px;
+    /* margin: 0px; */
+    margin-block-start: 1.5em;
+    margin-block-end: 0;
+}
+
+.qsItem div:nth-child(2) {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.qsItem img {
+    width: 100%;
+    object-fit: cover;
+    filter: sepia(0.6);
+}
+.qsItem p {
+    text-align:justify;
+    font-style:italic;
+}
+.qsItem p::first-letter {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+
+li.socialItems a img, .socialIcons a img {
+    width: 32px;
+}
+
+li.socialItems {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+    gap: 0.5em;
+}
+
+.finderItem fieldset {
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: none;
+    color: white;
+}
+
+.finderItem a, .socialIcons a {
+    text-decoration: none;
+}
+
+.ubicacion iframe {
+    width: 222px;
+    height: 110px;
+    border: none;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 10px 20px;
+    align-content: center;
+}
+
+.politicas ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items:var()flex-start;
+    padding-left: 8px;
+    list-style-type:square;
+    color: white;
+}
+
+.ubicacion {
+    border-radius: 10px 28px;
+    overflow: hidden;
+}
+
+
+.subMenuHeader {
+    position: fixed;
+    top: 52px;
+    left: 0;
+    width: 120px;
+    height: max-content;
+    z-index: 100;
+    background-color: black;
+    border: 1px solid #4f4848;
+    font-family: tahoma;
+    font-variant: all-small-caps;
+    line-height: 24px;
+    color: #fff9c2;
+    font-size: large;
+    padding: 6px 10px;
+    vertical-align: middle;
+    display: none;
+}
+
+.subMenuHeader ul {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: baseline;
+    justify-content: center;
+    padding-left: 0;
+    gap: 7px;
+}
+
+.subMenuHeader li:hover {
+    background-color: #fff9c2;
+    color: black;
+    width: 100%;
+}
+.visible {
+    display: block;
+}
+/* Otros estilos solo para dispositivos moviles, tablet, etc */
+@media (max-width: 768px) {
+    /* Estilos solo para móvil, ejemplo a desarrolar */
+}

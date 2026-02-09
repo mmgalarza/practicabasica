@@ -1,0 +1,28 @@
+{
+  "name": "eltiempo",
+  "version": "1.0.0",
+  "description": "Aplicacion del tiempo",
+  "license": "ISC",
+  "author": "martin m galarza",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "start": "ts-node src/index.ts",
+    "scrape": "ts-node --project tsconfig.node.json src/scripting/scrapping.ts",
+    "scrape:debug": "node --inspect --loader ts-node/esm src/scripting/scrapping.ts"    
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "@types/node-fetch": "^2.6.13",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "zod": "^4.3.6"
+  }
+}

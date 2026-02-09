@@ -1,0 +1,106 @@
+doctype html
+html(lang="es")
+head
+  meta(charset='utf-8')
+  meta(name='viewport' content='width=device-width, initial-scale=1')
+  link(href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css' rel='stylesheet')
+  link(href='https://getbootstrap.com/docs/5.3/assets/css/docs.css' rel='stylesheet')
+  title Bootstrap Example
+  script(defer='' src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js')
+
+//- CONFIGURACIÓN COMPLETA DEL NAVBAR
+- 
+  const navbarConfig = {
+    brand: 'Mi Tienda',
+    search: true,
+    searchPlaceholder: '¿Qué deseas buscar?',
+    searchButtonText: 'Buscar',
+    menuItems: [
+      {
+        text: 'Ropa Superior',
+        dropdown: true,
+        items: [
+          { text: 'Camisetas', href: '#camisetas' },
+          { text: 'Camisas', href: '#camisas' },
+          { text: 'Sudaderas', href: '#sudaderas' },
+          { text: 'Chaquetas', href: '#chaquetas' }
+        ]
+      },
+      {
+        text: 'Pantalones',
+        dropdown: true,
+        items: [
+          { text: 'Jeans', href: '#jeans' },
+          { text: 'Deportivos', href: '#deportivos' },
+          { text: 'Formales', href: '#formales' }
+        ]
+      },
+      {
+        text: 'Calzado',
+        href: '#calzado',
+        dropdown: false
+      },
+      {
+        text: 'Accesorios',
+        href: '#accesorios',
+        dropdown: false
+      },
+      {
+        text: 'Ofertas',
+        href: '#ofertas',
+        dropdown: false,
+        active: true
+      }
+    ]
+  }
+
+body
+  //- NAVBAR GENERADO AUTOMÁTICAMENTE
+  nav.navbar.navbar-expand-lg.bg-none
+    .container-fluid
+      a.navbar-brand(href='#')= navbarConfig.brand
+      button.navbar-toggler(
+        type='button' 
+        data-bs-toggle='collapse' 
+        data-bs-target='#navbarMain' 
+        aria-controls='navbarMain' 
+        aria-expanded='false' 
+        aria-label='Toggle navigation'
+      )
+        span.navbar-toggler-icon
+      
+      #navbarMain.collapse.navbar-collapse
+        ul.navbar-nav.me-auto.my-2.my-lg-0.navbar-nav-scroll(style='--bs-scroll-height: 100px;')
+          each item in navbarConfig.menuItems
+            if item.dropdown
+              li.nav-item.dropdown
+                a.nav-link.dropdown-toggle(
+                  href=item.href || '#' 
+                  role='button' 
+                  data-bs-toggle='dropdown' 
+                  aria-expanded='false'
+                  class=item.active ? 'active' : ''
+                )= item.text
+                ul.dropdown-menu
+                  each subitem in item.items
+                    li
+                      a.dropdown-item(href=subitem.href)= subitem.text
+            else
+              li.nav-item
+                a.nav-link(
+                  href=item.href
+                  class=item.active ? 'active' : ''
+                  aria-current=item.active ? 'page' : false
+                )= item.text
+        
+        if navbarConfig.search
+          form.d-flex(role='search')
+            input.form-control.me-2(
+              type='search' 
+              placeholder=navbarConfig.searchPlaceholder
+              aria-label='Buscar'
+            )
+            button.btn.btn-success(type='submit')= navbarConfig.searchButtonText
+
+  .container.mt-5
+ 

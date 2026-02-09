@@ -1,0 +1,20 @@
+@import url("catalogo.css");
+
+.viajes {
+    background-color: #5db4e0;
+    color: white;
+}
+
+.viajes h3 {
+    color: #634751;
+}
+
+.titulo-catag {
+    font-variant: unicase;
+    text-shadow: 3px 1px black;
+}
+
+p.subtitulo-catag {
+    color: #761029;
+    font-weight: 800;
+}

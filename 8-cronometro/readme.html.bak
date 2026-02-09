@@ -1,0 +1,53 @@
+<h1 id="cronómetro-pro---orientado-a-eventos">⏱️ Cronómetro Pro -
+Orientado a Eventos</h1>
+<figure>
+<img src="lookme.png" alt="Vista previa del Cronómetro" />
+<figcaption aria-hidden="true">Vista previa del Cronómetro</figcaption>
+</figure>
+<p>Este proyecto implementa un cronómetro de alta precisión utilizando
+<strong>JavaScript Vanilla</strong>, destacando por su arquitectura
+desacoplada basada en el uso de <strong>Eventos Personalizados (Custom
+Events)</strong>.</p>
+<h2 id="concepto-técnico-eventtarget">💡 Concepto Técnico:
+EventTarget</h2>
+<p>A diferencia de los enfoques tradicionales donde el objeto manipula
+la interfaz directamente, esta clase hereda de <code>EventTarget</code>.
+Esto convierte al cronómetro en un “emisor de noticias” independiente de
+la interfaz visual.</p>
+<h3 id="ventajas-de-este-enfoque">Ventajas de este enfoque:</h3>
+<ol type="1">
+<li><strong>Desacoplamiento total:</strong> El cronómetro emite eventos
+(<code>tick</code>, <code>stop</code>, <code>reset</code>) y no necesita
+saber quién los está escuchando.</li>
+<li><strong>Multisuscripción:</strong> Puedes tener varios oyentes al
+mismo tiempo. Por ejemplo, uno que actualice el texto en pantalla y otro
+que registre los tiempos en una base de datos.</li>
+<li><strong>Estándar Nativo:</strong> Utiliza el sistema de despacho de
+eventos oficial del navegador, lo que lo hace compatible y robusto.</li>
+</ol>
+<h2 id="características-de-la-clase">🚀 Características de la Clase</h2>
+<ul>
+<li><strong>Herencia de EventTarget:</strong> Permite utilizar el método
+estándar <code>.addEventListener()</code>.</li>
+<li><strong>Formateo Inteligente:</strong> Incluye un <code>get</code>
+que devuelve el tiempo en formato legible <code>HH:MM:SS</code> mediante
+el uso de <code>padStart</code>.</li>
+<li><strong>Cómputo Preciso:</strong> Gestiona el tiempo basándose en
+segundos totales para evitar errores acumulativos, derivando horas y
+minutos mediante operadores matemáticos (<code>%</code> y
+<code>Math.floor</code>).</li>
+</ul>
+<h2 id="ejemplo-de-implementación-controller">🛠️ Ejemplo de
+Implementación (Controller)</h2>
+<p>Gracias a este diseño, el código en tu controlador
+(<code>c2.js</code>) queda extremadamente limpio y profesional:</p>
+<p>```javascript const miCrono = new Cronometro();</p>
+<p>// Nos suscribimos al evento ‘tick’ que ocurre cada segundo
+miCrono.addEventListener(‘tick’, (e) =&gt; { // Los datos viajan dentro
+de e.detail document.getElementById(‘display’).innerText =
+e.detail.formato;
+console.log(<code>Segundos totales: ${e.detail.segundos}</code>);
+});</p>
+<p>// Vinculación directa con los controles de la UI btnStart.onclick =
+() =&gt; miCrono.iniciar(); btnStop.onclick = () =&gt;
+miCrono.detener(); btnReset.onclick = () =&gt; miCrono.reiniciar();</p>

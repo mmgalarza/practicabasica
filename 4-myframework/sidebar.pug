@@ -1,0 +1,18 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    title Panel Minimalista
+    link(rel="stylesheet" href="css/sidebar.css")
+  
+  body
+    //- SIDEBAR
+    input#plegadaSidebar.sidebar-plegada(type="checkbox")
+    
+    aside.sidebar
+      .sidebar-header
+        span.sidebar-title (SIDEBAR)
+        label.arrow(for="plegadaSidebar")
+      nav
+        | (PANELES...)

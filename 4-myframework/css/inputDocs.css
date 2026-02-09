@@ -1,0 +1,125 @@
+:root {
+    /* Colores */
+    --updoc-bg-page: #f4f4f8;
+    --updoc-bg-box: #fff;
+    --updoc-bg-box-drag: #e8effa;
+
+    --updoc-border-color: #457b9d;
+    --updoc-border-color-drag: #1d3557;
+
+    --updoc-text-color: #1d3557;
+
+    /* Vista previa */
+    --updoc-preview-border: #ccc;
+    --updoc-preview-bg-delete: rgba(0,0,0,0.6);
+
+    --updoc-preview-size: 80px;
+    --updoc-preview-radius: 10px;
+
+    /* TamaÃ±os */
+    --updoc-max-width: 520px;
+    --updoc-padding: 25px;
+    --updoc-margin: 40px;
+    --updoc-border-radius: 15px;
+
+    --updoc-grid-gap: 16px;
+
+    /* BotÃ³n eliminar */
+    --updoc-delete-size: 22px;
+    --updoc-delete-font-size: 16px;
+
+    /* Fuente */
+    --updoc-font: Arial, sans-serif;
+
+    /* TransiciÃ³n */
+    --updoc-transition: .3s;
+}
+
+.input-docs {
+    background: var(--updoc-bg-page);
+    display: flex;
+    justify-content: center;
+}
+
+.input-docs-box {
+    font-family: var(--updoc-font);
+    width: 100%;
+    max-width: var(--updoc-max-width);
+    padding: var(--updoc-padding);
+    margin: var(--updoc-margin);
+    border: 2px dashed var(--updoc-border-color);
+    border-radius: var(--updoc-border-radius);
+    background: var(--updoc-bg-box);
+    cursor: pointer;
+    text-align: center;
+    transition: var(--updoc-transition);
+}
+
+.input-docs-box.dragover {
+    background: var(--updoc-bg-box-drag);
+    border-color: var(--updoc-border-color-drag);
+}
+
+.input-docs-box p {
+    color: var(--updoc-text-color);
+    margin-bottom: 10px;
+}
+
+.input-docs-box input {
+    display: none;
+}
+
+/* Vista previa */
+.docs-preview-grid {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    gap: var(--updoc-grid-gap);
+}
+
+.docs-preview-item {
+    position: relative;
+    text-align: center;
+}
+
+.docs-preview-icon {
+    width: var(--updoc-preview-size);
+    height: var(--updoc-preview-size);
+    margin: auto;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    border-radius: var(--updoc-preview-radius);
+    /* border: 1px solid var(--updoc-preview-border); */
+
+    /* Ã­cono SVG de documento */
+    background-image: url("data:image/svg+xml,\
+        <svg xmlns='http://www.w3.org/2000/svg' fill='lightblue' viewBox='0 0 24 24'>\
+            <path d='M6 2C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2H6ZM13 3.5L18.5 9H13V3.5ZM7 12H17V14H7V12ZM7 16H17V18H7V16Z'/>\
+        </svg>");
+}
+
+.docs-preview-name {
+    margin-top: 6px;
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.docs-delete-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: var(--updoc-preview-bg-delete);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: var(--updoc-delete-size);
+    height: var(--updoc-delete-size);
+    font-size: var(--updoc-delete-font-size);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
